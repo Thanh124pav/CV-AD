@@ -13,8 +13,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 1828,
-      "sha256": "3a1ba5cda674543fcfe2e889a6f672a6327169ab19801606f4e5ed1f0ab47aa7"
+      "bytes": 1937,
+      "sha256": "6d8041b58ceecf979efc7de7646d5e98d16d18f47ed379bc1f1366c5d5f68d48"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 19869,
+      "sha256": "1654393bc567959c4b90ca18f5bdea2084db509e18b9a27ccdad7b45e28d9e9f"
     },
     {
       "path": "data/manifest.json",
@@ -703,8 +708,8 @@
     },
     {
       "path": "reports/TONG_HOP_KET_QUA.md",
-      "bytes": 25401,
-      "sha256": "bbaa55060389436be8dd4401da8d4f2b6dc43c93e8ce7c15c48262c295be1b9e"
+      "bytes": 25497,
+      "sha256": "cd327c37eb5530435ca21e0f5fbe3e33ce28a8a5fba93f0a18285caec6d3da35"
     },
     {
       "path": "reports/local_artifacts.json",
@@ -713,8 +718,8 @@
     },
     {
       "path": "reports/snapshot_validation.json",
-      "bytes": 1416,
-      "sha256": "fe5c36bf648ffd59265ddbd6ffb2803479ec1fe6406225740e02929c4d7a1685"
+      "bytes": 2050,
+      "sha256": "54b93f21995744bcd2e2a5fe68d59837aef505eeed64117f70baebb01eb0a705"
     },
     {
       "path": "reports/upstream_revisions.json",

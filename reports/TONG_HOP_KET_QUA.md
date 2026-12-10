@@ -2,6 +2,8 @@
 
 Chốt báo cáo ngày 10/12/2026; số liệu thí nghiệm thực hiện ngày 09/12/2026. Báo cáo này hợp nhất proposal 1/2 ban đầu, phân tích CV, robustness, gradient ảnh, và hai can thiệp layer cuối. Các báo cáo từng đợt giữ nguyên thời điểm viết; những câu “đang chạy/chờ xác nhận” trong tài liệu lịch sử không thay thế kết quả xác nhận đã hoàn tất dưới đây.
 
+Bản giải thích bằng ngôn ngữ dễ hiểu, có ví dụ: [SUMMARY.md](../SUMMARY.md).
+
 ## 1. Kết luận chính và mức độ bằng chứng
 
 | Câu hỏi | Kết quả | Insight thu được |

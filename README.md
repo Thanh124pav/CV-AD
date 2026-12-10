@@ -1,5 +1,7 @@
 # CV-AD — visual grounding và trajectory scoring
 
+[Giải thích dễ hiểu: SUMMARY.md](SUMMARY.md) — đọc ý nghĩa kết quả và ví dụ trước.
+
 [Tổng hợp toàn bộ kết quả, insight và giới hạn](reports/TONG_HOP_KET_QUA.md) — chốt ngày 10/12/2026.
 
 | Nhóm nghiên cứu | Báo cáo |

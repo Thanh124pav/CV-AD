@@ -30,5 +30,19 @@
     "gradient_lora_temporal_quality_delta_pp": 0.31552287011606617
   },
   "errors": [],
-  "scope": "Static syntax/JSON/main-link/credential-pattern checks and recorded numerical evidence; no GPU jobs or training rerun. NaN in legacy numerical JSON is parsed using Python json."
+  "scope": "Static syntax/JSON/main-link/credential-pattern checks and recorded numerical evidence; no GPU jobs or training rerun. NaN in legacy numerical JSON is parsed using Python json.",
+  "plain_language_summary": {
+    "status": "passed",
+    "utc": "2026-12-10T11:56:58Z",
+    "main_links_checked": 56,
+    "accuracy_from_original_metric_json": {
+      "DrivoR/one_fully_valid_other_not": 98.20079528545487,
+      "DrivoR/both_fully_valid": 57.2618598974105,
+      "GTRS-Aug/one_fully_valid_other_not": 93.33717271136598,
+      "GTRS-Aug/both_fully_valid": 58.459991877289696,
+      "two_scorer_mean/one_fully_valid_other_not": 95.76898399841042,
+      "two_scorer_mean/both_fully_valid": 57.8609258873501
+    },
+    "examples": "Illustrative A/B examples explicitly identified, not measured scene descriptions."
+  }
 }
