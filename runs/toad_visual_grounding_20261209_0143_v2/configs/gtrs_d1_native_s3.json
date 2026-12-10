@@ -1,0 +1,170 @@
+{
+  "name": "gtrs_d1_native_s3",
+  "depth": 1,
+  "setting": "native",
+  "seed": 3,
+  "best_epoch": 15,
+  "val_new_acc": 0.7150181235457236,
+  "val_regret": 0.433411180973053,
+  "scale": 0.7362274527549744,
+  "offset": 12.230161630908697,
+  "history": [
+    {
+      "epoch": 0,
+      "val_new_acc": 0.6596596943563959,
+      "val_regret": 0.46086305379867554
+    },
+    {
+      "epoch": 1,
+      "val_new_acc": 0.6857965177708821,
+      "val_regret": 0.5731886625289917
+    },
+    {
+      "epoch": 2,
+      "val_new_acc": 0.688059152738618,
+      "val_regret": 0.5699877738952637
+    },
+    {
+      "epoch": 3,
+      "val_new_acc": 0.6934129656205688,
+      "val_regret": 0.5355050563812256
+    },
+    {
+      "epoch": 4,
+      "val_new_acc": 0.7024495140753484,
+      "val_regret": 0.46653950214385986
+    },
+    {
+      "epoch": 5,
+      "val_new_acc": 0.7143194158202725,
+      "val_regret": 0.4329882860183716
+    },
+    {
+      "epoch": 6,
+      "val_new_acc": 0.7082054925840797,
+      "val_regret": 0.4329882860183716
+    },
+    {
+      "epoch": 7,
+      "val_new_acc": 0.7090703234740632,
+      "val_regret": 0.4329882860183716
+    },
+    {
+      "epoch": 8,
+      "val_new_acc": 0.7096070670750166,
+      "val_regret": 0.4329882860183716
+    },
+    {
+      "epoch": 9,
+      "val_new_acc": 0.696975922753246,
+      "val_regret": 0.46653950214385986
+    },
+    {
+      "epoch": 10,
+      "val_new_acc": 0.702887972668216,
+      "val_regret": 0.46653950214385986
+    },
+    {
+      "epoch": 11,
+      "val_new_acc": 0.7139567511726913,
+      "val_regret": 0.46653950214385986
+    },
+    {
+      "epoch": 12,
+      "val_new_acc": 0.7133533245199875,
+      "val_regret": 0.3989284038543701
+    },
+    {
+      "epoch": 13,
+      "val_new_acc": 0.7116598700443845,
+      "val_regret": 0.3989284038543701
+    },
+    {
+      "epoch": 14,
+      "val_new_acc": 0.7124330848583279,
+      "val_regret": 0.3989284038543701
+    },
+    {
+      "epoch": 15,
+      "val_new_acc": 0.7150181235457236,
+      "val_regret": 0.433411180973053
+    },
+    {
+      "epoch": 16,
+      "val_new_acc": 0.6989587923667716,
+      "val_regret": 0.3989284038543701
+    },
+    {
+      "epoch": 17,
+      "val_new_acc": 0.7084166583457788,
+      "val_regret": 0.4168221950531006
+    },
+    {
+      "epoch": 18,
+      "val_new_acc": 0.6998053336999078,
+      "val_regret": 0.3989284038543701
+    },
+    {
+      "epoch": 19,
+      "val_new_acc": 0.6887936482577823,
+      "val_regret": 0.3716666102409363
+    },
+    {
+      "epoch": 20,
+      "val_new_acc": 0.6975979919804602,
+      "val_regret": 0.3823394477367401
+    },
+    {
+      "epoch": 21,
+      "val_new_acc": 0.7065814267663801,
+      "val_regret": 0.4014381170272827
+    },
+    {
+      "epoch": 22,
+      "val_new_acc": 0.7116104866536549,
+      "val_regret": 0.402844101190567
+    },
+    {
+      "epoch": 23,
+      "val_new_acc": 0.6968925378351765,
+      "val_regret": 0.43739771842956543
+    },
+    {
+      "epoch": 24,
+      "val_new_acc": 0.6718888564877162,
+      "val_regret": 0.34415748715400696
+    },
+    {
+      "epoch": 25,
+      "val_new_acc": 0.6905916276443497,
+      "val_regret": 0.3765788674354553
+    },
+    {
+      "epoch": 26,
+      "val_new_acc": 0.6952705542787531,
+      "val_regret": 0.3998599648475647
+    },
+    {
+      "epoch": 27,
+      "val_new_acc": 0.698774372716671,
+      "val_regret": 0.40567535161972046
+    },
+    {
+      "epoch": 28,
+      "val_new_acc": 0.7019313219759951,
+      "val_regret": 0.40426939725875854
+    },
+    {
+      "epoch": 29,
+      "val_new_acc": 0.6944837669942628,
+      "val_regret": 0.3714192807674408
+    },
+    {
+      "epoch": 30,
+      "val_new_acc": 0.7102604618653398,
+      "val_regret": 0.3714192807674408
+    }
+  ],
+  "params": 46729,
+  "scope": "GTRS scorer decoder prefixes; native supervision is top64 fixed-vocabulary diagnostic subset"
+}

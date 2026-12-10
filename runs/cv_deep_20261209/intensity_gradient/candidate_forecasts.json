@@ -1,0 +1,30 @@
+{
+  "model": "verified_joint_both_s2",
+  "scope": "201 planned trajectories predicted in batches per same start; candidate branch futures unavailable, so no candidate accuracy is reported. Only actual logged-plan forecast is compared with real future camera GT.",
+  "scenes": [
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "candidates": 201,
+      "forecast_mean_std": 0.005173827987164259,
+      "logged_plan_rmse": 0.07033179700374603,
+      "candidate_GT_available": 0
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "candidates": 201,
+      "forecast_mean_std": 0.005075102671980858,
+      "logged_plan_rmse": 0.1459231823682785,
+      "candidate_GT_available": 0
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "candidates": 201,
+      "forecast_mean_std": 0.0036885454319417477,
+      "logged_plan_rmse": 0.0701211541891098,
+      "candidate_GT_available": 0
+    }
+  ]
+}

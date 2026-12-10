@@ -1,0 +1,17 @@
+{
+  "completed_utc": "2026-12-09T02:55:01.783608+00:00",
+  "status": "completed_preliminary_cycle",
+  "scenes": 157,
+  "train": 89,
+  "validation": 29,
+  "test": 39,
+  "test_logs": 3,
+  "canonical_labels": 31557,
+  "trained_heads": 72,
+  "full_epdms": false,
+  "online_intervention_validation_gate_passes": 0,
+  "report": "/mnt/data/thanhpv/CV-AD/runs/toad_visual_grounding_20261209_0143_v2/FINAL_REPORT.md",
+  "final_review_utc": "2026-12-09T02:58:02.291298+00:00",
+  "figures": 9,
+  "audit": "passed"
+}

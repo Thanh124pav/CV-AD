@@ -1,0 +1,1922 @@
+[
+  {
+    "name": "summary_b12_dec4_w128_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w128_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_pair_s2",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_pair_s2",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_pair_s2",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_pair_s2",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_hardtop_s2",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_hardtop_s2",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_hardtop_s2",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_hardtop_s2",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w128_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w128_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_pair_s3",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_pair_s3",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_pair_s3",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_pair_s3",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_hardtop_s3",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_hardtop_s3",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_hardtop_s3",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_hardtop_s3",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w128_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w128_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w128_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w128_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w128_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w128_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w128_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w128_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w128_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w128_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w128_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w128_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w128_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w128_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w128_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w128_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w128_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_pair_s5",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_pair_s5",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_pair_s5",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_pair_s5",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec4_w512_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec1_w512_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec2_w512_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b12_dec3_w512_hardtop_s5",
+    "model": "drivor_summary_12",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec4_w512_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec1_w512_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec2_w512_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b3_dec3_w512_hardtop_s5",
+    "model": "drivor_summary_3",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec4_w512_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec1_w512_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec2_w512_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b6_dec3_w512_hardtop_s5",
+    "model": "drivor_summary_6",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec4_w512_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec1_w512_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec2_w512_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "summary_b9_dec3_w512_hardtop_s5",
+    "model": "drivor_summary_9",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  }
+]

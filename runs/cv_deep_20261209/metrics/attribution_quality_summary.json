@@ -1,0 +1,1216 @@
+{
+  "counts": {
+    "eligible_scenes": 75,
+    "valid_pairs": 144,
+    "invalid_pairs": 6
+  },
+  "summary": {
+    "val/wrong": {
+      "mean": -0.2256070841913638,
+      "scene_ci": [
+        -3.645247335926346,
+        2.8158631528201306
+      ],
+      "n": 23,
+      "log_ci": [
+        -1.8547452837228775,
+        0.6432666222254435
+      ],
+      "logs": 2
+    },
+    "val/correct_margin_novelty_matched": {
+      "mean": -4.306727608044942,
+      "scene_ci": [
+        -8.769045182069144,
+        -0.2556447674830759
+      ],
+      "n": 24,
+      "log_ci": [
+        -4.954508304595947,
+        -3.9828372597694397
+      ],
+      "logs": 2
+    },
+    "test/wrong": {
+      "mean": 0.2769294215573205,
+      "scene_ci": [
+        -3.3615455446143945,
+        4.081011261873766
+      ],
+      "n": 36,
+      "log_ci": [
+        -1.1057896112140857,
+        6.3966364622116085
+      ],
+      "logs": 3
+    },
+    "test/correct_margin_novelty_matched": {
+      "mean": -3.930064426886069,
+      "scene_ci": [
+        -8.12576322023933,
+        -0.3053526399908882
+      ],
+      "n": 37,
+      "log_ci": [
+        -7.278967714309692,
+        -3.293612798055013
+      ],
+      "logs": 3
+    }
+  },
+  "per_scene": [
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -2.1967661380767822
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -1.257585048675537
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.4180755615234375
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -34.734214782714844
+    },
+    {
+      "token": "0402fbb7cdba5843",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -1.5558608770370483
+    },
+    {
+      "token": "0402fbb7cdba5843",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -3.457062005996704
+    },
+    {
+      "token": "0b851ad2bf9c54b9",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.5991926193237305
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -2.5876200199127197
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 2.9602694511413574
+    },
+    {
+      "token": "10de7b2544d459e3",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -0.19147968292236328
+    },
+    {
+      "token": "10de7b2544d459e3",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -2.0890815258026123
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.007475852966308594
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.0065724849700927734
+    },
+    {
+      "token": "1e599cf93cd75be8",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -25.095579147338867
+    },
+    {
+      "token": "1e599cf93cd75be8",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 1.3035368919372559
+    },
+    {
+      "token": "2668022597a75fb6",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -4.901227951049805
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.7075710296630859
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -1.9684808254241943
+    },
+    {
+      "token": "2de27854c5205d9e",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -1.2611684799194336
+    },
+    {
+      "token": "2de27854c5205d9e",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.1949748992919922
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 0.9935722351074219
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 21.836243629455566
+    },
+    {
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -1.7279634475708008
+    },
+    {
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -1.4018439054489136
+    },
+    {
+      "token": "33788852eea65fcb",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -11.918742179870605
+    },
+    {
+      "token": "33788852eea65fcb",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.43563365936279297
+    },
+    {
+      "token": "3c59740acdca5ee5",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -0.4497246742248535
+    },
+    {
+      "token": "3c59740acdca5ee5",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 0.9779694080352783
+    },
+    {
+      "token": "3d13df030bcb5b5e",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -2.329365849494934
+    },
+    {
+      "token": "3d13df030bcb5b5e",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.14738309383392334
+    },
+    {
+      "token": "41956c659d155d68",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 6.629624605178833
+    },
+    {
+      "token": "41956c659d155d68",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 1.2362124919891357
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 3.8568313121795654
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 0.04282188415527344
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 7.946861743927002
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -3.5183372497558594
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -1.3089871406555176
+    },
+    {
+      "token": "4a55f54c78365c9a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -0.7736532688140869
+    },
+    {
+      "token": "4a55f54c78365c9a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.6112937927246094
+    },
+    {
+      "token": "53fc77c0bc345bbb",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -12.620096206665039
+    },
+    {
+      "token": "53fc77c0bc345bbb",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -4.906826972961426
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.3514895439147949
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -56.13080406188965
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 0.26566457748413086
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 2.1852669715881348
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -28.146785736083984
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.5311908721923828
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -3.713163375854492
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -21.130235195159912
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -3.3968539237976074
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.38428783416748047
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -6.971992492675781
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -0.3417656421661377
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 8.610637664794922
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -1.3821132183074951
+    },
+    {
+      "token": "6a2761ac326e5b26",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -3.7271907329559326
+    },
+    {
+      "token": "6a2761ac326e5b26",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 12.967883348464966
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -5.5434393882751465
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -3.972749710083008
+    },
+    {
+      "token": "6e054e6e2b7752c0",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 2.4897282123565674
+    },
+    {
+      "token": "6e054e6e2b7752c0",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 7.4806318283081055
+    },
+    {
+      "token": "71d941d33d82589f",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 5.154797315597534
+    },
+    {
+      "token": "71d941d33d82589f",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 13.244256734848022
+    },
+    {
+      "token": "749ece6151315034",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 4.772406578063965
+    },
+    {
+      "token": "749ece6151315034",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -1.1547374725341797
+    },
+    {
+      "token": "75a725adfee557d8",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -29.21047592163086
+    },
+    {
+      "token": "75a725adfee557d8",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -2.1452221870422363
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.3648512363433838
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -4.318770408630371
+    },
+    {
+      "token": "7807f1ea3d905e8b",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.9108455181121826
+    },
+    {
+      "token": "7807f1ea3d905e8b",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -0.8458764553070068
+    },
+    {
+      "token": "7fd4fb1901655a01",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -0.7855134010314941
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 26.738983154296875
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.48763132095336914
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -2.4441299438476562
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -19.989999771118164
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 0.039598941802978516
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.16049408912658691
+    },
+    {
+      "token": "83186d5cf00e5d0f",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.33861541748046875
+    },
+    {
+      "token": "83186d5cf00e5d0f",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -6.527987718582153
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -0.29209280014038086
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -1.494832992553711
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.44315671920776367
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.07738161087036133
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -1.3431377410888672
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -0.8129708766937256
+    },
+    {
+      "token": "8b3da5f930d55483",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 2.073500394821167
+    },
+    {
+      "token": "8b3da5f930d55483",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -15.128775596618652
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -21.48597502708435
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -4.702561855316162
+    },
+    {
+      "token": "902b0cb1a36951ea",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 1.0381535291671753
+    },
+    {
+      "token": "902b0cb1a36951ea",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -21.7441086769104
+    },
+    {
+      "token": "9c267aea99365272",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -5.01998496055603
+    },
+    {
+      "token": "9c267aea99365272",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 1.3242425918579102
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 40.300676345825195
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 4.868862152099609
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -2.238813281059265
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -1.9441807270050049
+    },
+    {
+      "token": "ac14c97529115cb3",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 1.5913960933685303
+    },
+    {
+      "token": "ac14c97529115cb3",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 1.4683475494384766
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -14.273199081420898
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -15.999764680862427
+    },
+    {
+      "token": "b091f9d06ef952a4",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -4.77190899848938
+    },
+    {
+      "token": "b091f9d06ef952a4",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -5.365726947784424
+    },
+    {
+      "token": "b1c089e7fe265a02",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 10.594565391540527
+    },
+    {
+      "token": "b1c089e7fe265a02",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -11.028761625289917
+    },
+    {
+      "token": "b5a417f2def455bb",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 256,
+      "top_minus_random_aligned_margin": 0.5843031406402588
+    },
+    {
+      "token": "b5a417f2def455bb",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -1.352187156677246
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.12287664413452148
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 0.0040318965911865234
+    },
+    {
+      "token": "bef1a361d05e545b",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 4.23256778717041
+    },
+    {
+      "token": "bef1a361d05e545b",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.2569124698638916
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 1.3888719081878662
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -12.19201135635376
+    },
+    {
+      "token": "c50d8ddf96705e63",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 3.701775550842285
+    },
+    {
+      "token": "c50d8ddf96705e63",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 12.943805694580078
+    },
+    {
+      "token": "c82951e08ea7566a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -0.871767520904541
+    },
+    {
+      "token": "c82951e08ea7566a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -1.6449625492095947
+    },
+    {
+      "token": "d3b649a284c65a75",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -2.6002132892608643
+    },
+    {
+      "token": "d3b649a284c65a75",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 6.384251594543457
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 0.9622163772583008
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -20.527053833007812
+    },
+    {
+      "token": "d55fa530d4ca5cc5",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -0.07411551475524902
+    },
+    {
+      "token": "d55fa530d4ca5cc5",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 1.5068044662475586
+    },
+    {
+      "token": "d77c0dc5e2fb5366",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 256,
+      "top_minus_random_aligned_margin": -3.762908458709717
+    },
+    {
+      "token": "d77c0dc5e2fb5366",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -3.3776798248291016
+    },
+    {
+      "token": "ea4a8d9f99c85f81",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -7.027998208999634
+    },
+    {
+      "token": "ea4a8d9f99c85f81",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -4.7603559494018555
+    },
+    {
+      "token": "eceade9b28af5494",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 18.27795147895813
+    },
+    {
+      "token": "eceade9b28af5494",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -7.264043807983398
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -0.9109697341918945
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 0.272078275680542
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 0.27766847610473633
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 2.6563587188720703
+    },
+    {
+      "token": "f6be3c0bb8e35f65",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 4.5305023193359375
+    },
+    {
+      "token": "f6be3c0bb8e35f65",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -26.49738311767578
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 16,
+      "top_minus_random_aligned_margin": 5.490870475769043
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": 10.524962663650513
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": 25.233430862426758
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 64,
+      "top_minus_random_aligned_margin": 9.319387435913086
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 128,
+      "top_minus_random_aligned_margin": -1.4377846717834473
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 16,
+      "top_minus_random_aligned_margin": -18.071935176849365
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "steps": 64,
+      "top_minus_random_aligned_margin": -4.665847063064575
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "steps": 32,
+      "top_minus_random_aligned_margin": -4.923537254333496
+    }
+  ],
+  "scope": "Only pairs passing abs completeness <= .05 + .1*abs(score_delta); deletion uses blurred baseline and current clean labels as sensitivity, not physical counterfactual."
+}

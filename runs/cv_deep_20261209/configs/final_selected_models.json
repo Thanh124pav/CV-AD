@@ -1,0 +1,503 @@
+{
+  "baselines": {
+    "drivor": {
+      "ooc": 0.6283529978012179,
+      "native": 0.6715667257712148,
+      "regret": 0.08793390238278577
+    },
+    "gtrs": {
+      "ooc": 0.625289572823231,
+      "native": 0.5277718853693389,
+      "regret": 0.1123999820969354
+    }
+  },
+  "selected": [
+    {
+      "name": "dec_drivor_d3_w128_pair_s3_e160",
+      "selection": "regret",
+      "config": {
+        "name": "dec_drivor_d3_w128_pair_s3_e160",
+        "model": "drivor",
+        "depth": 3,
+        "width": 128,
+        "objective": "pair",
+        "seed": 3,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7679733122731077,
+        "native": 0.7663482391789299,
+        "regret": 0.054827028307421456
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "drivor_intermediate_decoder"
+    },
+    {
+      "name": "dec_drivor_d4_w512_pair_s5_e160",
+      "selection": "regret",
+      "config": {
+        "name": "dec_drivor_d4_w512_pair_s5_e160",
+        "model": "drivor",
+        "depth": 4,
+        "width": 512,
+        "objective": "pair",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.750528699622072,
+        "native": 0.7496206190372849,
+        "regret": 0.05395012682881849
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "drivor_full_decoder"
+    },
+    {
+      "name": "dec_gtrs_d1_w128_pair_s5_e160",
+      "selection": "regret",
+      "config": {
+        "name": "dec_gtrs_d1_w128_pair_s5_e160",
+        "model": "gtrs",
+        "depth": 1,
+        "width": 128,
+        "objective": "pair",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.6842766942392136,
+        "native": 0.6275527970544224,
+        "regret": 0.1001460562492239
+      },
+      "gate": true,
+      "model": "gtrs",
+      "family": "gtrs_intermediate_decoder"
+    },
+    {
+      "name": "dec_gtrs_d3_w512_hardtop_s2_e480",
+      "selection": "regret",
+      "config": {
+        "name": "dec_gtrs_d3_w512_hardtop_s2_e480",
+        "model": "gtrs",
+        "depth": 3,
+        "width": 512,
+        "objective": "hardtop",
+        "seed": 2,
+        "epochs": 480,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7317842479263034,
+        "native": 0.8214438117068746,
+        "regret": 0.07137983831866034
+      },
+      "gate": true,
+      "model": "gtrs",
+      "family": "gtrs_full_decoder"
+    },
+    {
+      "name": "rep_decoder_pair_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rep_decoder_pair_s2",
+        "mode": "decoder",
+        "objective": "pair",
+        "seed": 2,
+        "lr": 3e-05,
+        "aux_weight": 0.2,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.764412799384445,
+        "native": 0.7453387140828583,
+        "regret": 0.09254327313653354
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "representation_decoder"
+    },
+    {
+      "name": "rep_head_pair_s3",
+      "selection": "regret",
+      "config": {
+        "name": "rep_head_pair_s3",
+        "mode": "head",
+        "objective": "pair",
+        "seed": 3,
+        "lr": 3e-05,
+        "aux_weight": 0.2,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.7646236382424831,
+        "native": 0.7590138231337603,
+        "regret": 0.10356875945781839
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "representation_head"
+    },
+    {
+      "name": "rep_lora_both_hardtop_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rep_lora_both_hardtop_s2",
+        "mode": "lora_both",
+        "objective": "hardtop",
+        "seed": 2,
+        "lr": 3e-05,
+        "aux_weight": 0.2,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.7588676179626158,
+        "native": 0.767424291565216,
+        "regret": 0.06380093714286542
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "representation_lora_both"
+    },
+    {
+      "name": "rep_lora_hardtop_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rep_lora_hardtop_s2",
+        "mode": "lora",
+        "objective": "hardtop",
+        "seed": 2,
+        "lr": 3e-05,
+        "aux_weight": 0.2,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.6879819298961333,
+        "native": 0.6684331670736096,
+        "regret": 0.08804841699271367
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "representation_lora"
+    },
+    {
+      "name": "rep_lora_matching_hardtop_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rep_lora_matching_hardtop_s2",
+        "mode": "lora_matching",
+        "objective": "hardtop",
+        "seed": 2,
+        "lr": 3e-05,
+        "aux_weight": 0.2,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.7729141363607985,
+        "native": 0.7774089048283973,
+        "regret": 0.060953954170490134
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "representation_lora_matching"
+    },
+    {
+      "name": "rep_lora_semantic_hardtop_s2_lr0.0001_aux1.0",
+      "selection": "regret",
+      "config": {
+        "name": "rep_lora_semantic_hardtop_s2_lr0.0001_aux1.0",
+        "mode": "lora_semantic",
+        "objective": "hardtop",
+        "seed": 2,
+        "lr": 0.0001,
+        "aux_weight": 1.0,
+        "steps": 2400,
+        "patience_steps": 800
+      },
+      "val": {
+        "ooc": 0.8011170290410519,
+        "native": 0.7825132645999214,
+        "regret": 0.08144724369049072
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "representation_lora_semantic"
+    },
+    {
+      "name": "spatial_d3_attention_pair_s5",
+      "selection": "regret",
+      "config": {
+        "name": "spatial_d3_attention_pair_s5",
+        "depth": 3,
+        "mode": "attention",
+        "objective": "pair",
+        "seed": 5,
+        "epochs": 100,
+        "width": 128
+      },
+      "val": {
+        "ooc": 0.7416711593312877,
+        "native": 0.7195981913911444,
+        "regret": 0.11517357209633136
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "spatial_attention"
+    },
+    {
+      "name": "spatial_d9_geometry_hardtop_s3",
+      "selection": "regret",
+      "config": {
+        "name": "spatial_d9_geometry_hardtop_s3",
+        "depth": 9,
+        "mode": "geometry",
+        "objective": "hardtop",
+        "seed": 3,
+        "epochs": 100,
+        "width": 128
+      },
+      "val": {
+        "ooc": 0.6920945388930184,
+        "native": 0.6802221137498107,
+        "regret": 0.05655301439351049
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "spatial_geometry"
+    },
+    {
+      "name": "spatial_d6_global_hardtop_s2",
+      "selection": "regret",
+      "config": {
+        "name": "spatial_d6_global_hardtop_s2",
+        "depth": 6,
+        "mode": "global",
+        "objective": "hardtop",
+        "seed": 2,
+        "epochs": 100,
+        "width": 128
+      },
+      "val": {
+        "ooc": 0.7194743417203426,
+        "native": 0.6850607887442622,
+        "regret": 0.1547060752737111
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "spatial_global"
+    },
+    {
+      "name": "summary_b12_dec4_w512_pair_s5",
+      "selection": "regret",
+      "config": {
+        "name": "summary_b12_dec4_w512_pair_s5",
+        "model": "drivor_summary_12",
+        "depth": 4,
+        "width": 512,
+        "objective": "pair",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7773332960371461,
+        "native": 0.7763927840029022,
+        "regret": 0.05395012682881849
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "summary_12"
+    },
+    {
+      "name": "summary_b3_dec4_w512_pair_s5",
+      "selection": "regret",
+      "config": {
+        "name": "summary_b3_dec4_w512_pair_s5",
+        "model": "drivor_summary_3",
+        "depth": 4,
+        "width": 512,
+        "objective": "pair",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.782181353058799,
+        "native": 0.8038827883678356,
+        "regret": 0.04477602243423462
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "summary_3"
+    },
+    {
+      "name": "summary_b6_dec3_w512_hardtop_s2",
+      "selection": "regret",
+      "config": {
+        "name": "summary_b6_dec3_w512_hardtop_s2",
+        "model": "drivor_summary_6",
+        "depth": 3,
+        "width": 512,
+        "objective": "hardtop",
+        "seed": 2,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7822278451640159,
+        "native": 0.800592150040237,
+        "regret": 0.04478756723732784
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "summary_6"
+    },
+    {
+      "name": "summary_b9_dec3_w128_hardtop_s5",
+      "selection": "regret",
+      "config": {
+        "name": "summary_b9_dec3_w128_hardtop_s5",
+        "model": "drivor_summary_9",
+        "depth": 3,
+        "width": 128,
+        "objective": "hardtop",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7644539142825774,
+        "native": 0.7464956226426044,
+        "regret": 0.05556707135562239
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "summary_9"
+    },
+    {
+      "name": "control_components_only_w512_listwise_s5",
+      "selection": "regret",
+      "config": {
+        "name": "control_components_only_w512_listwise_s5",
+        "model": "components_only",
+        "depth": 1,
+        "width": 512,
+        "objective": "listwise",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7587937860350523,
+        "native": 0.7778148512921429,
+        "regret": 0.0508334102301762
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "components_only"
+    },
+    {
+      "name": "control_components_trajectory_w128_listwise_s5",
+      "selection": "regret",
+      "config": {
+        "name": "control_components_trajectory_w128_listwise_s5",
+        "model": "components_trajectory",
+        "depth": 1,
+        "width": 128,
+        "objective": "listwise",
+        "seed": 5,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.8078058696618038,
+        "native": 0.8329910401953384,
+        "regret": 0.04614604547105987
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "components_trajectory"
+    },
+    {
+      "name": "control_trajectory_only_w0_hardtop_s3",
+      "selection": "regret",
+      "config": {
+        "name": "control_trajectory_only_w0_hardtop_s3",
+        "model": "trajectory_only",
+        "depth": 1,
+        "width": 0,
+        "objective": "hardtop",
+        "seed": 3,
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.5735619954232659,
+        "native": 0.6200422912037798,
+        "regret": 0.17299140938397112
+      },
+      "gate": false,
+      "model": "drivor",
+      "family": "trajectory_only"
+    },
+    {
+      "name": "rehead_lora_adapter2_pair_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rehead_lora_adapter2_pair_s2",
+        "model": "rep_lora_pair_s2",
+        "depth": 4,
+        "width": 128,
+        "objective": "pair",
+        "seed": 2,
+        "adapter_seed": 2,
+        "adapter_mode": "lora",
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7430805398949555,
+        "native": 0.7479049776614245,
+        "regret": 0.06834199921838169
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "refit_lora"
+    },
+    {
+      "name": "rehead_lora_matching_adapter3_pair_s2",
+      "selection": "regret",
+      "config": {
+        "name": "rehead_lora_matching_adapter3_pair_s2",
+        "model": "rep_lora_matching_pair_s3",
+        "depth": 4,
+        "width": 128,
+        "objective": "pair",
+        "seed": 2,
+        "adapter_seed": 3,
+        "adapter_mode": "lora_matching",
+        "epochs": 160,
+        "patience": 40
+      },
+      "val": {
+        "ooc": 0.7630080437021596,
+        "native": 0.7660088566065367,
+        "regret": 0.053621489426185345
+      },
+      "gate": true,
+      "model": "drivor",
+      "family": "refit_lora_matching"
+    }
+  ],
+  "selected_utc": "2026-12-09T13:05:11Z",
+  "rule": "Val regret; prefer full joint-gate pass; one representative per family. Fresh labels not accessed before writing this file."
+}

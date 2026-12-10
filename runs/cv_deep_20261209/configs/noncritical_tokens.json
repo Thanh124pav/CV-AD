@@ -1,0 +1,25 @@
+{
+  "doses": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "depths": [
+    0,
+    6,
+    11
+  ],
+  "random_seeds": [
+    17,
+    29,
+    43
+  ],
+  "grid": [
+    48,
+    82
+  ],
+  "prefix_kept": 21,
+  "deadline": "2026-12-09 12:55 UTC",
+  "image_control": "zero normalized RGB == ImageNet mean",
+  "scope": "old exploratory test then old validation, no new confirmation outcomes"
+}

@@ -1,0 +1,8 @@
+{
+  "selected": {
+    "recurrence": "repeat_l11",
+    "amplification": "gain_critical_l9_a2.0_p0.25"
+  },
+  "criterion": "validation valid-only OOC pair accuracy, tie-break lower top1 regret",
+  "utc": "2026-12-09T13:20:01Z"
+}

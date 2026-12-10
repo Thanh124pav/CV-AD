@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/gradient_dense_pipeline.py",
+  "service_pid": 3782255,
+  "slurm_job": "69465",
+  "slurm_step": "57",
+  "attempt": 1,
+  "status": "failed",
+  "started_utc": "2026-12-09T11:38:51Z",
+  "child_pid": 3782271,
+  "returncode": -15,
+  "ended_utc": "2026-12-09T11:57:15Z"
+}

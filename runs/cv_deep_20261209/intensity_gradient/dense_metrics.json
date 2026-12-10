@@ -1,0 +1,148 @@
+{
+  "summary": {
+    "full_3_current": {
+      "seeds": 3,
+      "current_spatial_mae": 0.009990195122857889,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.2054976373910904,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5435038805007935,
+      "moving_ROI_It_rmse": 0.18448829154173532,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_3_cv_history": {
+      "seeds": 3,
+      "current_spatial_mae": 0.005827018215010564,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20648810267448425,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5430450638135275,
+      "moving_ROI_It_rmse": 0.18527143200238547,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_3_history": {
+      "seeds": 3,
+      "current_spatial_mae": 0.010190672551592192,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20744271576404572,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5403068463007609,
+      "moving_ROI_It_rmse": 0.18614624440670013,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_3_zero": {
+      "seeds": 3,
+      "current_spatial_mae": 0.018069496378302574,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20647054413954416,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.4997745454311371,
+      "moving_ROI_It_rmse": 0.1853547841310501,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_12_current": {
+      "seeds": 3,
+      "current_spatial_mae": 0.0160861120869716,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.2058253288269043,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5292526880900065,
+      "moving_ROI_It_rmse": 0.1846958597501119,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_12_cv_history": {
+      "seeds": 3,
+      "current_spatial_mae": 0.007476393133401871,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20803092420101166,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5282626748085022,
+      "moving_ROI_It_rmse": 0.1861534317334493,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_12_history": {
+      "seeds": 3,
+      "current_spatial_mae": 0.01626783733566602,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20594250659147897,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.5291882356007894,
+      "moving_ROI_It_rmse": 0.1844795197248459,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    },
+    "full_12_zero": {
+      "seeds": 3,
+      "current_spatial_mae": 0.018069496378302574,
+      "current_spatial_zero_mae": 0.01764395646750927,
+      "future_It_rmse": 0.20647054413954416,
+      "zero_change_It_rmse": 0.20643869042396545,
+      "future_It_sign": 0.4997745454311371,
+      "moving_ROI_It_rmse": 0.1853547841310501,
+      "split_windows": {
+        "train": 355,
+        "val": 116,
+        "test": 155
+      }
+    }
+  },
+  "correlations": {
+    "full_d3_current": {
+      "scenes": 39,
+      "spearman": 0.09006800912063433,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    },
+    "full_d3_history": {
+      "scenes": 39,
+      "spearman": 0.10085799760292974,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    },
+    "full_d3_cv_history": {
+      "scenes": 39,
+      "spearman": 0.09597410807936445,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    },
+    "full_d12_current": {
+      "scenes": 39,
+      "spearman": 0.09006800912063433,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    },
+    "full_d12_history": {
+      "scenes": 39,
+      "spearman": 0.09563337160097615,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    },
+    "full_d12_cv_history": {
+      "scenes": 39,
+      "spearman": 0.10574188712649503,
+      "note": "Exploratory association: logged-plan gradient error versus no-aux ranking regret across candidate sets. No causal interpretation."
+    }
+  }
+}

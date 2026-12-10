@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-09T12:06:25Z",
+  "reason": "Frozen-feature forecast/auxiliary heads do not establish representation-formation causality. Add matched direct vision LoRA adaptation.",
+  "modes": [
+    "none",
+    "temporal",
+    "spatial",
+    "both",
+    "shuffled_temporal",
+    "factorized_temporal"
+  ],
+  "seeds": [
+    2,
+    3,
+    5
+  ],
+  "steps": 400,
+  "head_lr": 0.0003,
+  "lora_lr": 1e-05,
+  "aux_weight": 0.1,
+  "warm_start": "Same verified no-aux ranking shared/readout per seed; same verified both-aux camera/forecast branch per seed in every arm, including no-aux.",
+  "selection": "old validation regret, includes identical initial warm-start state; no fresh tuning",
+  "stop": "12:55UTC",
+  "supplementary_confirmation": "Only complete 3seed current-input arms after13:05; no fitting after labels open",
+  "resource_priority": "Pause old representation hyperparameter sweep after first new GPU step; independent12:55 resume watchdog and finally-resume safeguard."
+}

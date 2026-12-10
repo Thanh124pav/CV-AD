@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/gradient_fetch.py",
+  "service_pid": 3776882,
+  "slurm_job": "69465",
+  "slurm_step": "50",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T11:22:46Z",
+  "child_pid": 3776906,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T11:32:49Z"
+}

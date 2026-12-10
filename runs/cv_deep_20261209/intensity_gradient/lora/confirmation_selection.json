@@ -1,0 +1,24 @@
+{
+  "models": [
+    "none_s2",
+    "none_s3",
+    "none_s5",
+    "temporal_s2",
+    "temporal_s3",
+    "temporal_s5",
+    "spatial_s2",
+    "spatial_s3",
+    "spatial_s5",
+    "both_s2",
+    "both_s3",
+    "both_s5",
+    "shuffled_temporal_s2",
+    "shuffled_temporal_s3",
+    "shuffled_temporal_s5",
+    "factorized_temporal_s2",
+    "factorized_temporal_s3",
+    "factorized_temporal_s5"
+  ],
+  "rule": "Every prespecified complete3seed arm, nontruncated; old-validation regret state, includes initial warm-start option. No sealed selection.",
+  "selected_utc": "2026-12-09T12:55:00Z"
+}

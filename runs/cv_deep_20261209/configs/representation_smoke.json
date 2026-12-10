@@ -1,0 +1,1 @@
+[{"name": "smoke_rep_lora_both", "mode": "lora_both", "objective": "pair", "seed": 2, "lr": 3e-05, "aux_weight": 0.2, "steps": 2, "patience_steps": 800}]

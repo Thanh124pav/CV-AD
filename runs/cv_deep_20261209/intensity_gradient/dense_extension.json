@@ -1,0 +1,19 @@
+{
+  "committed_utc": "2026-12-09T11:37:35Z",
+  "trigger": "Pooled pilot probes remain near zero-change baseline; cannot distinguish pooling/decoding failure from missing visual information. No fresh outcomes opened.",
+  "depths": [
+    3,
+    12
+  ],
+  "dense_modes": [
+    "zero",
+    "current",
+    "history",
+    "cv_history"
+  ],
+  "positive_control": "Recover current-image signed spatial gradient using same head; future horizon remains0.5-4s",
+  "CV_cues": "Previous-current backward Farneback flow and measured past It/currentIxIy; no future pixel input",
+  "ROI": "Future GT amodal moving-object boxes, evaluation only",
+  "fitting_cutoff": "12:55UTC",
+  "supplementary_confirmation": "At13:05 evaluate fixed full-phase none/temporal/spatial/both/shuffled arms, seeds2,3,5, plus equal-weight3seed ensemble. Current-only inputs; no new model fitting after sealed outcomes."
+}

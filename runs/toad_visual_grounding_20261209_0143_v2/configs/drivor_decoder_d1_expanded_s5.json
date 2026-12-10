@@ -1,0 +1,100 @@
+{
+  "name": "drivor_decoder_d1_expanded_s5",
+  "depth": 1,
+  "setting": "expanded",
+  "seed": 5,
+  "best_epoch": 1,
+  "val_new_acc": 0.7280645720532826,
+  "val_regret": 0.2237684428691864,
+  "scale": 21.166528701782227,
+  "offset": -37.862180615668876,
+  "history": [
+    {
+      "epoch": 0,
+      "val_new_acc": 0.7217753366901131,
+      "val_regret": 0.2605368494987488
+    },
+    {
+      "epoch": 1,
+      "val_new_acc": 0.7280645720532826,
+      "val_regret": 0.2237684428691864
+    },
+    {
+      "epoch": 2,
+      "val_new_acc": 0.7187644181791829,
+      "val_regret": 0.2282271683216095
+    },
+    {
+      "epoch": 3,
+      "val_new_acc": 0.6904195094114571,
+      "val_regret": 0.20947715640068054
+    },
+    {
+      "epoch": 4,
+      "val_new_acc": 0.7067682091518236,
+      "val_regret": 0.21867698431015015
+    },
+    {
+      "epoch": 5,
+      "val_new_acc": 0.6916245413028033,
+      "val_regret": 0.21201035380363464
+    },
+    {
+      "epoch": 6,
+      "val_new_acc": 0.6892199874146071,
+      "val_regret": 0.15523983538150787
+    },
+    {
+      "epoch": 7,
+      "val_new_acc": 0.691149625857591,
+      "val_regret": 0.17431162297725677
+    },
+    {
+      "epoch": 8,
+      "val_new_acc": 0.7199118617283194,
+      "val_regret": 0.19115769863128662
+    },
+    {
+      "epoch": 9,
+      "val_new_acc": 0.6996539018452602,
+      "val_regret": 0.13183462619781494
+    },
+    {
+      "epoch": 10,
+      "val_new_acc": 0.7184142956323812,
+      "val_regret": 0.11966457217931747
+    },
+    {
+      "epoch": 11,
+      "val_new_acc": 0.7238369199242844,
+      "val_regret": 0.1518591344356537
+    },
+    {
+      "epoch": 12,
+      "val_new_acc": 0.7239366176038519,
+      "val_regret": 0.18982040882110596
+    },
+    {
+      "epoch": 13,
+      "val_new_acc": 0.7136497003381649,
+      "val_regret": 0.17625942826271057
+    },
+    {
+      "epoch": 14,
+      "val_new_acc": 0.7199248892852516,
+      "val_regret": 0.14974212646484375
+    },
+    {
+      "epoch": 15,
+      "val_new_acc": 0.7113881728623175,
+      "val_regret": 0.15750551223754883
+    },
+    {
+      "epoch": 16,
+      "val_new_acc": 0.7162794687768891,
+      "val_regret": 0.1737779974937439
+    }
+  ],
+  "params": 46729,
+  "scope": "DrivoR scorer decoder prefixes as matched functional-stage control to GTRS; frozen original native generator"
+}

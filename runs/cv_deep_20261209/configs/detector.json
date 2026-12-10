@@ -1,0 +1,15 @@
+{
+  "architecture": "torchvision fasterrcnn_resnet50_fpn",
+  "weights_url": "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+  "threshold": 0.5,
+  "agreement_iou": 0.5,
+  "classes": {
+    "1": "pedestrian",
+    "2": "bicycle",
+    "3": "vehicle",
+    "4": "bicycle",
+    "6": "vehicle",
+    "8": "vehicle"
+  },
+  "limitation": "COCO transfer detector; projected amodal annotation agreement, not visible-2D GT mAP."
+}

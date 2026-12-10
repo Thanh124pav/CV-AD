@@ -1,0 +1,77 @@
+[
+  {
+    "id": "correspondence_probes",
+    "args": [
+      "experiments/cv_deep/correspondence_probes.py"
+    ]
+  },
+  {
+    "id": "object_pairs",
+    "args": [
+      "experiments/cv_deep/object_pairs.py"
+    ]
+  },
+  {
+    "id": "token_transport",
+    "args": [
+      "experiments/cv_deep/token_transport.py"
+    ]
+  },
+  {
+    "id": "detection_audit",
+    "args": [
+      "experiments/cv_deep/detection_audit.py"
+    ]
+  },
+  {
+    "id": "heads_convergence",
+    "args": [
+      "experiments/cv_deep/head_diagnosis.py",
+      "--configs",
+      "runs/cv_deep_20261209/configs/heads_convergence.json"
+    ]
+  },
+  {
+    "id": "spatial_readout",
+    "args": [
+      "experiments/cv_deep/spatial_readout.py",
+      "--configs",
+      "runs/cv_deep_20261209/configs/spatial.json"
+    ]
+  },
+  {
+    "id": "fresh_drivor",
+    "args": [
+      "experiments/cv_deep/fresh_drivor.py"
+    ]
+  },
+  {
+    "id": "fresh_gtrs",
+    "args": [
+      "experiments/cv_deep/fresh_gtrs.py"
+    ]
+  },
+  {
+    "id": "fresh_common",
+    "args": [
+      "experiments/cv_deep/fresh_drivor.py",
+      "--common"
+    ]
+  },
+  {
+    "id": "representation_training",
+    "args": [
+      "experiments/cv_deep/representation_training.py",
+      "--configs",
+      "runs/cv_deep_20261209/configs/representation.json"
+    ]
+  },
+  {
+    "id": "heads_capacity",
+    "args": [
+      "experiments/cv_deep/head_diagnosis.py",
+      "--configs",
+      "runs/cv_deep_20261209/configs/heads_capacity.json"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "TOAD": {
+    "url": "https://github.com/valeoai/TOAD.git",
+    "commit": "cfa88e008080d0799b2859b5935c257048ec0adf",
+    "tracked_changes": ""
+  },
+  "GTRS": {
+    "url": "https://github.com/NVlabs/GTRS.git",
+    "commit": "92a740def80610e4096962d25cc837b21e72ef78",
+    "tracked_changes": ""
+  },
+  "SparseDriveV2": {
+    "url": "https://github.com/swc-17/SparseDriveV2.git",
+    "commit": "696ef77924eb9e0a4b4047d013a50e9854bfa026",
+    "tracked_changes": ""
+  },
+  "NAVSIM-official": {
+    "url": "https://github.com/autonomousvision/navsim.git",
+    "commit": "0a380a9063d7162ec93d0f51e9990ebac585f720",
+    "tracked_changes": ""
+  }
+}

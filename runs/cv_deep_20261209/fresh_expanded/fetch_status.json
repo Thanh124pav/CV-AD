@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "shard": "openscene_sensor_trainval_133",
+      "bytes_saved": 10361382,
+      "seconds": 90.79692506790161
+    },
+    {
+      "shard": "openscene_sensor_trainval_180",
+      "bytes_saved": 3029494,
+      "seconds": 4.510636568069458
+    },
+    {
+      "shard": "openscene_sensor_trainval_15",
+      "bytes_saved": 16735755,
+      "seconds": 90.42398452758789
+    },
+    {
+      "shard": "openscene_sensor_trainval_149",
+      "bytes_saved": 9439728,
+      "seconds": 30.582159519195557
+    },
+    {
+      "shard": "openscene_sensor_trainval_123",
+      "bytes_saved": 5388375,
+      "seconds": 35.36431431770325
+    },
+    {
+      "shard": "openscene_sensor_trainval_37",
+      "bytes_saved": 8615542,
+      "seconds": 41.818949699401855
+    },
+    {
+      "shard": "openscene_sensor_trainval_130",
+      "bytes_saved": 7680330,
+      "seconds": 67.25877571105957
+    },
+    {
+      "shard": "openscene_sensor_trainval_85",
+      "bytes_saved": 7574226,
+      "seconds": 107.44631242752075
+    },
+    {
+      "shard": "openscene_sensor_trainval_43",
+      "bytes_saved": 8049851,
+      "seconds": 56.577319860458374
+    },
+    {
+      "shard": "openscene_sensor_trainval_154",
+      "bytes_saved": 3515480,
+      "seconds": 153.69126319885254
+    }
+  ],
+  "missing": [],
+  "ready": true,
+  "scenes": 97
+}

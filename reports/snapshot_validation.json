@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "utc": "2026-12-10T09:39:46Z",
+  "checks": {
+    "python": 132,
+    "shell": 3,
+    "json": 1376,
+    "links": 49,
+    "git_diff_whitespace": "passed after CSV line-ending normalization; intentional Markdown hard breaks allowed by attributes",
+    "staged_artifact_hashes": {
+      "status": "passed",
+      "files": 1555,
+      "scope": "Git index bytes, not only working tree; external metric symlink materialized as portable JSON"
+    }
+  },
+  "metric_cross_checks": {
+    "late/clean": 57.261859897410496,
+    "late/repeat_l9": 39.73985845359135,
+    "late/repeat_l10": 47.336198449224945,
+    "late/repeat_l11": 52.08814438736855,
+    "late/repeat_l12": 43.03061891944614,
+    "late/gain_critical_l9_a2.0_p0.25": 57.943489807358695,
+    "late/gain_random17_l9_a2.0_p0.25": 59.619124229283116,
+    "late/gain_random29_l9_a2.0_p0.25": 59.913002686089236,
+    "DrivoR/shared_ooc_only": 42.7381401025895,
+    "GTRS-Aug/shared_ooc_only": 41.540008122710304,
+    "DrivoR/all_labelled_pairs": 41.150639694748996,
+    "GTRS-Aug/all_labelled_pairs": 37.52878977448006,
+    "fresh_risk_delta": 0.04797038010939838,
+    "gradient_lora_temporal_quality_delta_pp": 0.31552287011606617
+  },
+  "errors": [],
+  "scope": "Static syntax/JSON/main-link/credential-pattern checks and recorded numerical evidence; no GPU jobs or training rerun. NaN in legacy numerical JSON is parsed using Python json."
+}

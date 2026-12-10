@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/gradient_cv_rank.py",
+  "service_pid": 3783256,
+  "slurm_job": "69465",
+  "slurm_step": "58",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T11:42:23Z",
+  "child_pid": 3783270,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T11:45:20Z"
+}

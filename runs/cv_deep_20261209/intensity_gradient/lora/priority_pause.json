@@ -1,0 +1,6 @@
+{
+  "pid": 3730558,
+  "paused_utc": "2026-12-09T12:07:50Z",
+  "resume_by": "12:55UTC",
+  "reason": "Prioritize user-requested causal visual-gradient experiment over completed-core hyperparameter sweep"
+}

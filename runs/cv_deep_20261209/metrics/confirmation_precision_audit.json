@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "old_val_replay": "After matching FP16 input, bfloat16 ego encoding and source two-scene batch shape, all six selected rep families replay at max_abs_error=0.0; two refit families max_abs_error=4.76837158203125e-06.",
+  "fresh_labels_accessed": false,
+  "scope": "One old validation scene, finite/schema smoke for all 22 selected families and score replay for adapted/refit families. Raw-CV float32 diagnostics are a separate numerical protocol.",
+  "utc": "2026-12-09T09:28:05Z",
+  "max_abs_error_joint": 0.0,
+  "max_abs_error_refit": 4.76837158203125e-06,
+  "old_validation_scenes": 1
+}

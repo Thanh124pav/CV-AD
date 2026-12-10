@@ -1,0 +1,47 @@
+{
+  "committed_utc": "2026-12-09T11:29:40Z",
+  "windows": 626,
+  "horizons_s": [
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    3.5,
+    4
+  ],
+  "gt": "real logged future images only",
+  "input": "current/history camera features, planned ego poses, current ego state; future pixels never input",
+  "probe_modes": [
+    "trajectory_only",
+    "scorer_query",
+    "current_summary",
+    "history_summary"
+  ],
+  "joint_modes": [
+    "none",
+    "temporal",
+    "spatial",
+    "both",
+    "shuffled_temporal",
+    "history_none",
+    "history_both"
+  ],
+  "seeds": [
+    2,
+    3,
+    5
+  ],
+  "aux_weight": 0.1,
+  "selection": "old-validation gradient MSE for probes; old-validation regret for joint ranking; no fresh reserved logs accessed",
+  "channel_units": {
+    "It": "normalized luminance/s, consecutive real future frames",
+    "IxIy": "normalized luminance/pixel at84x48, signed Sobel scale1/8, pool12x21"
+  },
+  "deadline": "2026-12-09T12:55:00Z",
+  "criterion": "temporal auxiliary must beat no-aux and spatial/shuffled controls in held-out ranking; probe error alone not cause",
+  "planned_future_simulation": "No branch-capable camera renderer discovered; alternate candidate predictions have no real future-image GT",
+  "primary_quality_metric": "Common OOC pairs where both trajectories fully valid; oracle quality unequal. Same issue as prior ~42% error, not only feasibility.",
+  "effect_size_target": "At least +2 percentage points valid-only OOC accuracy, non-increased top1 regret; inspect temporal vs spatial and shuffled controls. Paired log CIs."
+}

@@ -1,0 +1,258 @@
+{
+  "completed": 12,
+  "comparisons": [
+    {
+      "depth": 1,
+      "split": "val",
+      "seeds": [
+        2,
+        3,
+        5
+      ],
+      "delta": {
+        "ooc": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 28,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "native": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 28,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "regret": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 29,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "zero": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 29,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "split": "test",
+      "seeds": [
+        2,
+        3,
+        5
+      ],
+      "delta": {
+        "ooc": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "native": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "regret": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "zero": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        }
+      }
+    },
+    {
+      "depth": 4,
+      "split": "val",
+      "seeds": [
+        2,
+        3,
+        5
+      ],
+      "delta": {
+        "ooc": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 28,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "native": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 28,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "regret": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 29,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        },
+        "zero": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 29,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 2
+        }
+      }
+    },
+    {
+      "depth": 4,
+      "split": "test",
+      "seeds": [
+        2,
+        3,
+        5
+      ],
+      "delta": {
+        "ooc": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "native": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "regret": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        },
+        "zero": {
+          "mean": 0.0,
+          "scene_ci": [
+            0.0,
+            0.0
+          ],
+          "n": 39,
+          "log_ci": [
+            0.0,
+            0.0
+          ],
+          "logs": 3
+        }
+      }
+    }
+  ],
+  "scope": "Same seed/head/loss/LR; checkpoint selection on val regret; seeds averaged per scene before CI. Condition on complete fixed budgets only."
+}

@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/noncritical_tokens.py",
+  "service_pid": 3771898,
+  "slurm_job": "69465",
+  "slurm_step": "42",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T11:08:58Z",
+  "child_pid": 3771912,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T11:24:08Z"
+}

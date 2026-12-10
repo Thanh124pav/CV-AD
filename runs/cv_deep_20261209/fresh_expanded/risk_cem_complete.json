@@ -1,0 +1,10 @@
+{
+  "scenes": 97,
+  "methods": [
+    "anchor",
+    "original_toad",
+    "attenuated_raw",
+    "attenuated_calibrated"
+  ],
+  "purpose": "Withheld fresh downstream confirmation; do not tune using these outcomes"
+}

@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-09T11:45:21Z",
+  "reason": "Forecast GT queries for augmented history anchors reused the original later-anchor proposal context. Those proposals were generated using later images, an indirect future-input leak. Quarantine all pilot/full pooled-probe and joint-aux results; do not interpret. Dense patch probes and direct observed CV ranking never use this query feature and are unaffected.",
+  "fix": "Re-generate native64 proposals independently from each window current image memory + current ego, append only supplied logged plan, extract scorer query in native65 context. Rerun all probes and joint arms, phase verified.",
+  "sealed_confirmation": "Only verified-phase current-input arms will be evaluated at13:05. Fresh numerical outcomes remain unopened."
+}

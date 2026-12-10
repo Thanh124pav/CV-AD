@@ -1,0 +1,94 @@
+{
+  "service_pid": 3725690,
+  "ppid": 3725686,
+  "slurm_job": "69465",
+  "slurm_step": "1",
+  "started_utc": "2026-12-09T08:11:01Z",
+  "jobs": {
+    "representation_training": {
+      "args": [
+        "experiments/cv_deep/representation_training.py",
+        "--configs",
+        "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/configs/representation.json"
+      ],
+      "attempts": 2,
+      "status": "completed",
+      "pid": 3730558,
+      "last_start": 1796805293.2907584,
+      "returncode": 0
+    },
+    "temporal_pipeline": {
+      "args": [
+        "experiments/cv_deep/temporal_pipeline.py"
+      ],
+      "attempts": 2,
+      "status": "completed",
+      "pid": 3726795,
+      "last_start": 1796804151.7349052,
+      "returncode": 0
+    },
+    "summary_heads": {
+      "args": [
+        "experiments/cv_deep/summary_heads.py"
+      ],
+      "attempts": 1,
+      "status": "completed",
+      "pid": 3725700,
+      "last_start": 1796803861.3276534,
+      "returncode": 0
+    },
+    "component_controls": {
+      "args": [
+        "experiments/cv_deep/component_controls.py"
+      ],
+      "attempts": 1,
+      "status": "completed",
+      "pid": 3725701,
+      "last_start": 1796803861.3299067,
+      "returncode": 0
+    },
+    "attribution": {
+      "args": [
+        "experiments/cv_deep/attribution.py"
+      ],
+      "attempts": 2,
+      "status": "completed",
+      "pid": 3736365,
+      "last_start": 1796807806.715275,
+      "returncode": 0
+    },
+    "risk_pipeline": {
+      "args": [
+        "experiments/cv_deep/risk_pipeline.py"
+      ],
+      "attempts": 1,
+      "status": "completed",
+      "pid": 3725703,
+      "last_start": 1796803861.3335903,
+      "returncode": 0
+    },
+    "report": {
+      "args": [
+        "experiments/cv_deep/report.py",
+        "--watch"
+      ],
+      "attempts": 3,
+      "status": "completed",
+      "pid": 3728047,
+      "last_start": 1796804542.271487,
+      "returncode": 0
+    },
+    "monitor_finalize": {
+      "args": [
+        "experiments/cv_deep/monitor_finalize.py"
+      ],
+      "attempts": 1,
+      "status": "completed",
+      "pid": 3725705,
+      "last_start": 1796803861.341643,
+      "returncode": 0
+    }
+  },
+  "heartbeat_utc": "2026-12-09T13:20:36Z",
+  "finished_utc": "2026-12-09T13:20:36Z"
+}

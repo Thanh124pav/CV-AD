@@ -1,0 +1,5 @@
+{
+  "utc": "2026-12-09T08:34:47Z",
+  "reason": "Prioritize three-seed pair-loss ablations, then hardtop and LR/aux sweeps. Enable optimizer/RNG resume after each validation checkpoint.",
+  "previous_pid": 3725698
+}

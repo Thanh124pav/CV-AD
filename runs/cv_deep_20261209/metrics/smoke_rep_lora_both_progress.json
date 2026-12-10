@@ -1,0 +1,45 @@
+{
+  "config": {
+    "name": "smoke_rep_lora_both",
+    "mode": "lora_both",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2,
+    "patience_steps": 800
+  },
+  "history": [
+    {
+      "step": 0,
+      "loss": 1.7527989149093628,
+      "aux": {
+        "semantic": 2.288181781768799,
+        "matching": 6.4011030197143555,
+        "positive_pairs": 244
+      },
+      "val_ooc": 0.4196345806121826,
+      "val_regret": 0.5,
+      "val_native": 0.893211841583252,
+      "seconds": 0.8747169971466064
+    },
+    {
+      "step": 1,
+      "loss": 1.6788759231567383,
+      "aux": {
+        "semantic": 1.8908861875534058,
+        "matching": 5.253023147583008,
+        "positive_pairs": 244
+      },
+      "val_ooc": 0.6719673871994019,
+      "val_regret": 0.0,
+      "val_native": 0.9361439943313599,
+      "seconds": 1.0241150856018066
+    }
+  ],
+  "beststeps": {
+    "accuracy": 1,
+    "regret": 1
+  },
+  "trainable_parameters": 589824
+}

@@ -1,0 +1,10 @@
+export PROJECT=/mnt/data/thanhpv/CV-AD
+export RUN=$PROJECT/runs/toad_visual_grounding_20261209_0143
+export PY='/home/thanhpv/autonomous driving/planwam-env/bin/python'
+export OMP_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=4
+export MPLCONFIGDIR=$PROJECT/.mplconfig
+export TOKENIZERS_PARALLELISM=false
+export PYTHONPATH=$PROJECT/evaluator_deps310:$PROJECT/deps
+export NUPLAN_MAPS_ROOT='/home/thanhpv/autonomous driving/planwam-data/maps'
+export NUPLAN_MAP_VERSION=nuplan-maps-v1.0

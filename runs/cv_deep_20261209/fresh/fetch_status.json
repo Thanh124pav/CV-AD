@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "shard": "openscene_sensor_trainval_189",
+      "bytes_saved": 2577283,
+      "seconds": 5.39354395866394
+    },
+    {
+      "shard": "openscene_sensor_trainval_135",
+      "bytes_saved": 2479964,
+      "seconds": 91.53106117248535
+    }
+  ],
+  "missing": [],
+  "ready": true,
+  "scenes": 6
+}

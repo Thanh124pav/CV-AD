@@ -1,0 +1,2069 @@
+[
+  {
+    "token": "55d02eef5656533c",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.3571428571428571,
+    "original_id": 512,
+    "oracle_best_id": 1,
+    "attenuated_id": 512,
+    "original_pdms": 0.6428571428571429,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.6428571428571429,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998513460159302,
+      "drivable_area_compliance": 0.5575253963470459,
+      "driving_direction_compliance": 1.0,
+      "ego_progress": 0.023774830624461174,
+      "time_to_collision_within_bound": 0.9997524619102478,
+      "comfort": 0.9999997615814209
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999699592590332,
+      "drivable_area_compliance": 0.02624116837978363,
+      "driving_direction_compliance": 0.999367892742157,
+      "ego_progress": 0.030470658093690872,
+      "time_to_collision_within_bound": 0.9999390840530396,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": -0.001186238368973136,
+      "drivable_area_compliance": 39.73031985759735,
+      "driving_direction_compliance": 0.003793842508457601
+    },
+    "continuous_delta_original_minus_best": -0.006281852722167969
+  },
+  {
+    "token": "f8abb72198a95080",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.18011011891923445,
+    "original_id": 448,
+    "oracle_best_id": 12,
+    "attenuated_id": 76,
+    "original_pdms": 0.7768754187831467,
+    "best_pdms": 0.9569855377023812,
+    "attenuated_pdms": 0.8159932307262169,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.775251172592811,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8795595055666674,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999481439590454,
+      "drivable_area_compliance": 0.9952057003974915,
+      "driving_direction_compliance": 0.999711811542511,
+      "ego_progress": 0.7332368493080139,
+      "time_to_collision_within_bound": 0.9997623562812805,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9998937845230103,
+      "drivable_area_compliance": 0.9700535535812378,
+      "driving_direction_compliance": 0.99641352891922,
+      "ego_progress": 0.82620769739151,
+      "time_to_collision_within_bound": 0.9989101886749268,
+      "comfort": 0.9999998807907104
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0005436373248812743,
+      "drivable_area_compliance": 0.33277621306478977,
+      "driving_direction_compliance": 0.019828127638902515
+    },
+    "continuous_delta_original_minus_best": -0.04994916915893555
+  },
+  {
+    "token": "a63accdac0055192",
+    "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+    "regret": 0.17891317501942416,
+    "original_id": 528,
+    "oracle_best_id": 152,
+    "attenuated_id": 558,
+    "original_pdms": 0.8210868249805758,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.970121752574406,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8990431099456127,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9996699094772339,
+      "drivable_area_compliance": 0.999957799911499,
+      "driving_direction_compliance": 0.9999985694885254,
+      "ego_progress": 0.910137414932251,
+      "time_to_collision_within_bound": 0.9858188629150391,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9844563007354736,
+      "drivable_area_compliance": 0.9997691512107849,
+      "driving_direction_compliance": 0.9998514652252197,
+      "ego_progress": 0.9428430795669556,
+      "time_to_collision_within_bound": 0.8473961353302002,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.15335624542785808,
+      "drivable_area_compliance": 0.0024527679015591275,
+      "driving_direction_compliance": 0.0008826917558053538
+    },
+    "continuous_delta_original_minus_best": 0.05038809776306152
+  },
+  {
+    "token": "fc52e0628f09556f",
+    "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+    "regret": 0.17334639184608114,
+    "original_id": 538,
+    "oracle_best_id": 136,
+    "attenuated_id": 518,
+    "original_pdms": 0.8266536081539189,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.8324823303547161,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9146301028309727,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998395442962646,
+      "drivable_area_compliance": 0.999993085861206,
+      "driving_direction_compliance": 1.0,
+      "ego_progress": 0.9076659679412842,
+      "time_to_collision_within_bound": 0.9971705079078674,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.7695739269256592,
+      "drivable_area_compliance": 0.9998526573181152,
+      "driving_direction_compliance": 0.9999151229858398,
+      "ego_progress": 0.8246724605560303,
+      "time_to_collision_within_bound": 0.29468852281570435,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 2.617577781784348,
+      "drivable_area_compliance": 0.001825711871333624,
+      "driving_direction_compliance": 0.0005092836945550516
+    },
+    "continuous_delta_original_minus_best": 0.469402551651001
+  },
+  {
+    "token": "6594066ac3c25e9b",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.17280423728685768,
+    "original_id": 488,
+    "oracle_best_id": 12,
+    "attenuated_id": 54,
+    "original_pdms": 0.8271957627131423,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9161481355967985,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9997840523719788,
+      "drivable_area_compliance": 0.9989870190620422,
+      "driving_direction_compliance": 0.9983128309249878,
+      "ego_progress": 0.9209394454956055,
+      "time_to_collision_within_bound": 0.9997618794441223,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9995985627174377,
+      "drivable_area_compliance": 0.9849515557289124,
+      "driving_direction_compliance": 0.9954032897949219,
+      "ego_progress": 0.9515852928161621,
+      "time_to_collision_within_bound": 0.999139666557312,
+      "comfort": 0.9999963045120239
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0018554691632743925,
+      "drivable_area_compliance": 0.18394124577753246,
+      "driving_direction_compliance": 0.017512282356619835
+    },
+    "continuous_delta_original_minus_best": -0.015014410018920898
+  },
+  {
+    "token": "d5140164b4885031",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.1428571428571428,
+    "original_id": 304,
+    "oracle_best_id": 0,
+    "attenuated_id": 264,
+    "original_pdms": 0.7142857142857143,
+    "best_pdms": 0.8571428571428571,
+    "attenuated_pdms": 0.7142857142857143,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998691082000732,
+      "drivable_area_compliance": 0.996278703212738,
+      "driving_direction_compliance": 0.9999309778213501,
+      "ego_progress": 0.9750168323516846,
+      "time_to_collision_within_bound": 0.9956667423248291,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9997071623802185,
+      "drivable_area_compliance": 0.4858167767524719,
+      "driving_direction_compliance": 0.9997099041938782,
+      "ego_progress": 0.5024983286857605,
+      "time_to_collision_within_bound": 0.9971350431442261,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0016198014782276005,
+      "drivable_area_compliance": 9.3365411197301,
+      "driving_direction_compliance": 0.0013266799942357466
+    },
+    "continuous_delta_original_minus_best": 0.2629537582397461
+  },
+  {
+    "token": "2f4d69ecd7cb5c68",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.14021852123018652,
+    "original_id": 448,
+    "oracle_best_id": 200,
+    "attenuated_id": 76,
+    "original_pdms": 0.7864102638857097,
+    "best_pdms": 0.9266287851158962,
+    "attenuated_pdms": 0.8079127989469524,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8019487388799871,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.7945605983245095,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9997963309288025,
+      "drivable_area_compliance": 0.9968715310096741,
+      "driving_direction_compliance": 0.9992796778678894,
+      "ego_progress": 0.7993713617324829,
+      "time_to_collision_within_bound": 0.999213457107544,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9983004927635193,
+      "drivable_area_compliance": 0.8125411868095398,
+      "driving_direction_compliance": 0.9819654822349548,
+      "ego_progress": 0.6459677219390869,
+      "time_to_collision_within_bound": 0.9918091893196106,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.014972631761338562,
+      "drivable_area_compliance": 2.657918703276664,
+      "driving_direction_compliance": 0.10487123939674348
+    },
+    "continuous_delta_original_minus_best": 0.08986496925354004
+  },
+  {
+    "token": "81886cd5ddb15c08",
+    "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+    "regret": 0.11391951704890102,
+    "original_id": 400,
+    "oracle_best_id": 152,
+    "attenuated_id": 192,
+    "original_pdms": 0.886080482951099,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.8990755355626174,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6810253522630769,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9963114857673645,
+      "drivable_area_compliance": 0.9597584009170532,
+      "driving_direction_compliance": 0.7888182997703552,
+      "ego_progress": 0.7588230967521667,
+      "time_to_collision_within_bound": 0.9731018543243408,
+      "comfort": 0.9999996423721313
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.8758893013000488,
+      "drivable_area_compliance": 0.5683859586715698,
+      "driving_direction_compliance": 0.7314326167106628,
+      "ego_progress": 0.5792478919029236,
+      "time_to_collision_within_bound": 0.8578163385391235,
+      "comfort": 0.9999939203262329
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 1.2882023095153272,
+      "drivable_area_compliance": 6.810451541095972,
+      "driving_direction_compliance": 0.4531853199005127
+    },
+    "continuous_delta_original_minus_best": 0.1737678050994873
+  },
+  {
+    "token": "61bd772a68355c0d",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.10283477637361393,
+    "original_id": 448,
+    "oracle_best_id": 55,
+    "attenuated_id": 32,
+    "original_pdms": 0.8886111361856125,
+    "best_pdms": 0.9914459125592264,
+    "attenuated_pdms": 0.9237029730208938,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6881111813197153,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9760485551658342,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9997557997703552,
+      "drivable_area_compliance": 0.9971327781677246,
+      "driving_direction_compliance": 0.9994829893112183,
+      "ego_progress": 0.9030128121376038,
+      "time_to_collision_within_bound": 0.9967451095581055,
+      "comfort": 0.9999997615814209
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.922186017036438,
+      "drivable_area_compliance": 0.6791583895683289,
+      "driving_direction_compliance": 0.9707843661308289,
+      "ego_progress": 0.4801942706108093,
+      "time_to_collision_within_bound": 0.7933489680290222,
+      "comfort": 0.9999920129776001
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.8076409247587435,
+      "drivable_area_compliance": 4.992384301498532,
+      "driving_direction_compliance": 0.17480258143041283
+    },
+    "continuous_delta_original_minus_best": 0.3732748031616211
+  },
+  {
+    "token": "c2979749c2e7506b",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.08548165791813367,
+    "original_id": 563,
+    "oracle_best_id": 12,
+    "attenuated_id": 152,
+    "original_pdms": 0.9145183420818663,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.7606513578292257,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.999816358089447,
+      "drivable_area_compliance": 0.9995701909065247,
+      "driving_direction_compliance": 0.9984696507453918,
+      "ego_progress": 0.8113535642623901,
+      "time_to_collision_within_bound": 0.9984032511711121,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9997051358222961,
+      "drivable_area_compliance": 0.945268452167511,
+      "driving_direction_compliance": 0.9951943755149841,
+      "ego_progress": 0.8458134531974792,
+      "time_to_collision_within_bound": 0.9990474581718445,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.001112488826038316,
+      "drivable_area_compliance": 0.7261333936476149,
+      "driving_direction_compliance": 0.019714123802259564
+    },
+    "continuous_delta_original_minus_best": -0.018511533737182617
+  },
+  {
+    "token": "447e8efc80fe511f",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.07436009766544727,
+    "original_id": 569,
+    "oracle_best_id": 574,
+    "attenuated_id": 543,
+    "original_pdms": 0.900844583748397,
+    "best_pdms": 0.9752046814138443,
+    "attenuated_pdms": 0.9263023894065517,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.7223648344955118,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9305731079587641,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999446868896484,
+      "drivable_area_compliance": 0.9898967742919922,
+      "driving_direction_compliance": 0.9997110962867737,
+      "ego_progress": 0.7176389694213867,
+      "time_to_collision_within_bound": 0.9997120499610901,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999396800994873,
+      "drivable_area_compliance": 0.9368359446525574,
+      "driving_direction_compliance": 0.9979462027549744,
+      "ego_progress": 0.8161467909812927,
+      "time_to_collision_within_bound": 0.9997449517250061,
+      "comfort": 0.9999961853027344
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 5.007077561458573e-05,
+      "drivable_area_compliance": 0.7162023251876235,
+      "driving_direction_compliance": 0.010601782822050154
+    },
+    "continuous_delta_original_minus_best": -0.05376172065734863
+  },
+  {
+    "token": "ad1960d30bac55d4",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.07138668687338068,
+    "original_id": 448,
+    "oracle_best_id": 76,
+    "attenuated_id": 76,
+    "original_pdms": 0.8806077752339737,
+    "best_pdms": 0.9519944621073544,
+    "attenuated_pdms": 0.9519944621073544,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6657017706551266,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8655844939005922,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9989537000656128,
+      "drivable_area_compliance": 0.9978798627853394,
+      "driving_direction_compliance": 0.9834217429161072,
+      "ego_progress": 0.7031760811805725,
+      "time_to_collision_within_bound": 0.996924102306366,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9988895058631897,
+      "drivable_area_compliance": 0.9865199327468872,
+      "driving_direction_compliance": 0.9605086445808411,
+      "ego_progress": 0.8815354108810425,
+      "time_to_collision_within_bound": 0.9922187328338623,
+      "comfort": 0.9999998807907104
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0006426346953958273,
+      "drivable_area_compliance": 0.1488416746724397,
+      "driving_direction_compliance": 0.14145049452781677
+    },
+    "continuous_delta_original_minus_best": -0.09390497207641602
+  },
+  {
+    "token": "8ad90e929b565053",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.06073504129218088,
+    "original_id": 573,
+    "oracle_best_id": 12,
+    "attenuated_id": 552,
+    "original_pdms": 0.9392649587078191,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.9962690461438702,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8299418843818934,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9918272495269775,
+      "drivable_area_compliance": 0.9975070357322693,
+      "driving_direction_compliance": 0.9987710118293762,
+      "ego_progress": 0.7997496128082275,
+      "time_to_collision_within_bound": 0.968079686164856,
+      "comfort": 0.9999992847442627
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9756573438644409,
+      "drivable_area_compliance": 0.9776548147201538,
+      "driving_direction_compliance": 0.9967949986457825,
+      "ego_progress": 0.8967447876930237,
+      "time_to_collision_within_bound": 0.9315182566642761,
+      "comfort": 0.9999895095825195
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.16437506303191185,
+      "drivable_area_compliance": 0.2613330688327551,
+      "driving_direction_compliance": 0.011882425518706441
+    },
+    "continuous_delta_original_minus_best": -0.033658504486083984
+  },
+  {
+    "token": "0192a00baa115adc",
+    "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+    "regret": 0.05901636915184172,
+    "original_id": 531,
+    "oracle_best_id": 76,
+    "attenuated_id": 44,
+    "original_pdms": 0.9409108195143505,
+    "best_pdms": 0.9999271886661922,
+    "attenuated_pdms": 0.9769816103063438,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8345502946401814,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9997961282653381,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9967004656791687,
+      "drivable_area_compliance": 0.9989622831344604,
+      "driving_direction_compliance": 0.9982709884643555,
+      "ego_progress": 0.9161361455917358,
+      "time_to_collision_within_bound": 0.9917269945144653,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9419007897377014,
+      "drivable_area_compliance": 0.996915340423584,
+      "driving_direction_compliance": 0.994073212146759,
+      "ego_progress": 0.9147400259971619,
+      "time_to_collision_within_bound": 0.9239453673362732,
+      "comfort": 0.9999985694885254
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.5655033700168133,
+      "drivable_area_compliance": 0.026665224926546216,
+      "driving_direction_compliance": 0.025283477269113064
+    },
+    "continuous_delta_original_minus_best": 0.03328514099121094
+  },
+  {
+    "token": "8b8a6647d9035ccb",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.055007466168075836,
+    "original_id": 192,
+    "oracle_best_id": 4,
+    "attenuated_id": 192,
+    "original_pdms": 0.9449925338319242,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.9449925338319242,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8459790947293876,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998809099197388,
+      "drivable_area_compliance": 0.9998315572738647,
+      "driving_direction_compliance": 0.9999995231628418,
+      "ego_progress": 0.9220640063285828,
+      "time_to_collision_within_bound": 0.9858993291854858,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.054214440286159515,
+      "drivable_area_compliance": 0.9967279434204102,
+      "driving_direction_compliance": 0.999992847442627,
+      "ego_progress": 0.08431313186883926,
+      "time_to_collision_within_bound": 0.0009256062330678105,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 29.146889377225307,
+      "drivable_area_compliance": 0.04041653913736809,
+      "driving_direction_compliance": 4.005447340205137e-05
+    },
+    "continuous_delta_original_minus_best": 2.2017788887023926
+  },
+  {
+    "token": "a47d4f07a9e5596d",
+    "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+    "regret": 0.0507392402527137,
+    "original_id": 9,
+    "oracle_best_id": 1,
+    "attenuated_id": 530,
+    "original_pdms": 0.9492607597472863,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.9829528762117421,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8579301272924016,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9961102604866028,
+      "drivable_area_compliance": 0.9864023327827454,
+      "driving_direction_compliance": 0.9999071359634399,
+      "ego_progress": 0.8236706852912903,
+      "time_to_collision_within_bound": 0.9896378517150879,
+      "comfort": 0.9999998807907104
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9954792261123657,
+      "drivable_area_compliance": 0.9675037860870361,
+      "driving_direction_compliance": 0.9997126460075378,
+      "ego_progress": 0.9308765530586243,
+      "time_to_collision_within_bound": 0.9925981760025024,
+      "comfort": 0.9999995231628418
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.006336993537843227,
+      "drivable_area_compliance": 0.25148472655564547,
+      "driving_direction_compliance": 0.001167161506600678
+    },
+    "continuous_delta_original_minus_best": -0.05682778358459473
+  },
+  {
+    "token": "54ab5e3e44af501c",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.04849919795407731,
+    "original_id": 384,
+    "oracle_best_id": 152,
+    "attenuated_id": 152,
+    "original_pdms": 0.9426495651258234,
+    "best_pdms": 0.9911487630799007,
+    "attenuated_pdms": 0.9911487630799007,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8394187823523055,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9752165366237221,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999715089797974,
+      "drivable_area_compliance": 0.9975188970565796,
+      "driving_direction_compliance": 0.9996633529663086,
+      "ego_progress": 0.8684855103492737,
+      "time_to_collision_within_bound": 0.9995890259742737,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9998898506164551,
+      "drivable_area_compliance": 0.993224561214447,
+      "driving_direction_compliance": 0.9994266033172607,
+      "ego_progress": 0.9457776546478271,
+      "time_to_collision_within_bound": 0.9985111355781555,
+      "comfort": 0.9999997615814209
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0008166402585629839,
+      "drivable_area_compliance": 0.05608603195287287,
+      "driving_direction_compliance": 0.0014211443485692143
+    },
+    "continuous_delta_original_minus_best": -0.03867149353027344
+  },
+  {
+    "token": "28298d6d79425d6f",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.044052221824884,
+    "original_id": 576,
+    "oracle_best_id": 12,
+    "attenuated_id": 576,
+    "original_pdms": 0.9542578365685793,
+    "best_pdms": 0.9983100583934633,
+    "attenuated_pdms": 0.9542578365685793,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8719219423920221,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9952681635016971,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999799728393555,
+      "drivable_area_compliance": 0.999745786190033,
+      "driving_direction_compliance": 0.9994195699691772,
+      "ego_progress": 0.9441261291503906,
+      "time_to_collision_within_bound": 0.9986842274665833,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.999966025352478,
+      "drivable_area_compliance": 0.9945939183235168,
+      "driving_direction_compliance": 0.9997772574424744,
+      "ego_progress": 0.911064088344574,
+      "time_to_collision_within_bound": 0.9991865754127502,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.00013947865227237344,
+      "drivable_area_compliance": 0.0671645138936583,
+      "driving_direction_compliance": -0.0021469870407599956
+    },
+    "continuous_delta_original_minus_best": 0.016351938247680664
+  },
+  {
+    "token": "6697b4e7dd225540",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.04282779814739013,
+    "original_id": 512,
+    "oracle_best_id": 1,
+    "attenuated_id": 4,
+    "original_pdms": 0.9571722018526099,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8800821651873075,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9967907071113586,
+      "drivable_area_compliance": 0.9960651993751526,
+      "driving_direction_compliance": 0.9929713606834412,
+      "ego_progress": 0.6816338300704956,
+      "time_to_collision_within_bound": 0.9929949641227722,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9974728226661682,
+      "drivable_area_compliance": 0.9814313650131226,
+      "driving_direction_compliance": 0.9846084713935852,
+      "ego_progress": 0.7685913443565369,
+      "time_to_collision_within_bound": 0.9936026930809021,
+      "comfort": 0.9999998807907104
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": -0.006840778514742851,
+      "drivable_area_compliance": 0.1924082450568676,
+      "driving_direction_compliance": 0.05074651166796684
+    },
+    "continuous_delta_original_minus_best": -0.049028873443603516
+  },
+  {
+    "token": "64c557364cf45e6d",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.03419222316908155,
+    "original_id": 448,
+    "oracle_best_id": 563,
+    "attenuated_id": 76,
+    "original_pdms": 0.9589832985843627,
+    "best_pdms": 0.9931755217534443,
+    "attenuated_pdms": 0.9707998989692482,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8851532360362154,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9808914609096439,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999433755874634,
+      "drivable_area_compliance": 0.9987143278121948,
+      "driving_direction_compliance": 0.9992263317108154,
+      "ego_progress": 0.8878393173217773,
+      "time_to_collision_within_bound": 0.9998975992202759,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9995569586753845,
+      "drivable_area_compliance": 0.9951692223548889,
+      "driving_direction_compliance": 0.998448371887207,
+      "ego_progress": 0.9067434072494507,
+      "time_to_collision_within_bound": 0.9995699524879456,
+      "comfort": 0.9999717473983765
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0038651347495033406,
+      "drivable_area_compliance": 0.04622779204510152,
+      "driving_direction_compliance": 0.004673192510381341
+    },
+    "continuous_delta_original_minus_best": -0.009469032287597656
+  },
+  {
+    "token": "eddcb0822ed45066",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.027710577532456426,
+    "original_id": 512,
+    "oracle_best_id": 0,
+    "attenuated_id": 53,
+    "original_pdms": 0.8294322796104007,
+    "best_pdms": 0.8571428571428571,
+    "attenuated_pdms": 0.8465939584228482,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9224103829091218,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9915099143981934,
+      "drivable_area_compliance": 0.9991065859794617,
+      "driving_direction_compliance": 0.9999481439590454,
+      "ego_progress": 0.9389010071754456,
+      "time_to_collision_within_bound": 0.9822876453399658,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9588657021522522,
+      "drivable_area_compliance": 0.9715426564216614,
+      "driving_direction_compliance": 0.9998538494110107,
+      "ego_progress": 0.9732913970947266,
+      "time_to_collision_within_bound": 0.8319634795188904,
+      "comfort": 0.9999998807907104
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.3347792290151119,
+      "drivable_area_compliance": 0.3636918006814085,
+      "driving_direction_compliance": 0.0005658233203575946
+    },
+    "continuous_delta_original_minus_best": 0.054718017578125
+  },
+  {
+    "token": "8a2dc22f2ea55a12",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.025632507441136987,
+    "original_id": 569,
+    "oracle_best_id": 1,
+    "attenuated_id": 569,
+    "original_pdms": 0.974367492558863,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.974367492558863,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9282289791648164,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9995642304420471,
+      "drivable_area_compliance": 0.9999549388885498,
+      "driving_direction_compliance": 0.99982750415802,
+      "ego_progress": 0.9678866863250732,
+      "time_to_collision_within_bound": 0.9971548318862915,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9806129336357117,
+      "drivable_area_compliance": 0.9997015595436096,
+      "driving_direction_compliance": 0.9994090795516968,
+      "ego_progress": 0.9092788100242615,
+      "time_to_collision_within_bound": 0.966955840587616,
+      "comfort": 0.9999991655349731
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.1914159770240076,
+      "drivable_area_compliance": 0.003294497542810859,
+      "driving_direction_compliance": 0.002511506754672155
+    },
+    "continuous_delta_original_minus_best": 0.0436549186706543
+  },
+  {
+    "token": "5f39e78b820d52f9",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.02497574157530502,
+    "original_id": 448,
+    "oracle_best_id": 575,
+    "attenuated_id": 76,
+    "original_pdms": 0.9445178795009193,
+    "best_pdms": 0.9694936210762243,
+    "attenuated_pdms": 0.9593565595136158,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8446500626025736,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9145821390134279,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999674558639526,
+      "drivable_area_compliance": 0.9986435770988464,
+      "driving_direction_compliance": 0.9978131055831909,
+      "ego_progress": 0.8578258752822876,
+      "time_to_collision_within_bound": 0.9996223449707031,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999077320098877,
+      "drivable_area_compliance": 0.9247903823852539,
+      "driving_direction_compliance": 0.9017919898033142,
+      "ego_progress": 0.7980526089668274,
+      "time_to_collision_within_bound": 0.9987516403198242,
+      "comfort": 0.9999891519546509
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0005972758299321868,
+      "drivable_area_compliance": 0.9988008848158643,
+      "driving_direction_compliance": 0.6070925993844867
+    },
+    "continuous_delta_original_minus_best": 0.03199434280395508
+  },
+  {
+    "token": "6d1bf4804e7e5ef3",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.01638522465463088,
+    "original_id": 448,
+    "oracle_best_id": 76,
+    "attenuated_id": 76,
+    "original_pdms": 0.9330462369955294,
+    "best_pdms": 0.9494314616501602,
+    "attenuated_pdms": 0.9494314616501602,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8125294635874823,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.8584080926204487,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998072981834412,
+      "drivable_area_compliance": 0.9970917701721191,
+      "driving_direction_compliance": 0.9972361922264099,
+      "ego_progress": 0.8085909485816956,
+      "time_to_collision_within_bound": 0.9995467066764832,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9997631907463074,
+      "drivable_area_compliance": 0.9941349625587463,
+      "driving_direction_compliance": 0.9972303509712219,
+      "ego_progress": 0.8500882387161255,
+      "time_to_collision_within_bound": 0.9991914629936218,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0004411692498251796,
+      "drivable_area_compliance": 0.03860788466408849,
+      "driving_direction_compliance": 3.514531999826431e-05
+    },
+    "continuous_delta_original_minus_best": -0.02171945571899414
+  },
+  {
+    "token": "8730bfb8982650a0",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.014999354778191587,
+    "original_id": 543,
+    "oracle_best_id": 12,
+    "attenuated_id": 543,
+    "original_pdms": 0.9850006452218084,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.9850006452218084,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9580018066210634,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.999657154083252,
+      "drivable_area_compliance": 0.9995216131210327,
+      "driving_direction_compliance": 0.9999511241912842,
+      "ego_progress": 0.9245248436927795,
+      "time_to_collision_within_bound": 0.976291835308075,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9982109069824219,
+      "drivable_area_compliance": 0.9734472632408142,
+      "driving_direction_compliance": 0.9999873638153076,
+      "ego_progress": 0.8769974112510681,
+      "time_to_collision_within_bound": 0.8716995716094971,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.014477905351668596,
+      "drivable_area_compliance": 0.34363064041826874,
+      "driving_direction_compliance": -0.00021744442346971482
+    },
+    "continuous_delta_original_minus_best": 0.07657170295715332
+  },
+  {
+    "token": "497dc8dbb2165eb8",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.013083541360342288,
+    "original_id": 512,
+    "oracle_best_id": 11,
+    "attenuated_id": 512,
+    "original_pdms": 0.9869164586396577,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 0.9869164586396577,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9633660841910415,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998353719711304,
+      "drivable_area_compliance": 0.9999161958694458,
+      "driving_direction_compliance": 0.9999998807907104,
+      "ego_progress": 0.9541195034980774,
+      "time_to_collision_within_bound": 0.9770629405975342,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9966213703155518,
+      "drivable_area_compliance": 0.999771773815155,
+      "driving_direction_compliance": 0.9999998807907104,
+      "ego_progress": 0.9758107662200928,
+      "time_to_collision_within_bound": 0.2384098321199417,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.032197085238294676,
+      "drivable_area_compliance": 0.001877779643109534,
+      "driving_direction_compliance": 0.0
+    },
+    "continuous_delta_original_minus_best": 0.40640997886657715
+  },
+  {
+    "token": "102101e32bd751f6",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 541,
+    "oracle_best_id": 0,
+    "attenuated_id": 575,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999524354934692,
+      "drivable_area_compliance": 0.9997598528862,
+      "driving_direction_compliance": 0.9999996423721313,
+      "ego_progress": 0.9941800832748413,
+      "time_to_collision_within_bound": 0.9954507946968079,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999148845672607,
+      "drivable_area_compliance": 0.7595618367195129,
+      "driving_direction_compliance": 0.9999998807907104,
+      "ego_progress": 0.8156793713569641,
+      "time_to_collision_within_bound": 0.9956483244895935,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0003755341822397895,
+      "drivable_area_compliance": 3.572053683557897,
+      "driving_direction_compliance": -1.4305117304047599e-06
+    },
+    "continuous_delta_original_minus_best": 0.09069585800170898
+  },
+  {
+    "token": "827c512974395519",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 575,
+    "oracle_best_id": 0,
+    "attenuated_id": 562,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9992839694023132,
+      "drivable_area_compliance": 0.9999830722808838,
+      "driving_direction_compliance": 0.9999949932098389,
+      "ego_progress": 0.9989739656448364,
+      "time_to_collision_within_bound": 0.9944838881492615,
+      "comfort": 0.9999765157699585
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.996327817440033,
+      "drivable_area_compliance": 0.9999591112136841,
+      "driving_direction_compliance": 0.9999892711639404,
+      "ego_progress": 0.9940282106399536,
+      "time_to_collision_within_bound": 0.9883756637573242,
+      "comfort": 0.9999997615814209
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.029626545147038996,
+      "drivable_area_compliance": 0.00031150288305070717,
+      "driving_direction_compliance": 3.433254278206732e-05
+    },
+    "continuous_delta_original_minus_best": 0.005178928375244141
+  },
+  {
+    "token": "0a88caafd9665083",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 132,
+    "oracle_best_id": 0,
+    "attenuated_id": 240,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999507665634155,
+      "drivable_area_compliance": 0.9999983310699463,
+      "driving_direction_compliance": 0.9999867677688599,
+      "ego_progress": 0.9999607801437378,
+      "time_to_collision_within_bound": 0.9995676875114441,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999254941940308,
+      "drivable_area_compliance": 0.9999890327453613,
+      "driving_direction_compliance": 0.9999896287918091,
+      "ego_progress": 0.9999306201934814,
+      "time_to_collision_within_bound": 0.9990612864494324,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0002527393007767387,
+      "drivable_area_compliance": 0.00012087898221579962,
+      "driving_direction_compliance": -1.7166339603136294e-05
+    },
+    "continuous_delta_original_minus_best": 0.0002434253692626953
+  },
+  {
+    "token": "fca99f190ff45638",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 35,
+    "oracle_best_id": 1,
+    "attenuated_id": 525,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999067783355713,
+      "drivable_area_compliance": 1.0,
+      "driving_direction_compliance": 0.9999923706054688,
+      "ego_progress": 0.9985582232475281,
+      "time_to_collision_within_bound": 0.9996777772903442,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9997960925102234,
+      "drivable_area_compliance": 1.0,
+      "driving_direction_compliance": 0.9999896287918091,
+      "ego_progress": 0.9993991851806641,
+      "time_to_collision_within_bound": 0.9992305040359497,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.0011070226901210845,
+      "drivable_area_compliance": 0.0,
+      "driving_direction_compliance": 1.64510292961495e-05
+    },
+    "continuous_delta_original_minus_best": -0.0002052783966064453
+  },
+  {
+    "token": "1be40c92b4f5558f",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 456,
+    "oracle_best_id": 0,
+    "attenuated_id": 456,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999871253967285,
+      "drivable_area_compliance": 0.9999936819076538,
+      "driving_direction_compliance": 0.9999842643737793,
+      "ego_progress": 0.9998145699501038,
+      "time_to_collision_within_bound": 0.9999336004257202,
+      "comfort": 0.9999998807907104
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999721050262451,
+      "drivable_area_compliance": 0.9996932744979858,
+      "driving_direction_compliance": 0.9999117851257324,
+      "ego_progress": 0.9994852542877197,
+      "time_to_collision_within_bound": 0.9996127486228943,
+      "comfort": 0.9999798536300659
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.00015020676983112935,
+      "drivable_area_compliance": 0.0039059078630998556,
+      "driving_direction_compliance": 0.0004348980583017692
+    },
+    "continuous_delta_original_minus_best": 0.0003056526184082031
+  },
+  {
+    "token": "41c70f825d5a5ba0",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 472,
+    "oracle_best_id": 0,
+    "attenuated_id": 6,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9992291927337646,
+      "drivable_area_compliance": 0.9998107552528381,
+      "driving_direction_compliance": 0.9999918937683105,
+      "ego_progress": 0.9617208242416382,
+      "time_to_collision_within_bound": 0.9974936246871948,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.984432578086853,
+      "drivable_area_compliance": 0.9999513626098633,
+      "driving_direction_compliance": 0.9995288848876953,
+      "ego_progress": 0.9829293489456177,
+      "time_to_collision_within_bound": 0.9534003138542175,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.14918762084562331,
+      "drivable_area_compliance": -0.0018281131451658439,
+      "driving_direction_compliance": 0.0027787190938397544
+    },
+    "continuous_delta_original_minus_best": 0.009893178939819336
+  },
+  {
+    "token": "7767e10449635a0c",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 34,
+    "oracle_best_id": 1,
+    "attenuated_id": 34,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9997785687446594,
+      "drivable_area_compliance": 0.9997881054878235,
+      "driving_direction_compliance": 0.9999997615814209,
+      "ego_progress": 0.9925446510314941,
+      "time_to_collision_within_bound": 0.9952957034111023,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9989521503448486,
+      "drivable_area_compliance": 0.9994957447052002,
+      "driving_direction_compliance": 0.9999994039535522,
+      "ego_progress": 0.9956240057945251,
+      "time_to_collision_within_bound": 0.9891625642776489,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.008269432437373325,
+      "drivable_area_compliance": 0.0038020516658434644,
+      "driving_direction_compliance": 2.1457680645653454e-06
+    },
+    "continuous_delta_original_minus_best": 0.0012881755828857422
+  },
+  {
+    "token": "b71f419cf3745500",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 523,
+    "oracle_best_id": 1,
+    "attenuated_id": 12,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999734163284302,
+      "drivable_area_compliance": 0.999921441078186,
+      "driving_direction_compliance": 0.9999995231628418,
+      "ego_progress": 0.9988429546356201,
+      "time_to_collision_within_bound": 0.9998592138290405,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999713897705078,
+      "drivable_area_compliance": 0.9999351501464844,
+      "driving_direction_compliance": 0.9999996423721313,
+      "ego_progress": 0.993281364440918,
+      "time_to_collision_within_bound": 0.999886155128479,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 2.0266143110347912e-05,
+      "drivable_area_compliance": -0.00017823065718403086,
+      "driving_direction_compliance": -7.152560783652007e-07
+    },
+    "continuous_delta_original_minus_best": 0.002684354782104492
+  },
+  {
+    "token": "8b3da5f930d55483",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 28,
+    "oracle_best_id": 0,
+    "attenuated_id": 559,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9990239143371582,
+      "drivable_area_compliance": 0.9990304708480835,
+      "driving_direction_compliance": 0.9999878406524658,
+      "ego_progress": 0.9986234903335571,
+      "time_to_collision_within_bound": 0.9925455451011658,
+      "comfort": 0.9998606443405151
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9996633529663086,
+      "drivable_area_compliance": 0.9542012214660645,
+      "driving_direction_compliance": 0.9999860525131226,
+      "ego_progress": 0.9890505075454712,
+      "time_to_collision_within_bound": 0.9978261590003967,
+      "comfort": 0.9999141693115234
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": -0.006398585974238813,
+      "drivable_area_compliance": 0.5968391997739673,
+      "driving_direction_compliance": 1.0728967026807368e-05
+    },
+    "continuous_delta_original_minus_best": 0.0022554397583007812
+  },
+  {
+    "token": "11f4b5592f0f5166",
+    "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+    "regret": 0.0,
+    "original_id": 560,
+    "oracle_best_id": 1,
+    "attenuated_id": 562,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999970197677612,
+      "drivable_area_compliance": 0.9999996423721313,
+      "driving_direction_compliance": 0.9999994039535522,
+      "ego_progress": 0.9998733997344971,
+      "time_to_collision_within_bound": 0.9999768733978271,
+      "comfort": 0.999980092048645
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9999949932098389,
+      "drivable_area_compliance": 0.9999998807907104,
+      "driving_direction_compliance": 0.9999997615814209,
+      "ego_progress": 0.9908814430236816,
+      "time_to_collision_within_bound": 0.9999704360961914,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 2.0265663351892726e-05,
+      "drivable_area_compliance": -3.0994420825436464e-06,
+      "driving_direction_compliance": -2.1457680645653454e-06
+    },
+    "continuous_delta_original_minus_best": 0.004362344741821289
+  },
+  {
+    "token": "fa878580c0365258",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.0,
+    "original_id": 488,
+    "oracle_best_id": 12,
+    "attenuated_id": 488,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9999104738235474,
+      "drivable_area_compliance": 0.9996498823165894,
+      "driving_direction_compliance": 0.9992120265960693,
+      "ego_progress": 0.9802075028419495,
+      "time_to_collision_within_bound": 0.9987429976463318,
+      "comfort": 0.9999951124191284
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9995336532592773,
+      "drivable_area_compliance": 0.8772376775741577,
+      "driving_direction_compliance": 0.9994927644729614,
+      "ego_progress": 0.9051085710525513,
+      "time_to_collision_within_bound": 0.9982746839523315,
+      "comfort": 0.9999992847442627
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.003769253453356214,
+      "drivable_area_compliance": 1.698152609198587,
+      "driving_direction_compliance": -0.001685519004240632
+    },
+    "continuous_delta_original_minus_best": 0.037622928619384766
+  },
+  {
+    "token": "8150c358146357de",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.0,
+    "original_id": 488,
+    "oracle_best_id": 0,
+    "attenuated_id": 527,
+    "original_pdms": 0.8571428571428571,
+    "best_pdms": 0.8571428571428571,
+    "attenuated_pdms": 0.8571428571428571,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9897773861885071,
+      "drivable_area_compliance": 0.9994767308235168,
+      "driving_direction_compliance": 0.9719905853271484,
+      "ego_progress": 0.8327735662460327,
+      "time_to_collision_within_bound": 0.9454517960548401,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.8016207814216614,
+      "drivable_area_compliance": 0.9996325969696045,
+      "driving_direction_compliance": 0.9978559613227844,
+      "ego_progress": 0.6920119524002075,
+      "time_to_collision_within_bound": 0.36442723870277405,
+      "comfort": 1.0
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 2.1084440406411886,
+      "drivable_area_compliance": -0.0020271626417525113,
+      "driving_direction_compliance": -0.15757692139595747
+    },
+    "continuous_delta_original_minus_best": 0.461259126663208
+  },
+  {
+    "token": "f52201841e75560d",
+    "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+    "regret": 0.0,
+    "original_id": 448,
+    "oracle_best_id": 0,
+    "attenuated_id": 116,
+    "original_pdms": 1.0,
+    "best_pdms": 1.0,
+    "attenuated_pdms": 1.0,
+    "original_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "best_components": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_predicted_prob": {
+      "no_at_fault_collisions": 0.9998568296432495,
+      "drivable_area_compliance": 0.9999676942825317,
+      "driving_direction_compliance": 0.9999861717224121,
+      "ego_progress": 0.9943683743476868,
+      "time_to_collision_within_bound": 0.9986106157302856,
+      "comfort": 1.0
+    },
+    "best_predicted_prob": {
+      "no_at_fault_collisions": 0.9995193481445312,
+      "drivable_area_compliance": 0.9999098777770996,
+      "driving_direction_compliance": 0.9996968507766724,
+      "ego_progress": 0.9981799125671387,
+      "time_to_collision_within_bound": 0.9936919212341309,
+      "comfort": 0.9999982118606567
+    },
+    "risk_delta_original_minus_best": {
+      "no_at_fault_collisions": 0.003375867963768542,
+      "drivable_area_compliance": 0.0007516605874116067,
+      "driving_direction_compliance": 0.0017362008311465615
+    },
+    "continuous_delta_original_minus_best": 0.00037860870361328125
+  }
+]

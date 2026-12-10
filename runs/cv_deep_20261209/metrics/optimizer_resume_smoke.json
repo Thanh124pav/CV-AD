@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "max_abs_score_difference": 0.0,
+  "scope": "Frozen-head two-step training, interrupted and resumed optimizer/RNG vs uninterrupted. Adapted LoRA checkpoint structure compiled; full LoRA continuation not separately simulated."
+}

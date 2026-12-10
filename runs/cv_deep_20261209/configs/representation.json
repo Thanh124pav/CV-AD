@@ -1,0 +1,722 @@
+[
+  {
+    "name": "rep_head_pair_s2",
+    "mode": "head",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_pair_s2",
+    "mode": "decoder",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_pair_s2",
+    "mode": "lora",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_pair_s2",
+    "mode": "lora_semantic",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_pair_s2",
+    "mode": "lora_matching",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_pair_s2",
+    "mode": "lora_both",
+    "objective": "pair",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_head_pair_s3",
+    "mode": "head",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_pair_s3",
+    "mode": "decoder",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_pair_s3",
+    "mode": "lora",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_pair_s3",
+    "mode": "lora_semantic",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_pair_s3",
+    "mode": "lora_matching",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_pair_s3",
+    "mode": "lora_both",
+    "objective": "pair",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_head_pair_s5",
+    "mode": "head",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_pair_s5",
+    "mode": "decoder",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_pair_s5",
+    "mode": "lora",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_pair_s5",
+    "mode": "lora_semantic",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_pair_s5",
+    "mode": "lora_matching",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_pair_s5",
+    "mode": "lora_both",
+    "objective": "pair",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_head_hardtop_s2",
+    "mode": "head",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_hardtop_s2",
+    "mode": "decoder",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_hardtop_s2",
+    "mode": "lora",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s2",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s2",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s2",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_head_hardtop_s3",
+    "mode": "head",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_hardtop_s3",
+    "mode": "decoder",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_hardtop_s3",
+    "mode": "lora",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s3",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s3",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s3",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_head_hardtop_s5",
+    "mode": "head",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_decoder_hardtop_s5",
+    "mode": "decoder",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_hardtop_s5",
+    "mode": "lora",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s5",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s5",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s5",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 3e-05,
+    "aux_weight": 0.2,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s2_lr1e-05_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s2_lr1e-05_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s2_lr1e-05_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s3_lr1e-05_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s3_lr1e-05_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s3_lr1e-05_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s5_lr1e-05_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s5_lr1e-05_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s5_lr1e-05_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s2_lr1e-05_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s2_lr1e-05_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s2_lr1e-05_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s3_lr1e-05_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s3_lr1e-05_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s3_lr1e-05_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s5_lr1e-05_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s5_lr1e-05_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s5_lr1e-05_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 1e-05,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s2_lr0.0001_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s2_lr0.0001_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s2_lr0.0001_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s3_lr0.0001_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s3_lr0.0001_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s3_lr0.0001_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s5_lr0.0001_aux0.05",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s5_lr0.0001_aux0.05",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s5_lr0.0001_aux0.05",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 0.05,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s2_lr0.0001_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s2_lr0.0001_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s2_lr0.0001_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 2,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s3_lr0.0001_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s3_lr0.0001_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s3_lr0.0001_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 3,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_semantic_hardtop_s5_lr0.0001_aux1.0",
+    "mode": "lora_semantic",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_matching_hardtop_s5_lr0.0001_aux1.0",
+    "mode": "lora_matching",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  },
+  {
+    "name": "rep_lora_both_hardtop_s5_lr0.0001_aux1.0",
+    "mode": "lora_both",
+    "objective": "hardtop",
+    "seed": 5,
+    "lr": 0.0001,
+    "aux_weight": 1.0,
+    "steps": 2400,
+    "patience_steps": 800
+  }
+]

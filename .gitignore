@@ -1,0 +1,55 @@
+# External source checkouts; pinned in reports/upstream_revisions.json.
+/TOAD/
+/GTRS/
+/SparseDriveV2/
+/NAVSIM-official/
+/deps/
+/evaluator_deps/
+/evaluator_deps310/
+/weights_fixed/
+/.mplconfig/
+# Licensed datasets and image/feature/checkpoint caches stay on the experiment host.
+/data/*
+!/data/manifest.json
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.sqlite*
+*.lock
+*.log
+*.partial
+*.tmp
+# Archive only canonical run text reports, configurations and numerical evidence.
+/runs/*
+!/runs/toad_visual_grounding_20261209_0143_v2/
+!/runs/cv_deep_20261209/
+/runs/**/quarantine/
+/runs/**/fork_float32_reference/
+/runs/**/invalid_numpy123_oracles/
+/runs/**/cache_pilot/
+/runs/**/cache_full/
+/runs/**/logs/
+/runs/**/figures/
+/runs/**/checkpoints/
+/runs/**/predictions/
+/runs/**/confirmation_predictions/
+/runs/**/photometric_smoke/
+/runs/**/candidate_bank_common/
+/runs/**/cross_bank/
+/runs/**/downstream/
+/runs/**/v2_cache_paths/
+!/runs/toad_visual_grounding_20261209_0143_v2/figures/
+# Run-local aliases and completion markers are not portable artifacts.
+/runs/**/data/logs
+/runs/**/data/sensor_blobs
+/runs/**/candidate_bank
+/runs/**/inputs
+/runs/**/EVALUATION_DONE
+/runs/**/STOP_DOWNSTREAM_ORACLES

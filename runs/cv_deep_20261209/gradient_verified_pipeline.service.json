@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/gradient_verified_pipeline.py",
+  "service_pid": 3784165,
+  "slurm_job": "69465",
+  "slurm_step": "59",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T11:45:23Z",
+  "child_pid": 3784172,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T11:49:02Z"
+}

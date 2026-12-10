@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "scenes": {
+    "train": 89,
+    "test": 39,
+    "val": 29
+  },
+  "canonical_labels": 31557,
+  "shared_candidates": 90589,
+  "trained_heads": 72,
+  "matched_parameter_counts": {
+    "patch": [
+      129801
+    ],
+    "token": [
+      46729
+    ]
+  },
+  "original_component_recomposition_max_abs_error": 3.0517578125e-05,
+  "metric_tie_checks": "passed",
+  "split_disjointness": "passed",
+  "downstream_generations": "5x64 preserved",
+  "oracle_per_candidate_equivalence": "3 official calls per scene, asserted during generation"
+}

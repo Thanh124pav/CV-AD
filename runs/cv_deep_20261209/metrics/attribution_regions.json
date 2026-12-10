@@ -1,0 +1,1206 @@
+{
+  "summary": {
+    "val/wrong": {
+      "mean": 0.062081739443323694,
+      "scene_ci": [
+        0.04096350638470664,
+        0.0913476566237729
+      ],
+      "n": 8,
+      "log_ci": [
+        0.04316309304305349,
+        0.06478440321479087
+      ],
+      "logs": 2
+    },
+    "val/correct_margin_novelty_matched": {
+      "mean": 0.06569334188145805,
+      "scene_ci": [
+        0.033574960952527697,
+        0.09592911025319305
+      ],
+      "n": 10,
+      "log_ci": [
+        0.0651696092731549,
+        0.0704069353561863
+      ],
+      "logs": 2
+    },
+    "val/paired_close_covariates_wrong_minus_correct": {
+      "mean": -0.0030146242877540147,
+      "scene_ci": [
+        -0.026914204430903674,
+        0.03797170316799717
+      ],
+      "n": 7,
+      "log_ci": [
+        -0.027243842313132816,
+        0.0010235787164757856
+      ],
+      "logs": 2
+    },
+    "val/paired_close_covariates_and_area_wrong_minus_correct": {
+      "mean": -0.0030146242877540147,
+      "scene_ci": [
+        -0.026914204430903674,
+        0.03797170316799717
+      ],
+      "n": 7,
+      "log_ci": [
+        -0.027243842313132816,
+        0.0010235787164757856
+      ],
+      "logs": 2
+    },
+    "test/wrong": {
+      "mean": 0.005987843109635699,
+      "scene_ci": [
+        -0.02968590352222129,
+        0.03795152586841968
+      ],
+      "n": 11,
+      "log_ci": [
+        -0.004691161650908843,
+        0.04243315318175483
+      ],
+      "logs": 3
+    },
+    "test/correct_margin_novelty_matched": {
+      "mean": 0.03593508600850077,
+      "scene_ci": [
+        -0.0036369852342866675,
+        0.07507594328154686
+      ],
+      "n": 14,
+      "log_ci": [
+        0.0005237745429415698,
+        0.07458803081285695
+      ],
+      "logs": 3
+    },
+    "test/paired_close_covariates_wrong_minus_correct": {
+      "mean": -0.006119423879581481,
+      "scene_ci": [
+        -0.018971745225573926,
+        0.006638287665694719
+      ],
+      "n": 11,
+      "log_ci": [
+        -0.013192632862743574,
+        -0.004013730434901495
+      ],
+      "logs": 3
+    },
+    "test/paired_close_covariates_and_area_wrong_minus_correct": {
+      "mean": -0.006119423879581481,
+      "scene_ci": [
+        -0.018971745225573926,
+        0.006638287665694719
+      ],
+      "n": 11,
+      "log_ci": [
+        -0.013192632862743574,
+        -0.004013730434901495
+      ],
+      "logs": 3
+    }
+  },
+  "per_pair": [
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.000992063492063492,
+      "critical_attribution_fraction": 0.055152997308134555,
+      "row_control_fraction": 0.010696561285238812,
+      "excess_fraction": 0.04445643602289574,
+      "oracle_margin": 0.4246970145717722,
+      "pair_covariates": [
+        0.4246970145717722,
+        0.7360760569572449
+      ]
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.10232419787396113,
+      "row_control_fraction": 0.07766003595625115,
+      "excess_fraction": 0.02466416191770998,
+      "oracle_margin": 0.422765668595643,
+      "pair_covariates": [
+        0.422765668595643,
+        0.6993700265884399
+      ]
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.03273809523809524,
+      "critical_attribution_fraction": 0.1389230859314604,
+      "row_control_fraction": 0.07838318228521146,
+      "excess_fraction": 0.06053990364624895,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.21666735410690308
+      ]
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.031746031746031744,
+      "critical_attribution_fraction": 0.15886322969802077,
+      "row_control_fraction": 0.08718556630540338,
+      "excess_fraction": 0.0716776633926174,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.21649643778800964
+      ]
+    },
+    {
+      "token": "0402fbb7cdba5843",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.19444444444444445,
+      "critical_attribution_fraction": 0.3448310056135879,
+      "row_control_fraction": 0.29955482703249037,
+      "excess_fraction": 0.04527617858109756,
+      "oracle_margin": 0.539368007460602,
+      "pair_covariates": [
+        0.539368007460602,
+        0.3932209014892578
+      ]
+    },
+    {
+      "token": "0402fbb7cdba5843",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.19345238095238096,
+      "critical_attribution_fraction": 0.3946450592064191,
+      "row_control_fraction": 0.3296488805694877,
+      "excess_fraction": 0.06499617863693141,
+      "oracle_margin": 0.539368007460602,
+      "pair_covariates": [
+        0.539368007460602,
+        0.3925904631614685
+      ]
+    },
+    {
+      "token": "0b851ad2bf9c54b9",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.013888888888888888,
+      "critical_attribution_fraction": 0.15633114281430466,
+      "row_control_fraction": 0.07881992706065173,
+      "excess_fraction": 0.07751121575365293,
+      "oracle_margin": 0.913379502509296,
+      "pair_covariates": [
+        0.913379502509296,
+        0.15132245421409607
+      ]
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.041666666666666664,
+      "critical_attribution_fraction": 0.021830191970780247,
+      "row_control_fraction": 0.020500222237701107,
+      "excess_fraction": 0.0013299697330791393,
+      "oracle_margin": 0.024921883978506032,
+      "pair_covariates": [
+        0.024921883978506032,
+        0.3421129584312439
+      ]
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.041666666666666664,
+      "critical_attribution_fraction": 0.026817468948403145,
+      "row_control_fraction": 0.02375245559801977,
+      "excess_fraction": 0.0030650133503833735,
+      "oracle_margin": 0.024931259271894768,
+      "pair_covariates": [
+        0.024931259271894768,
+        0.3427288234233856
+      ]
+    },
+    {
+      "token": "2668022597a75fb6",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.11597027238881967,
+      "row_control_fraction": 0.05626083071197202,
+      "excess_fraction": 0.05970944167684765,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.6543728113174438
+      ]
+    },
+    {
+      "token": "2de27854c5205d9e",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.027777777777777776,
+      "critical_attribution_fraction": 0.16428376199454395,
+      "row_control_fraction": 0.09488490841223286,
+      "excess_fraction": 0.06939885358231108,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.24282222986221313
+      ]
+    },
+    {
+      "token": "2de27854c5205d9e",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.023809523809523808,
+      "critical_attribution_fraction": 0.02286624990179229,
+      "row_control_fraction": 0.0646445317298917,
+      "excess_fraction": -0.04177828182809941,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.2446855902671814
+      ]
+    },
+    {
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.09523809523809523,
+      "critical_attribution_fraction": 0.09296217006990466,
+      "row_control_fraction": 0.08102029283074202,
+      "excess_fraction": 0.011941877239162638,
+      "oracle_margin": 0.23811457587749407,
+      "pair_covariates": [
+        0.23811457587749407,
+        0.6099388003349304
+      ]
+    },
+    {
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.09523809523809523,
+      "critical_attribution_fraction": 0.09464735949983981,
+      "row_control_fraction": 0.08271332763676797,
+      "excess_fraction": 0.011934031863071834,
+      "oracle_margin": 0.21890961120680263,
+      "pair_covariates": [
+        0.21890961120680263,
+        0.5951570868492126
+      ]
+    },
+    {
+      "token": "33788852eea65fcb",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.25496031746031744,
+      "critical_attribution_fraction": 0.39809571448002506,
+      "row_control_fraction": 0.44562395947222333,
+      "excess_fraction": -0.047528244992198265,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.2379385530948639
+      ]
+    },
+    {
+      "token": "33788852eea65fcb",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.25496031746031744,
+      "critical_attribution_fraction": 0.42817064542919964,
+      "row_control_fraction": 0.4540682412468861,
+      "excess_fraction": -0.02589759581768647,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.23818784952163696
+      ]
+    },
+    {
+      "token": "3c59740acdca5ee5",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.12698412698412698,
+      "critical_attribution_fraction": 0.01052707720471923,
+      "row_control_fraction": 0.010034549528213853,
+      "excess_fraction": 0.0004925276765053773,
+      "oracle_margin": 0.1428571428571429,
+      "pair_covariates": [
+        0.1428571428571429,
+        0.6580959558486938
+      ]
+    },
+    {
+      "token": "3c59740acdca5ee5",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.12698412698412698,
+      "critical_attribution_fraction": 0.008051031438641908,
+      "row_control_fraction": 0.007434990771608146,
+      "excess_fraction": 0.0006160406670337615,
+      "oracle_margin": 0.1428571428571429,
+      "pair_covariates": [
+        0.1428571428571429,
+        0.6574678421020508
+      ]
+    },
+    {
+      "token": "41956c659d155d68",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.015873015873015872,
+      "critical_attribution_fraction": 0.019469760834790496,
+      "row_control_fraction": 0.0165142862041392,
+      "excess_fraction": 0.0029554746306512947,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.4351045489311218
+      ]
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.03869047619047619,
+      "critical_attribution_fraction": 0.08841505007251932,
+      "row_control_fraction": 0.12263547182621005,
+      "excess_fraction": -0.034220421753690736,
+      "oracle_margin": 0.3571428571428571,
+      "pair_covariates": [
+        0.3571428571428571,
+        0.25738760828971863
+      ]
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.03869047619047619,
+      "critical_attribution_fraction": 0.0697965764131812,
+      "row_control_fraction": 0.08642599349129423,
+      "excess_fraction": -0.016629417078113037,
+      "oracle_margin": 0.33693149471303374,
+      "pair_covariates": [
+        0.33693149471303374,
+        0.3723319470882416
+      ]
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.20734126984126985,
+      "critical_attribution_fraction": 0.15024467888361642,
+      "row_control_fraction": 0.15255647369910136,
+      "excess_fraction": -0.0023117948154849355,
+      "oracle_margin": 0.8949178979258942,
+      "pair_covariates": [
+        0.8949178979258942,
+        1.1721652746200562
+      ]
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.20734126984126985,
+      "critical_attribution_fraction": 0.1427602890147525,
+      "row_control_fraction": 0.14347334001863116,
+      "excess_fraction": -0.0007130510038786675,
+      "oracle_margin": 0.886687994985201,
+      "pair_covariates": [
+        0.886687994985201,
+        0.9925249814987183
+      ]
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.2976190476190476,
+      "critical_attribution_fraction": 0.16680923091805167,
+      "row_control_fraction": 0.29852984517626036,
+      "excess_fraction": -0.1317206142582087,
+      "oracle_margin": 0.9614046809393173,
+      "pair_covariates": [
+        0.9614046809393173,
+        0.24475476145744324
+      ]
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.2976190476190476,
+      "critical_attribution_fraction": 0.170795699765598,
+      "row_control_fraction": 0.2965636424574158,
+      "excess_fraction": -0.1257679426918178,
+      "oracle_margin": 0.9614046809393173,
+      "pair_covariates": [
+        0.9614046809393173,
+        0.24598565697669983
+      ]
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.024802214445730306,
+      "row_control_fraction": 0.05874951070607612,
+      "excess_fraction": -0.033947296260345816,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.8170657753944397
+      ]
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.03718485480894194,
+      "row_control_fraction": 0.05208179266537555,
+      "excess_fraction": -0.01489693785643361,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.6643873453140259
+      ]
+    },
+    {
+      "token": "6a2761ac326e5b26",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.14285714285714285,
+      "critical_attribution_fraction": 0.27525492856160194,
+      "row_control_fraction": 0.24987885141023186,
+      "excess_fraction": 0.02537607715137008,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.8710013628005981
+      ]
+    },
+    {
+      "token": "6a2761ac326e5b26",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.14285714285714285,
+      "critical_attribution_fraction": 0.2730180901920967,
+      "row_control_fraction": 0.25194445496876755,
+      "excess_fraction": 0.021073635223329168,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.8706744313240051
+      ]
+    },
+    {
+      "token": "6e054e6e2b7752c0",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.026753786755937134,
+      "row_control_fraction": 0.011203021961878626,
+      "excess_fraction": 0.015550764794058508,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.4289197325706482
+      ]
+    },
+    {
+      "token": "71d941d33d82589f",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.2569444444444444,
+      "critical_attribution_fraction": 0.20995043137751562,
+      "row_control_fraction": 0.15857786376793506,
+      "excess_fraction": 0.05137256760958056,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.1367461085319519
+      ]
+    },
+    {
+      "token": "71d941d33d82589f",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.25992063492063494,
+      "critical_attribution_fraction": 0.25411405751568805,
+      "row_control_fraction": 0.16765061813970641,
+      "excess_fraction": 0.08646343937598164,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.13770952820777893
+      ]
+    },
+    {
+      "token": "7807f1ea3d905e8b",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.05357142857142857,
+      "critical_attribution_fraction": 0.23072173790719405,
+      "row_control_fraction": 0.1310637452425986,
+      "excess_fraction": 0.09965799266459546,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.3273856043815613
+      ]
+    },
+    {
+      "token": "7807f1ea3d905e8b",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.05357142857142857,
+      "critical_attribution_fraction": 0.23105763485597303,
+      "row_control_fraction": 0.1295494885339827,
+      "excess_fraction": 0.10150814632199032,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.3313545882701874
+      ]
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.12647929314137382,
+      "row_control_fraction": 0.04037920281260786,
+      "excess_fraction": 0.08610009032876596,
+      "oracle_margin": 0.8571428571428571,
+      "pair_covariates": [
+        0.8571428571428571,
+        0.17538070678710938
+      ]
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.1586844930692502,
+      "row_control_fraction": 0.04288366364151888,
+      "excess_fraction": 0.11580082942773132,
+      "oracle_margin": 0.8571428571428571,
+      "pair_covariates": [
+        0.8571428571428571,
+        0.1753641664981842
+      ]
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.05859194201940236,
+      "row_control_fraction": 0.03740434470004321,
+      "excess_fraction": 0.021187597319359153,
+      "oracle_margin": 0.9816135385518946,
+      "pair_covariates": [
+        0.9816135385518946,
+        0.29440492391586304
+      ]
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.029080279306463588,
+      "row_control_fraction": 0.017145195523320212,
+      "excess_fraction": 0.011935083783143376,
+      "oracle_margin": 0.18693944941479101,
+      "pair_covariates": [
+        0.18693944941479101,
+        0.2987610399723053
+      ]
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.005952380952380952,
+      "critical_attribution_fraction": 0.03055996362534783,
+      "row_control_fraction": 0.0166649820524194,
+      "excess_fraction": 0.013894981572928431,
+      "oracle_margin": 0.18693944941479101,
+      "pair_covariates": [
+        0.18693944941479101,
+        0.30130380392074585
+      ]
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.025793650793650792,
+      "critical_attribution_fraction": 0.3182149427099998,
+      "row_control_fraction": 0.13540422663480894,
+      "excess_fraction": 0.18281071607519084,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.18996578454971313
+      ]
+    },
+    {
+      "token": "9c267aea99365272",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.12301587301587301,
+      "critical_attribution_fraction": 0.10223729889168712,
+      "row_control_fraction": 0.14649206778935356,
+      "excess_fraction": -0.04425476889766644,
+      "oracle_margin": 0.19995860003608978,
+      "pair_covariates": [
+        0.19995860003608978,
+        0.22075635194778442
+      ]
+    },
+    {
+      "token": "9c267aea99365272",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.12301587301587301,
+      "critical_attribution_fraction": 0.11592483138285516,
+      "row_control_fraction": 0.13875950463542583,
+      "excess_fraction": -0.022834673252570672,
+      "oracle_margin": 0.21183321670611688,
+      "pair_covariates": [
+        0.21183321670611688,
+        0.26641061902046204
+      ]
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.010912698412698412,
+      "critical_attribution_fraction": 0.11211584234966626,
+      "row_control_fraction": 0.07170597200905235,
+      "excess_fraction": 0.04040987034061391,
+      "oracle_margin": 0.9763199011684532,
+      "pair_covariates": [
+        0.9763199011684532,
+        1.0721068382263184
+      ]
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.010912698412698412,
+      "critical_attribution_fraction": 0.17146328280406478,
+      "row_control_fraction": 0.08487587263277796,
+      "excess_fraction": 0.08658741017128682,
+      "oracle_margin": 0.9753744290464107,
+      "pair_covariates": [
+        0.9753744290464107,
+        1.1344220638275146
+      ]
+    },
+    {
+      "token": "b1c089e7fe265a02",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.3353174603174603,
+      "critical_attribution_fraction": 0.5343792947423929,
+      "row_control_fraction": 0.4833958280815941,
+      "excess_fraction": 0.05098346666079878,
+      "oracle_margin": 0.891033599037119,
+      "pair_covariates": [
+        0.891033599037119,
+        0.3910079598426819
+      ]
+    },
+    {
+      "token": "b1c089e7fe265a02",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.3333333333333333,
+      "critical_attribution_fraction": 0.37867933478630494,
+      "row_control_fraction": 0.2972047804216075,
+      "excess_fraction": 0.08147455436469747,
+      "oracle_margin": 0.8874836789597486,
+      "pair_covariates": [
+        0.8874836789597486,
+        0.39542967081069946
+      ]
+    },
+    {
+      "token": "bef1a361d05e545b",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.04662698412698413,
+      "critical_attribution_fraction": 0.06854442628356149,
+      "row_control_fraction": 0.051702365634762174,
+      "excess_fraction": 0.016842060648799312,
+      "oracle_margin": 0.2080713868121159,
+      "pair_covariates": [
+        0.2080713868121159,
+        0.585331916809082
+      ]
+    },
+    {
+      "token": "bef1a361d05e545b",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.04662698412698413,
+      "critical_attribution_fraction": 0.0653495951998049,
+      "row_control_fraction": 0.04655105872779334,
+      "excess_fraction": 0.018798536472011566,
+      "oracle_margin": 0.15300776240068314,
+      "pair_covariates": [
+        0.15300776240068314,
+        0.4063379168510437
+      ]
+    },
+    {
+      "token": "c82951e08ea7566a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "wrong",
+      "critical_area": 0.018849206349206348,
+      "critical_attribution_fraction": 0.028114992731173502,
+      "row_control_fraction": 0.02397035212016268,
+      "excess_fraction": 0.004144640611010823,
+      "oracle_margin": 0.13783541426126444,
+      "pair_covariates": [
+        0.13783541426126444,
+        0.34984010457992554
+      ]
+    },
+    {
+      "token": "c82951e08ea7566a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.018849206349206348,
+      "critical_attribution_fraction": 0.027452585727872552,
+      "row_control_fraction": 0.024640940542517108,
+      "excess_fraction": 0.0028116451853554443,
+      "oracle_margin": 0.10407796875579756,
+      "pair_covariates": [
+        0.10407796875579756,
+        0.2698165476322174
+      ]
+    },
+    {
+      "token": "d55fa530d4ca5cc5",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.21626984126984128,
+      "critical_attribution_fraction": 0.38612097847870414,
+      "row_control_fraction": 0.34295788543565064,
+      "excess_fraction": 0.04316309304305349,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.317965567111969
+      ]
+    },
+    {
+      "token": "d55fa530d4ca5cc5",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.21626984126984128,
+      "critical_attribution_fraction": 0.44862499260572725,
+      "row_control_fraction": 0.37821805724954094,
+      "excess_fraction": 0.0704069353561863,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.31740468740463257
+      ]
+    },
+    {
+      "token": "eceade9b28af5494",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "wrong",
+      "critical_area": 0.26884920634920634,
+      "critical_attribution_fraction": 0.5701455306053446,
+      "row_control_fraction": 0.4110677388306448,
+      "excess_fraction": 0.15907779177469977,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.30784887075424194
+      ]
+    },
+    {
+      "token": "eceade9b28af5494",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.26587301587301587,
+      "critical_attribution_fraction": 0.6245608053088718,
+      "row_control_fraction": 0.45688706969511833,
+      "excess_fraction": 0.16767373561375348,
+      "oracle_margin": 1.0,
+      "pair_covariates": [
+        1.0,
+        0.2926361858844757
+      ]
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.12103174603174603,
+      "critical_attribution_fraction": 0.46275452685349566,
+      "row_control_fraction": 0.3811102974021038,
+      "excess_fraction": 0.08164422945139188,
+      "oracle_margin": 0.1428571428571429,
+      "pair_covariates": [
+        0.1428571428571429,
+        0.18116256594657898
+      ]
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.12103174603174603,
+      "critical_attribution_fraction": 0.4068854731318036,
+      "row_control_fraction": 0.361475104386779,
+      "excess_fraction": 0.04541036874502463,
+      "oracle_margin": 0.1428571428571429,
+      "pair_covariates": [
+        0.1428571428571429,
+        0.1816025972366333
+      ]
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.216250226684747,
+      "row_control_fraction": 0.050337272841675204,
+      "excess_fraction": 0.1659129538430718,
+      "oracle_margin": 0.8571428571428571,
+      "pair_covariates": [
+        0.8571428571428571,
+        0.3505929112434387
+      ]
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "wrong",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.004565726234016128,
+      "row_control_fraction": 0.0023750046001832824,
+      "excess_fraction": 0.0021907216338328452,
+      "oracle_margin": 0.26396713762467583,
+      "pair_covariates": [
+        0.26396713762467583,
+        0.3891407549381256
+      ]
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "pair": "correct_margin_novelty_matched",
+      "critical_area": 0.008928571428571428,
+      "critical_attribution_fraction": 0.003771323007778009,
+      "row_control_fraction": 0.002006802681210497,
+      "excess_fraction": 0.001764520326567512,
+      "oracle_margin": 0.26396713762467583,
+      "pair_covariates": [
+        0.26396713762467583,
+        0.3858424127101898
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "token": "3c59740acdca5ee5",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.00012351299052838424
+    },
+    {
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 7.845376090803713e-06
+    },
+    {
+      "token": "9c267aea99365272",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.02142009564509577
+    },
+    {
+      "token": "33788852eea65fcb",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.021630649174511796
+    },
+    {
+      "token": "6a2761ac326e5b26",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.004302441928040912
+    },
+    {
+      "token": "c82951e08ea7566a",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.001332995425655379
+    },
+    {
+      "token": "7807f1ea3d905e8b",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "split": "train",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.001850153657394854
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.0175910046755777
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.0019598977897850554
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.00042620130726533315
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.0017350436173042341
+    },
+    {
+      "token": "bef1a361d05e545b",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": false,
+      "close_covariates_and_area": false,
+      "delta_wrong_minus_correct": -0.0019564758232122545
+    },
+    {
+      "token": "2de27854c5205d9e",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.1111771354104105
+    },
+    {
+      "token": "71d941d33d82589f",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.03509087176640108
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.01113775974636845
+    },
+    {
+      "token": "eceade9b28af5494",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.00859594383905371
+    },
+    {
+      "token": "b1c089e7fe265a02",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.03049108770389869
+    },
+    {
+      "token": "0402fbb7cdba5843",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.019720000055833853
+    },
+    {
+      "token": "d55fa530d4ca5cc5",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "split": "val",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.027243842313132816
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.01979227410518576
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.04617753983067291
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.029700739098965354
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.005952671566390899
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": 0.03623386070636725
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.019050358403912206
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "split": "test",
+      "close_covariates": true,
+      "close_covariates_and_area": true,
+      "delta_wrong_minus_correct": -0.001598743811606268
+    }
+  ],
+  "scope": "Only IG pairs passing completeness. Critical object mask derived from each actual IG pair, not original top1 pair. Annotation constant-velocity proximity and amodal projection. Row/area matched random controls, 64 repeats. Close matching: oracle margin diff <= .05, mean native-distance diff <= .5. Additional area-controlled comparison requires critical-mask fraction difference <= .02. Absolute attribution relative to blur baseline is sensitivity, not semantic attention or physical counterfactual correctness."
+}

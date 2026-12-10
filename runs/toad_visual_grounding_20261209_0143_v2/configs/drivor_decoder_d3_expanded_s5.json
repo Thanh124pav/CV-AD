@@ -1,0 +1,140 @@
+{
+  "name": "drivor_decoder_d3_expanded_s5",
+  "depth": 3,
+  "setting": "expanded",
+  "seed": 5,
+  "best_epoch": 9,
+  "val_new_acc": 0.7759916340080313,
+  "val_regret": 0.11419560015201569,
+  "scale": 4.421204566955566,
+  "offset": -13.139255959334605,
+  "history": [
+    {
+      "epoch": 0,
+      "val_new_acc": 0.7134429848512412,
+      "val_regret": 0.12752030789852142
+    },
+    {
+      "epoch": 1,
+      "val_new_acc": 0.7264135533066881,
+      "val_regret": 0.1683705747127533
+    },
+    {
+      "epoch": 2,
+      "val_new_acc": 0.7315250128891917,
+      "val_regret": 0.16644567251205444
+    },
+    {
+      "epoch": 3,
+      "val_new_acc": 0.7334394887927694,
+      "val_regret": 0.10166008025407791
+    },
+    {
+      "epoch": 4,
+      "val_new_acc": 0.7432016305988514,
+      "val_regret": 0.1221729964017868
+    },
+    {
+      "epoch": 5,
+      "val_new_acc": 0.7481508103286328,
+      "val_regret": 0.09519126266241074
+    },
+    {
+      "epoch": 6,
+      "val_new_acc": 0.7480581195552015,
+      "val_regret": 0.11939379572868347
+    },
+    {
+      "epoch": 7,
+      "val_new_acc": 0.7564606518207884,
+      "val_regret": 0.1083882749080658
+    },
+    {
+      "epoch": 8,
+      "val_new_acc": 0.770924077774286,
+      "val_regret": 0.09341390430927277
+    },
+    {
+      "epoch": 9,
+      "val_new_acc": 0.7759916340080313,
+      "val_regret": 0.11419560015201569
+    },
+    {
+      "epoch": 10,
+      "val_new_acc": 0.7644709597424281,
+      "val_regret": 0.114866241812706
+    },
+    {
+      "epoch": 11,
+      "val_new_acc": 0.7612311968787563,
+      "val_regret": 0.09365691989660263
+    },
+    {
+      "epoch": 12,
+      "val_new_acc": 0.7684813200475417,
+      "val_regret": 0.13237299025058746
+    },
+    {
+      "epoch": 13,
+      "val_new_acc": 0.7603124492417638,
+      "val_regret": 0.08477558195590973
+    },
+    {
+      "epoch": 14,
+      "val_new_acc": 0.773472787512489,
+      "val_regret": 0.10043471306562424
+    },
+    {
+      "epoch": 15,
+      "val_new_acc": 0.7664896447414696,
+      "val_regret": 0.0934293195605278
+    },
+    {
+      "epoch": 16,
+      "val_new_acc": 0.7689001679091529,
+      "val_regret": 0.11048641055822372
+    },
+    {
+      "epoch": 17,
+      "val_new_acc": 0.7570124129780476,
+      "val_regret": 0.12623873353004456
+    },
+    {
+      "epoch": 18,
+      "val_new_acc": 0.7709749250604965,
+      "val_regret": 0.11568692326545715
+    },
+    {
+      "epoch": 19,
+      "val_new_acc": 0.7500887745934574,
+      "val_regret": 0.11012125015258789
+    },
+    {
+      "epoch": 20,
+      "val_new_acc": 0.7659104493429366,
+      "val_regret": 0.14623631536960602
+    },
+    {
+      "epoch": 21,
+      "val_new_acc": 0.7645287428465938,
+      "val_regret": 0.14869028329849243
+    },
+    {
+      "epoch": 22,
+      "val_new_acc": 0.7594717889934167,
+      "val_regret": 0.14850594103336334
+    },
+    {
+      "epoch": 23,
+      "val_new_acc": 0.7641794197350901,
+      "val_regret": 0.14776207506656647
+    },
+    {
+      "epoch": 24,
+      "val_new_acc": 0.7716725440375027,
+      "val_regret": 0.13300727307796478
+    }
+  ],
+  "params": 46729,
+  "scope": "DrivoR scorer decoder prefixes as matched functional-stage control to GTRS; frozen original native generator"
+}

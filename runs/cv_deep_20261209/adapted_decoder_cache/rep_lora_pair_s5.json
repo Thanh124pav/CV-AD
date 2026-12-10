@@ -1,0 +1,8 @@
+{
+  "adapter": "rep_lora_pair_s5",
+  "selection": "regret",
+  "max_replay_error": 0.0,
+  "mean_replay_error": 0.0,
+  "dtype": "float32 cache, decoder inference bfloat16 autocast, same two-scene batches as source evaluation",
+  "scope": "Replay checks source checkpoint/cache compatibility; refit heads run float32 for every representation."
+}

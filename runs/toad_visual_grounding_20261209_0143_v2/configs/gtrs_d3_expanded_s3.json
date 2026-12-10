@@ -1,0 +1,100 @@
+{
+  "name": "gtrs_d3_expanded_s3",
+  "depth": 3,
+  "setting": "expanded",
+  "seed": 3,
+  "best_epoch": 1,
+  "val_new_acc": 0.7423669373522783,
+  "val_regret": 0.23230524361133575,
+  "scale": 1.8757822513580322,
+  "offset": 11.335874511292019,
+  "history": [
+    {
+      "epoch": 0,
+      "val_new_acc": 0.7333746220138739,
+      "val_regret": 0.1604139655828476
+    },
+    {
+      "epoch": 1,
+      "val_new_acc": 0.7423669373522783,
+      "val_regret": 0.23230524361133575
+    },
+    {
+      "epoch": 2,
+      "val_new_acc": 0.7238968315472813,
+      "val_regret": 0.202866330742836
+    },
+    {
+      "epoch": 3,
+      "val_new_acc": 0.7135026123200218,
+      "val_regret": 0.20579999685287476
+    },
+    {
+      "epoch": 4,
+      "val_new_acc": 0.7050824738706435,
+      "val_regret": 0.21085676550865173
+    },
+    {
+      "epoch": 5,
+      "val_new_acc": 0.7295506315410067,
+      "val_regret": 0.19852188229560852
+    },
+    {
+      "epoch": 6,
+      "val_new_acc": 0.7280792650210717,
+      "val_regret": 0.20100551843643188
+    },
+    {
+      "epoch": 7,
+      "val_new_acc": 0.6789522251972983,
+      "val_regret": 0.2079935222864151
+    },
+    {
+      "epoch": 8,
+      "val_new_acc": 0.6975483288292947,
+      "val_regret": 0.2076406329870224
+    },
+    {
+      "epoch": 9,
+      "val_new_acc": 0.7245452922702904,
+      "val_regret": 0.20255142450332642
+    },
+    {
+      "epoch": 10,
+      "val_new_acc": 0.6820427733890178,
+      "val_regret": 0.15713994204998016
+    },
+    {
+      "epoch": 11,
+      "val_new_acc": 0.6993747319909567,
+      "val_regret": 0.17225565016269684
+    },
+    {
+      "epoch": 12,
+      "val_new_acc": 0.699003868299018,
+      "val_regret": 0.17225538194179535
+    },
+    {
+      "epoch": 13,
+      "val_new_acc": 0.6904985075735075,
+      "val_regret": 0.1729314625263214
+    },
+    {
+      "epoch": 14,
+      "val_new_acc": 0.7024294801654357,
+      "val_regret": 0.18701770901679993
+    },
+    {
+      "epoch": 15,
+      "val_new_acc": 0.7053095937053849,
+      "val_regret": 0.18801166117191315
+    },
+    {
+      "epoch": 16,
+      "val_new_acc": 0.7259588322324066,
+      "val_regret": 0.18682833015918732
+    }
+  ],
+  "params": 46729,
+  "scope": "GTRS scorer decoder prefixes; native supervision is top64 fixed-vocabulary diagnostic subset"
+}

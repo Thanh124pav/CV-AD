@@ -1,0 +1,101 @@
+{
+  "drivor/drivor_decoder_d4_expanded": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.14447114061768415,
+      "native_acc": 0.09123711485247633,
+      "regret": 0.0349961715998751
+    }
+  },
+  "drivor/d12_global_expanded__components": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.03627093559263462,
+      "native_acc": 0.0669076584761474,
+      "regret": 0.17833945124707237
+    }
+  },
+  "drivor/d12_local_expanded__components": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.01254049474876985,
+      "native_acc": 0.010186683718447656,
+      "regret": 0.054356163298574185
+    }
+  },
+  "gtrs/gtrs_d3_expanded": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.11618517343472382,
+      "native_acc": 0.2882769714519262,
+      "regret": 0.07154854764248605
+    }
+  },
+  "gtrs/gtrs_d3_expanded__components": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": -0.009206684383157833,
+      "native_acc": 0.11601742334904802,
+      "regret": 0.04012301034922099
+    }
+  },
+  "drivor/drivor_decoder_selected_expanded": {
+    "pass_validation": false,
+    "baseline": "drivor_decoder_d4_expanded",
+    "validation_delta": {
+      "new_acc": 0.004525662448533861,
+      "native_acc": -9.954357914977135e-05,
+      "regret": 0.007780137995659229
+    }
+  },
+  "drivor/native_reference": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.0019594098435857478,
+      "native_acc": 0.007984011750761801,
+      "regret": -0.002133385826513987
+    }
+  },
+  "drivor/single_query": {
+    "pass_validation": false,
+    "baseline": "original",
+    "validation_delta": {
+      "new_acc": 0.010417415548117486,
+      "native_acc": 0.005063339937011589,
+      "regret": 0.003286218267372189
+    }
+  },
+  "drivor/selected_expanded": {
+    "pass_validation": false,
+    "baseline": "d12_local_expanded",
+    "validation_delta": {
+      "new_acc": 0.009497786078581181,
+      "native_acc": -0.02488762501621892,
+      "regret": 0.09812323921688862
+    }
+  },
+  "gtrs/gtrs_selected_expanded": {
+    "pass_validation": false,
+    "baseline": "gtrs_d3_expanded",
+    "validation_delta": {
+      "new_acc": -0.005142326172701243,
+      "native_acc": -0.02545222120938371,
+      "regret": 0.07161768277435714
+    }
+  },
+  "drivor/d12_local_expanded": {
+    "pass_validation": false,
+    "baseline": "d12_global_expanded",
+    "validation_delta": {
+      "new_acc": -0.022000712780760243,
+      "native_acc": -0.05006252699604939,
+      "regret": -0.1260538187202718
+    }
+  }
+}

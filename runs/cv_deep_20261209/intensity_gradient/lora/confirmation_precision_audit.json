@@ -1,0 +1,25 @@
+{
+  "max_errors": {
+    "none_s2": 0.0,
+    "none_s3": 0.0,
+    "none_s5": 0.0,
+    "temporal_s2": 0.0,
+    "temporal_s3": 0.0,
+    "temporal_s5": 0.0,
+    "spatial_s2": 0.0,
+    "spatial_s3": 0.0,
+    "spatial_s5": 0.0,
+    "both_s2": 0.0,
+    "both_s3": 0.0,
+    "both_s5": 0.0,
+    "shuffled_temporal_s2": 0.0,
+    "shuffled_temporal_s3": 0.0,
+    "shuffled_temporal_s5": 0.0,
+    "factorized_temporal_s2": 0.0,
+    "factorized_temporal_s3": 0.0,
+    "factorized_temporal_s5": 0.0
+  },
+  "excluded_arms": [],
+  "tolerance": 0.001,
+  "protocol": "FP16 stored pixels -> BF16 duplicate batch2 backbone/status/decoder -> float32 normalization/readout; compare saved old-val predictions before opening independent outcomes."
+}

@@ -1,0 +1,58 @@
+{
+  "verified_factored_current_summary": {
+    "magnitude_rmse": 0.17057209213574728,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": 0.003621697425842285,
+    "active_sign_accuracy": 0.5023518006006876,
+    "signed_rmse": 0.20648150146007538,
+    "seeds": 3
+  },
+  "verified_factored_dense_current": {
+    "magnitude_rmse": 0.17255344986915588,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": -0.019658684730529785,
+    "active_sign_accuracy": 0.5343850453694662,
+    "signed_rmse": 0.205796351035436,
+    "seeds": 3
+  },
+  "verified_factored_dense_cv_history": {
+    "magnitude_rmse": 0.17360147833824158,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": -0.032123049100240074,
+    "active_sign_accuracy": 0.537325382232666,
+    "signed_rmse": 0.20570842921733856,
+    "seeds": 3
+  },
+  "verified_factored_dense_history": {
+    "magnitude_rmse": 0.1738603562116623,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": -0.03519594669342041,
+    "active_sign_accuracy": 0.5361569921175638,
+    "signed_rmse": 0.20579252143700918,
+    "seeds": 3
+  },
+  "verified_factored_history_summary": {
+    "magnitude_rmse": 0.1694484700759252,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": 0.01668250560760498,
+    "active_sign_accuracy": 0.5022295713424683,
+    "signed_rmse": 0.20650191605091095,
+    "seeds": 3
+  },
+  "verified_factored_scorer_query": {
+    "magnitude_rmse": 0.17142365872859955,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": -0.006349086761474609,
+    "active_sign_accuracy": 0.5020978848139445,
+    "signed_rmse": 0.20647947490215302,
+    "seeds": 3
+  },
+  "verified_factored_trajectory_only": {
+    "magnitude_rmse": 0.17219708363215128,
+    "train_mean_magnitude_rmse": 0.1708831936120987,
+    "magnitude_skill": -0.015463431676228842,
+    "active_sign_accuracy": 0.5014816323916117,
+    "signed_rmse": 0.2064705640077591,
+    "seeds": 3
+  }
+}

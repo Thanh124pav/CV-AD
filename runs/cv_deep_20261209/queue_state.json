@@ -1,0 +1,65 @@
+{
+  "completed": [
+    "correspondence_probes",
+    "object_pairs",
+    "heads_capacity",
+    "token_transport",
+    "detection_audit",
+    "heads_convergence",
+    "spatial_readout"
+  ],
+  "failed": [
+    {
+      "id": "fresh_drivor",
+      "returncode": 1,
+      "attempt": 1
+    },
+    {
+      "id": "fresh_drivor",
+      "returncode": 1,
+      "attempt": 2
+    },
+    {
+      "id": "fresh_gtrs",
+      "returncode": 1,
+      "attempt": 1
+    },
+    {
+      "id": "fresh_gtrs",
+      "returncode": 1,
+      "attempt": 2
+    },
+    {
+      "id": "fresh_common",
+      "returncode": 1,
+      "attempt": 1
+    },
+    {
+      "id": "fresh_common",
+      "returncode": 1,
+      "attempt": 2
+    }
+  ],
+  "attempts": {
+    "correspondence_probes": 1,
+    "object_pairs": 1,
+    "heads_capacity": 1,
+    "token_transport": 1,
+    "detection_audit": 1,
+    "heads_convergence": 1,
+    "spatial_readout": 1,
+    "fresh_drivor": 2,
+    "fresh_gtrs": 2,
+    "fresh_common": 2,
+    "representation_training": 1
+  },
+  "heartbeat_utc": "2026-12-09T05:13:45Z",
+  "running": {
+    "id": "representation_training",
+    "args": [
+      "experiments/cv_deep/representation_training.py",
+      "--configs",
+      "runs/cv_deep_20261209/configs/representation.json"
+    ]
+  }
+}

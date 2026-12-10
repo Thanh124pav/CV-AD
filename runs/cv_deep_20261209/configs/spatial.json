@@ -1,0 +1,650 @@
+[
+  {
+    "name": "spatial_d12_global_pair_s2",
+    "depth": 12,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_pair_s2",
+    "depth": 3,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_pair_s2",
+    "depth": 6,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_pair_s2",
+    "depth": 9,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_pair_s2",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_pair_s2",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_pair_s2",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_pair_s2",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_pair_s2",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_pair_s2",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_pair_s2",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_pair_s2",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_global_hardtop_s2",
+    "depth": 12,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_hardtop_s2",
+    "depth": 3,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_hardtop_s2",
+    "depth": 6,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_hardtop_s2",
+    "depth": 9,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_hardtop_s2",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_hardtop_s2",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_hardtop_s2",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_hardtop_s2",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_hardtop_s2",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_hardtop_s2",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_hardtop_s2",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_hardtop_s2",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_global_pair_s3",
+    "depth": 12,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_pair_s3",
+    "depth": 3,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_pair_s3",
+    "depth": 6,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_pair_s3",
+    "depth": 9,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_pair_s3",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_pair_s3",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_pair_s3",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_pair_s3",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_pair_s3",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_pair_s3",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_pair_s3",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_pair_s3",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_global_hardtop_s3",
+    "depth": 12,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_hardtop_s3",
+    "depth": 3,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_hardtop_s3",
+    "depth": 6,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_hardtop_s3",
+    "depth": 9,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_hardtop_s3",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_hardtop_s3",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_hardtop_s3",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_hardtop_s3",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_hardtop_s3",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_hardtop_s3",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_hardtop_s3",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_hardtop_s3",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_global_pair_s5",
+    "depth": 12,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_pair_s5",
+    "depth": 3,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_pair_s5",
+    "depth": 6,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_pair_s5",
+    "depth": 9,
+    "mode": "global",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_pair_s5",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_pair_s5",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_pair_s5",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_pair_s5",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_pair_s5",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_pair_s5",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_pair_s5",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_pair_s5",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_global_hardtop_s5",
+    "depth": 12,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_global_hardtop_s5",
+    "depth": 3,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_global_hardtop_s5",
+    "depth": 6,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_global_hardtop_s5",
+    "depth": 9,
+    "mode": "global",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_attention_hardtop_s5",
+    "depth": 12,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_attention_hardtop_s5",
+    "depth": 3,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_attention_hardtop_s5",
+    "depth": 6,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_attention_hardtop_s5",
+    "depth": 9,
+    "mode": "attention",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d12_geometry_hardtop_s5",
+    "depth": 12,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d3_geometry_hardtop_s5",
+    "depth": 3,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d6_geometry_hardtop_s5",
+    "depth": 6,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  },
+  {
+    "name": "spatial_d9_geometry_hardtop_s5",
+    "depth": 9,
+    "mode": "geometry",
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 100,
+    "width": 128
+  }
+]

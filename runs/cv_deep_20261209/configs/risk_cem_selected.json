@@ -1,0 +1,24 @@
+{
+  "strength": 0.1,
+  "train_scale": 8.35897445678711,
+  "train_offset": -24.420907748454738,
+  "validation": {
+    "ooc": 0.7004348785061524,
+    "native": 0.729753767491431,
+    "regret": 0.0749957146757865
+  },
+  "baseline_validation": {
+    "ooc": 0.6283529978012179,
+    "native": 0.6715667257712148,
+    "regret": 0.08793390238278577
+  },
+  "rule": "Select risk strength using old validation joint gate and regret, before independent fresh labels. Two CEM scales: raw and train-moment calibrated. No fresh tuning.",
+  "original_weights": {
+    "noc": 10,
+    "dac": 13,
+    "ddc": 6,
+    "ttc": 14,
+    "ep": 15,
+    "comfort": 2
+  }
+}

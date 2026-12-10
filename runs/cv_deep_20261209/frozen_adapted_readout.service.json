@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/frozen_adapted_readout.py",
+  "service_pid": 3736057,
+  "slurm_job": "69465",
+  "slurm_step": "27",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T09:15:07Z",
+  "child_pid": 3736063,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T12:50:02Z"
+}

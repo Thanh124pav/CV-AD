@@ -1,0 +1,3852 @@
+{
+  "summary": {
+    "DrivoR/all_labelled_pairs": {
+      "error": {
+        "mean": 0.41150639694748997,
+        "scene_ci": [
+          0.3473735153364814,
+          0.4786867868026038
+        ],
+        "n": 37,
+        "log_ci": [
+          0.37469289759330726,
+          0.48177343402224065
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 500948,
+      "pair_weighted_error": 0.43212269536957926
+    },
+    "DrivoR/shared_ooc_only": {
+      "error": {
+        "mean": 0.427381401025895,
+        "scene_ci": [
+          0.3567478305060873,
+          0.49854350815740894
+        ],
+        "n": 35,
+        "log_ci": [
+          0.3662647523431124,
+          0.518190467159028
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 35,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 58665,
+      "pair_weighted_error": 0.45333674252109435
+    },
+    "DrivoR/native_union_only": {
+      "error": {
+        "mean": 0.4210205346406086,
+        "scene_ci": [
+          0.35243841100924694,
+          0.4936998221240138
+        ],
+        "n": 37,
+        "log_ci": [
+          0.40323440034516994,
+          0.4821426051140795
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 213202,
+      "pair_weighted_error": 0.4260841830752057
+    },
+    "DrivoR/native_union_vs_ooc": {
+      "error": {
+        "mean": 0.39601139359797793,
+        "scene_ci": [
+          0.33010249383817203,
+          0.4637799148845226
+        ],
+        "n": 37,
+        "log_ci": [
+          0.340076243057032,
+          0.47434209181973336
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 229081,
+      "pair_weighted_error": 0.4323099689629432
+    },
+    "DrivoR/own_native_only": {
+      "error": {
+        "mean": 0.4178541903015582,
+        "scene_ci": [
+          0.3377688191132167,
+          0.49859222657296887
+        ],
+        "n": 37,
+        "log_ci": [
+          0.36695369442181774,
+          0.47122949352515897
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 51368,
+      "pair_weighted_error": 0.40499922130509264
+    },
+    "GTRS-Aug/all_labelled_pairs": {
+      "error": {
+        "mean": 0.3752878977448006,
+        "scene_ci": [
+          0.31142489476749985,
+          0.43518552788472703
+        ],
+        "n": 37,
+        "log_ci": [
+          0.23181689631880864,
+          0.4446750676958805
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 500948,
+      "pair_weighted_error": 0.41054360931673545
+    },
+    "GTRS-Aug/shared_ooc_only": {
+      "error": {
+        "mean": 0.41540008122710304,
+        "scene_ci": [
+          0.34695878479846004,
+          0.4841315417419987
+        ],
+        "n": 35,
+        "log_ci": [
+          0.30740335227939436,
+          0.48368911951099763
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 35,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 58665,
+      "pair_weighted_error": 0.42403477371516235
+    },
+    "GTRS-Aug/native_union_only": {
+      "error": {
+        "mean": 0.3584308440579872,
+        "scene_ci": [
+          0.2990851962351951,
+          0.4155655223009599
+        ],
+        "n": 37,
+        "log_ci": [
+          0.2252980757625561,
+          0.4232797384965251
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 213202,
+      "pair_weighted_error": 0.3968959015393852
+    },
+    "GTRS-Aug/native_union_vs_ooc": {
+      "error": {
+        "mean": 0.38511184134068666,
+        "scene_ci": [
+          0.3124483294869374,
+          0.4572437258956594
+        ],
+        "n": 37,
+        "log_ci": [
+          0.22506380340286405,
+          0.4637203401800569
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 37,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 229081,
+      "pair_weighted_error": 0.41979037982198436
+    },
+    "GTRS-Aug/own_native_only": {
+      "error": {
+        "mean": 0.417113043214705,
+        "scene_ci": [
+          0.3807861851811997,
+          0.44790961270616514
+        ],
+        "n": 32,
+        "log_ci": [
+          0.30749223621784577,
+          0.483388605868436
+        ],
+        "logs": 3
+      },
+      "ties": {
+        "mean": 0.0,
+        "scene_ci": [
+          0.0,
+          0.0
+        ],
+        "n": 32,
+        "log_ci": [
+          0.0,
+          0.0
+        ],
+        "logs": 3
+      },
+      "pairs": 54101,
+      "pair_weighted_error": 0.4412857433319162
+    },
+    "two_scorer_mean/all_labelled_pairs": {
+      "error": {
+        "mean": 0.39339714734614534,
+        "scene_ci": [
+          0.3393381695972339,
+          0.4432580384946383
+        ],
+        "n": 37,
+        "log_ci": [
+          0.303254896956058,
+          0.46192152769255124
+        ],
+        "logs": 3
+      }
+    },
+    "two_scorer_mean/shared_ooc_only": {
+      "error": {
+        "mean": 0.42139074112649905,
+        "scene_ci": [
+          0.3599997307767044,
+          0.4778167475371714
+        ],
+        "n": 35,
+        "log_ci": [
+          0.33683405231125346,
+          0.5009397933350128
+        ],
+        "logs": 3
+      }
+    },
+    "two_scorer_mean/native_union_only": {
+      "error": {
+        "mean": 0.3897256893492979,
+        "scene_ci": [
+          0.335667819479785,
+          0.4432622456416343
+        ],
+        "n": 37,
+        "log_ci": [
+          0.314266238053863,
+          0.45034825766347475
+        ],
+        "logs": 3
+      }
+    },
+    "two_scorer_mean/native_union_vs_ooc": {
+      "error": {
+        "mean": 0.39056161746933227,
+        "scene_ci": [
+          0.33391294771758767,
+          0.4408313057750831
+        ],
+        "n": 37,
+        "log_ci": [
+          0.28257002322994806,
+          0.4645676144268568
+        ],
+        "logs": 3
+      }
+    }
+  },
+  "per_scene": [
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.37682694344418555,
+      "tie_rate": 0.0,
+      "pairs": 4721
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.312280701754386,
+      "tie_rate": 0.0,
+      "pairs": 285
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.45864045864045866,
+      "tie_rate": 0.0,
+      "pairs": 2442
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2858575727181545,
+      "tie_rate": 0.0,
+      "pairs": 1994
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.35789473684210527,
+      "tie_rate": 0.0,
+      "pairs": 95
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.6850243592459224,
+      "tie_rate": 0.0,
+      "pairs": 4721
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.8631578947368421,
+      "tie_rate": 0.0,
+      "pairs": 285
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.676085176085176,
+      "tie_rate": 0.0,
+      "pairs": 2442
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.6705115346038114,
+      "tie_rate": 0.0,
+      "pairs": 1994
+    },
+    {
+      "token": "102101e32bd751f6",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4339080459770115,
+      "tie_rate": 0.0,
+      "pairs": 1044
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.7428301467318809,
+      "tie_rate": 0.0,
+      "pairs": 17992
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.888201160541586,
+      "tie_rate": 0.0,
+      "pairs": 2585
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5429328346579398,
+      "tie_rate": 0.0,
+      "pairs": 6417
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.8437152391546162,
+      "tie_rate": 0.0,
+      "pairs": 8990
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.7566718995290423,
+      "tie_rate": 0.0,
+      "pairs": 1911
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.08737216540684749,
+      "tie_rate": 0.0,
+      "pairs": 17992
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.13887814313346228,
+      "tie_rate": 0.0,
+      "pairs": 2585
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.1439925198690977,
+      "tie_rate": 0.0,
+      "pairs": 6417
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.032146829810901,
+      "tie_rate": 0.0,
+      "pairs": 8990
+    },
+    {
+      "token": "55d02eef5656533c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3401869158878505,
+      "tie_rate": 0.0,
+      "pairs": 1070
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5157776300311973,
+      "tie_rate": 0.0,
+      "pairs": 19553
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.4534569331788335,
+      "tie_rate": 0.0,
+      "pairs": 2589
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5420227011860732,
+      "tie_rate": 0.0,
+      "pairs": 7841
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5109065000548065,
+      "tie_rate": 0.0,
+      "pairs": 9123
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.5306233062330623,
+      "tie_rate": 0.0,
+      "pairs": 1845
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3476704342044699,
+      "tie_rate": 0.0,
+      "pairs": 19553
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.3341058323677095,
+      "tie_rate": 0.0,
+      "pairs": 2589
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.33044254559367425,
+      "tie_rate": 0.0,
+      "pairs": 7841
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3663268661624466,
+      "tie_rate": 0.0,
+      "pairs": 9123
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3345,
+      "tie_rate": 0.0,
+      "pairs": 2000
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.27852998065764023,
+      "tie_rate": 0.0,
+      "pairs": 7238
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.16707021791767554,
+      "tie_rate": 0.0,
+      "pairs": 413
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.37338210467079347,
+      "tie_rate": 0.0,
+      "pairs": 3554
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.1895444818098441,
+      "tie_rate": 0.0,
+      "pairs": 3271
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.16054421768707483,
+      "tie_rate": 0.0,
+      "pairs": 735
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3223266095606521,
+      "tie_rate": 0.0,
+      "pairs": 7238
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.05569007263922518,
+      "tie_rate": 0.0,
+      "pairs": 413
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.2703995498030388,
+      "tie_rate": 0.0,
+      "pairs": 3554
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.41241210638948334,
+      "tie_rate": 0.0,
+      "pairs": 3271
+    },
+    {
+      "token": "827c512974395519",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3113207547169811,
+      "tie_rate": 0.0,
+      "pairs": 848
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.08040201005025126,
+      "tie_rate": 0.0,
+      "pairs": 199
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.08661417322834646,
+      "tie_rate": 0.0,
+      "pairs": 127
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.06944444444444445,
+      "tie_rate": 0.0,
+      "pairs": 72
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.07936507936507936,
+      "tie_rate": 0.0,
+      "pairs": 63
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.04020100502512563,
+      "tie_rate": 0.0,
+      "pairs": 199
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.031496062992125984,
+      "tie_rate": 0.0,
+      "pairs": 127
+    },
+    {
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.05555555555555555,
+      "tie_rate": 0.0,
+      "pairs": 72
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.05076195480819758,
+      "tie_rate": 0.0,
+      "pairs": 9515
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.03207412687099073,
+      "tie_rate": 0.0,
+      "pairs": 1403
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.052130044843049325,
+      "tie_rate": 0.0,
+      "pairs": 3568
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.05545774647887324,
+      "tie_rate": 0.0,
+      "pairs": 4544
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.008552631578947369,
+      "tie_rate": 0.0,
+      "pairs": 1520
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.017341040462427744,
+      "tie_rate": 0.0,
+      "pairs": 9515
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.05131860299358518,
+      "tie_rate": 0.0,
+      "pairs": 1403
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.005605381165919282,
+      "tie_rate": 0.0,
+      "pairs": 3568
+    },
+    {
+      "token": "fca99f190ff45638",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.016065140845070422,
+      "tie_rate": 0.0,
+      "pairs": 4544
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.6358974358974359,
+      "tie_rate": 0.0,
+      "pairs": 585
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.783068783068783,
+      "tie_rate": 0.0,
+      "pairs": 378
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3671497584541063,
+      "tie_rate": 0.0,
+      "pairs": 207
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.688,
+      "tie_rate": 0.0,
+      "pairs": 125
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.1675213675213675,
+      "tie_rate": 0.0,
+      "pairs": 585
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.15608465608465608,
+      "tie_rate": 0.0,
+      "pairs": 378
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.18840579710144928,
+      "tie_rate": 0.0,
+      "pairs": 207
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.1746031746031746,
+      "tie_rate": 0.0,
+      "pairs": 63
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.40544230069166365,
+      "tie_rate": 0.0,
+      "pairs": 10988
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.1871559633027523,
+      "tie_rate": 0.0,
+      "pairs": 1635
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5107860153731714,
+      "tie_rate": 0.0,
+      "pairs": 4033
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.39266917293233083,
+      "tie_rate": 0.0,
+      "pairs": 5320
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.1980263157894737,
+      "tie_rate": 0.0,
+      "pairs": 1520
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3140698944302876,
+      "tie_rate": 0.0,
+      "pairs": 10988
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.44281345565749236,
+      "tie_rate": 0.0,
+      "pairs": 1635
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.23307711381105878,
+      "tie_rate": 0.0,
+      "pairs": 4033
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.33590225563909776,
+      "tie_rate": 0.0,
+      "pairs": 5320
+    },
+    {
+      "token": "7767e10449635a0c",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.08852459016393442,
+      "tie_rate": 0.0,
+      "pairs": 305
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.374320987654321,
+      "tie_rate": 0.0,
+      "pairs": 4050
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.6387096774193548,
+      "tie_rate": 0.0,
+      "pairs": 155
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.4243469689502218,
+      "tie_rate": 0.0,
+      "pairs": 2029
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2979635584137192,
+      "tie_rate": 0.0,
+      "pairs": 1866
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6701030927835051,
+      "tie_rate": 0.0,
+      "pairs": 97
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.2365432098765432,
+      "tie_rate": 0.0,
+      "pairs": 4050
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5741935483870968,
+      "tie_rate": 0.0,
+      "pairs": 155
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.2863479546574667,
+      "tie_rate": 0.0,
+      "pairs": 2029
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.15434083601286175,
+      "tie_rate": 0.0,
+      "pairs": 1866
+    },
+    {
+      "token": "d5140164b4885031",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3496985357450474,
+      "tie_rate": 0.0,
+      "pairs": 1161
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.9184725158562368,
+      "tie_rate": 0.0,
+      "pairs": 7568
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.856029106029106,
+      "tie_rate": 0.0,
+      "pairs": 1924
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.9662618083670715,
+      "tie_rate": 0.0,
+      "pairs": 741
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.9357536202325107,
+      "tie_rate": 0.0,
+      "pairs": 4903
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.9439775910364145,
+      "tie_rate": 0.0,
+      "pairs": 357
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.23057610993657504,
+      "tie_rate": 0.0,
+      "pairs": 7568
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.3788981288981289,
+      "tie_rate": 0.0,
+      "pairs": 1924
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.1659919028340081,
+      "tie_rate": 0.0,
+      "pairs": 741
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.182133387721803,
+      "tie_rate": 0.0,
+      "pairs": 4903
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.10329297537579692,
+      "tie_rate": 0.0,
+      "pairs": 17097
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.1263768115942029,
+      "tie_rate": 0.0,
+      "pairs": 1725
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.07447232178414974,
+      "tie_rate": 0.0,
+      "pairs": 7533
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.12590891695369308,
+      "tie_rate": 0.0,
+      "pairs": 7839
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.007575757575757576,
+      "tie_rate": 0.0,
+      "pairs": 1980
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.24729484704918991,
+      "tie_rate": 0.0,
+      "pairs": 17097
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.216231884057971,
+      "tie_rate": 0.0,
+      "pairs": 1725
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.2734634275852914,
+      "tie_rate": 0.0,
+      "pairs": 7533
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2289832886847812,
+      "tie_rate": 0.0,
+      "pairs": 7839
+    },
+    {
+      "token": "b71f419cf3745500",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4157303370786517,
+      "tie_rate": 0.0,
+      "pairs": 1691
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.013759889920880633,
+      "tie_rate": 0.0,
+      "pairs": 14535
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.001292824822236587,
+      "tie_rate": 0.0,
+      "pairs": 1547
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.024154589371980676,
+      "tie_rate": 0.0,
+      "pairs": 6417
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.0065439050372850405,
+      "tie_rate": 0.0,
+      "pairs": 6571
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.002109704641350211,
+      "tie_rate": 0.0,
+      "pairs": 1896
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.08586171310629515,
+      "tie_rate": 0.0,
+      "pairs": 14535
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.01874595992243051,
+      "tie_rate": 0.0,
+      "pairs": 1547
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.13059061866916005,
+      "tie_rate": 0.0,
+      "pairs": 6417
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.05798204230710698,
+      "tie_rate": 0.0,
+      "pairs": 6571
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3189577717879605,
+      "tie_rate": 0.0,
+      "pairs": 1113
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5907502569373073,
+      "tie_rate": 0.0,
+      "pairs": 9730
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.7248979591836735,
+      "tie_rate": 0.0,
+      "pairs": 1225
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.6107365792759051,
+      "tie_rate": 0.0,
+      "pairs": 4005
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5364444444444444,
+      "tie_rate": 0.0,
+      "pairs": 4500
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.7538461538461538,
+      "tie_rate": 0.0,
+      "pairs": 325
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.6500513874614594,
+      "tie_rate": 0.0,
+      "pairs": 9730
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.7591836734693878,
+      "tie_rate": 0.0,
+      "pairs": 1225
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.6766541822721598,
+      "tie_rate": 0.0,
+      "pairs": 4005
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5966666666666667,
+      "tie_rate": 0.0,
+      "pairs": 4500
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5148809523809523,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.32714416797106927,
+      "tie_rate": 0.0,
+      "pairs": 18527
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.4283653846153846,
+      "tie_rate": 0.0,
+      "pairs": 2080
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.18048720472440946,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.44512561605962253,
+      "tie_rate": 0.0,
+      "pairs": 8319
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.13293650793650794,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.47476655691693204,
+      "tie_rate": 0.0,
+      "pairs": 18527
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5043269230769231,
+      "tie_rate": 0.0,
+      "pairs": 2080
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.3068405511811024,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.6314460872701045,
+      "tie_rate": 0.0,
+      "pairs": 8319
+    },
+    {
+      "token": "a63accdac0055192",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5163690476190477,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5264365363068879,
+      "tie_rate": 0.0,
+      "pairs": 18743
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.5944086021505376,
+      "tie_rate": 0.0,
+      "pairs": 2325
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.4721475220898963,
+      "tie_rate": 0.0,
+      "pairs": 7809
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5573237309792078,
+      "tie_rate": 0.0,
+      "pairs": 8609
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.32782515991471217,
+      "tie_rate": 0.0,
+      "pairs": 1876
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.4265058955343328,
+      "tie_rate": 0.0,
+      "pairs": 18743
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.4997849462365591,
+      "tie_rate": 0.0,
+      "pairs": 2325
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.37418363426815215,
+      "tie_rate": 0.0,
+      "pairs": 7809
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.45417586246950864,
+      "tie_rate": 0.0,
+      "pairs": 8609
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.543728135932034,
+      "tie_rate": 0.0,
+      "pairs": 2001
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.4271356783919598,
+      "tie_rate": 0.0,
+      "pairs": 19701
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.30704225352112674,
+      "tie_rate": 0.0,
+      "pairs": 2485
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.516117125984252,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3803917253521127,
+      "tie_rate": 0.0,
+      "pairs": 9088
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.4593253968253968,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.32008527485914423,
+      "tie_rate": 0.0,
+      "pairs": 19701
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.2716297786720322,
+      "tie_rate": 0.0,
+      "pairs": 2485
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.3529773622047244,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.30391725352112675,
+      "tie_rate": 0.0,
+      "pairs": 9088
+    },
+    {
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.39632936507936506,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5374005305039787,
+      "tie_rate": 0.0,
+      "pairs": 18850
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.5362381363244176,
+      "tie_rate": 0.0,
+      "pairs": 2318
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.631224593495935,
+      "tie_rate": 0.0,
+      "pairs": 7872
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.45242494226327945,
+      "tie_rate": 0.0,
+      "pairs": 8660
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6822142491030241,
+      "tie_rate": 0.0,
+      "pairs": 1951
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3389389920424403,
+      "tie_rate": 0.0,
+      "pairs": 18850
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.38352027610008627,
+      "tie_rate": 0.0,
+      "pairs": 2318
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.3821138211382114,
+      "tie_rate": 0.0,
+      "pairs": 7872
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2877598152424942,
+      "tie_rate": 0.0,
+      "pairs": 8660
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.445635528330781,
+      "tie_rate": 0.0,
+      "pairs": 1959
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.2476930855770446,
+      "tie_rate": 0.0,
+      "pairs": 15822
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.12012578616352201,
+      "tie_rate": 0.0,
+      "pairs": 1590
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.3320505772402419,
+      "tie_rate": 0.0,
+      "pairs": 7276
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.18861414606095459,
+      "tie_rate": 0.0,
+      "pairs": 6956
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.35393939393939394,
+      "tie_rate": 0.0,
+      "pairs": 1650
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.19087346732397928,
+      "tie_rate": 0.0,
+      "pairs": 15822
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.22767295597484277,
+      "tie_rate": 0.0,
+      "pairs": 1590
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.18128092358438702,
+      "tie_rate": 0.0,
+      "pairs": 7276
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.19249568717653823,
+      "tie_rate": 0.0,
+      "pairs": 6956
+    },
+    {
+      "token": "fa878580c0365258",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.35435897435897434,
+      "tie_rate": 0.0,
+      "pairs": 1950
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.33121897407611695,
+      "tie_rate": 0.0,
+      "pairs": 10878
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.4042089985486212,
+      "tie_rate": 0.0,
+      "pairs": 1378
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.42799552071668534,
+      "tie_rate": 0.0,
+      "pairs": 4465
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.22542204568023833,
+      "tie_rate": 0.0,
+      "pairs": 5035
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.5365418894830659,
+      "tie_rate": 0.0,
+      "pairs": 561
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.7456333884905314,
+      "tie_rate": 0.0,
+      "pairs": 10878
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.6429608127721336,
+      "tie_rate": 0.0,
+      "pairs": 1378
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.64501679731243,
+      "tie_rate": 0.0,
+      "pairs": 4465
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.8629592850049652,
+      "tie_rate": 0.0,
+      "pairs": 5035
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.44316939890710383,
+      "tie_rate": 0.0,
+      "pairs": 1830
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.20727745289148797,
+      "tie_rate": 0.0,
+      "pairs": 1539
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.21428571428571427,
+      "tie_rate": 0.0,
+      "pairs": 168
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.19213973799126638,
+      "tie_rate": 0.0,
+      "pairs": 687
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.22076023391812866,
+      "tie_rate": 0.0,
+      "pairs": 684
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.43234323432343236,
+      "tie_rate": 0.0,
+      "pairs": 303
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.15269655620532813,
+      "tie_rate": 0.0,
+      "pairs": 1539
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.1488095238095238,
+      "tie_rate": 0.0,
+      "pairs": 168
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.14992721979621543,
+      "tie_rate": 0.0,
+      "pairs": 687
+    },
+    {
+      "token": "8150c358146357de",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.1564327485380117,
+      "tie_rate": 0.0,
+      "pairs": 684
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.3504083593562335,
+      "tie_rate": 0.0,
+      "pairs": 16652
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.34261501210653755,
+      "tie_rate": 0.0,
+      "pairs": 1652
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.3567741935483871,
+      "tie_rate": 0.0,
+      "pairs": 7750
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3453793103448276,
+      "tie_rate": 0.0,
+      "pairs": 7250
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.4387978142076503,
+      "tie_rate": 0.0,
+      "pairs": 1830
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.4319000720634158,
+      "tie_rate": 0.0,
+      "pairs": 16652
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.4364406779661017,
+      "tie_rate": 0.0,
+      "pairs": 1652
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.43651612903225806,
+      "tie_rate": 0.0,
+      "pairs": 7750
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.4259310344827586,
+      "tie_rate": 0.0,
+      "pairs": 7250
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4652777777777778,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.4801420013312625,
+      "tie_rate": 0.0,
+      "pairs": 13521
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.45289148797920725,
+      "tie_rate": 0.0,
+      "pairs": 1539
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5110506630397824,
+      "tie_rate": 0.0,
+      "pairs": 5882
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.45721311475409837,
+      "tie_rate": 0.0,
+      "pairs": 6100
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.4074823053589484,
+      "tie_rate": 0.0,
+      "pairs": 989
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.48265660823903556,
+      "tie_rate": 0.0,
+      "pairs": 13521
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5886939571150097,
+      "tie_rate": 0.0,
+      "pairs": 1539
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.44525671540292416,
+      "tie_rate": 0.0,
+      "pairs": 5882
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.4919672131147541,
+      "tie_rate": 0.0,
+      "pairs": 6100
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4466501240694789,
+      "tie_rate": 0.0,
+      "pairs": 2015
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5163787969029184,
+      "tie_rate": 0.0,
+      "pairs": 11753
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.4811188811188811,
+      "tie_rate": 0.0,
+      "pairs": 1430
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5282674772036474,
+      "tie_rate": 0.0,
+      "pairs": 4935
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5148478099480327,
+      "tie_rate": 0.0,
+      "pairs": 5388
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6033333333333334,
+      "tie_rate": 0.0,
+      "pairs": 900
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3496979494597124,
+      "tie_rate": 0.0,
+      "pairs": 11753
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.36013986013986016,
+      "tie_rate": 0.0,
+      "pairs": 1430
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.3219858156028369,
+      "tie_rate": 0.0,
+      "pairs": 4935
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3723088344469191,
+      "tie_rate": 0.0,
+      "pairs": 5388
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3979912115505336,
+      "tie_rate": 0.0,
+      "pairs": 1593
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.19434372733865118,
+      "tie_rate": 0.0,
+      "pairs": 19306
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.27152600170502983,
+      "tie_rate": 0.0,
+      "pairs": 2346
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.14443897637795275,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.21976902173913043,
+      "tie_rate": 0.0,
+      "pairs": 8832
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.18452380952380953,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.509116336890086,
+      "tie_rate": 0.0,
+      "pairs": 19306
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5080988917306053,
+      "tie_rate": 0.0,
+      "pairs": 2346
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.4336860236220472,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5788043478260869,
+      "tie_rate": 0.0,
+      "pairs": 8832
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5362103174603174,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.32380185259766414,
+      "tie_rate": 0.0,
+      "pairs": 17381
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.4171848501978519,
+      "tie_rate": 0.0,
+      "pairs": 1769
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.2935733933483371,
+      "tie_rate": 0.0,
+      "pairs": 7998
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3338586813764119,
+      "tie_rate": 0.0,
+      "pairs": 7614
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.3348694316436252,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.5199355618203786,
+      "tie_rate": 0.0,
+      "pairs": 17381
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5613340870548332,
+      "tie_rate": 0.0,
+      "pairs": 1769
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.4717429357339335,
+      "tie_rate": 0.0,
+      "pairs": 7998
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5609403729971106,
+      "tie_rate": 0.0,
+      "pairs": 7614
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5062034739454094,
+      "tie_rate": 0.0,
+      "pairs": 2015
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.538375350140056,
+      "tie_rate": 0.0,
+      "pairs": 17850
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.6076604554865425,
+      "tie_rate": 0.0,
+      "pairs": 1932
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5191270538065973,
+      "tie_rate": 0.0,
+      "pairs": 7973
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5408432976714915,
+      "tie_rate": 0.0,
+      "pairs": 7945
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.38146997929606624,
+      "tie_rate": 0.0,
+      "pairs": 1932
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3843137254901961,
+      "tie_rate": 0.0,
+      "pairs": 17850
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5284679089026915,
+      "tie_rate": 0.0,
+      "pairs": 1932
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.33086667502822026,
+      "tie_rate": 0.0,
+      "pairs": 7973
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.4028949024543738,
+      "tie_rate": 0.0,
+      "pairs": 7945
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4131944444444444,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.3090297607716226,
+      "tie_rate": 0.0,
+      "pairs": 15759
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.5241192411924119,
+      "tie_rate": 0.0,
+      "pairs": 1845
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.25218307738632945,
+      "tie_rate": 0.0,
+      "pairs": 6642
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.3063806380638064,
+      "tie_rate": 0.0,
+      "pairs": 7272
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.28197226502311246,
+      "tie_rate": 0.0,
+      "pairs": 1298
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.5348055079637033,
+      "tie_rate": 0.0,
+      "pairs": 15759
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.7392953929539295,
+      "tie_rate": 0.0,
+      "pairs": 1845
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.39400782896717856,
+      "tie_rate": 0.0,
+      "pairs": 6642
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.6115236523652365,
+      "tie_rate": 0.0,
+      "pairs": 7272
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4280753968253968,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.11392405063291139,
+      "tie_rate": 0.0,
+      "pairs": 1185
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.23776223776223776,
+      "tie_rate": 0.0,
+      "pairs": 143
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.045816733067729085,
+      "tie_rate": 0.0,
+      "pairs": 502
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.14444444444444443,
+      "tie_rate": 0.0,
+      "pairs": 540
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.008130081300813009,
+      "tie_rate": 0.0,
+      "pairs": 246
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.059915611814345994,
+      "tie_rate": 0.0,
+      "pairs": 1185
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.04895104895104895,
+      "tie_rate": 0.0,
+      "pairs": 143
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.06772908366533864,
+      "tie_rate": 0.0,
+      "pairs": 502
+    },
+    {
+      "token": "f52201841e75560d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.05555555555555555,
+      "tie_rate": 0.0,
+      "pairs": 540
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5491632422130903,
+      "tie_rate": 0.0,
+      "pairs": 16791
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.6451612903225806,
+      "tie_rate": 0.0,
+      "pairs": 1767
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5276791584483892,
+      "tie_rate": 0.0,
+      "pairs": 7605
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5483218762636474,
+      "tie_rate": 0.0,
+      "pairs": 7419
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.5949152542372881,
+      "tie_rate": 0.0,
+      "pairs": 1770
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3395866833422667,
+      "tie_rate": 0.0,
+      "pairs": 16791
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.4250141482739106,
+      "tie_rate": 0.0,
+      "pairs": 1767
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.40644312952005257,
+      "tie_rate": 0.0,
+      "pairs": 7605
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2507076425394258,
+      "tie_rate": 0.0,
+      "pairs": 7419
+    },
+    {
+      "token": "8ad90e929b565053",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4472763618190905,
+      "tie_rate": 0.0,
+      "pairs": 2001
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.7404268675455116,
+      "tie_rate": 0.0,
+      "pairs": 15930
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.6666666666666666,
+      "tie_rate": 0.0,
+      "pairs": 1275
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.7716254460440507,
+      "tie_rate": 0.0,
+      "pairs": 8127
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.7159926470588235,
+      "tie_rate": 0.0,
+      "pairs": 6528
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.7604166666666666,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.45461393596986815,
+      "tie_rate": 0.0,
+      "pairs": 15930
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.4392156862745098,
+      "tie_rate": 0.0,
+      "pairs": 1275
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.46511627906976744,
+      "tie_rate": 0.0,
+      "pairs": 8127
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.44454656862745096,
+      "tie_rate": 0.0,
+      "pairs": 6528
+    },
+    {
+      "token": "f8abb72198a95080",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5230769230769231,
+      "tie_rate": 0.0,
+      "pairs": 2015
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.4589155310217929,
+      "tie_rate": 0.0,
+      "pairs": 17391
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.5260081823495032,
+      "tie_rate": 0.0,
+      "pairs": 1711
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.3657726377952756,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5439618644067796,
+      "tie_rate": 0.0,
+      "pairs": 7552
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.32142857142857145,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.7437755160715313,
+      "tie_rate": 0.0,
+      "pairs": 17391
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.6458211572180012,
+      "tie_rate": 0.0,
+      "pairs": 1711
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.67064468503937,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.844676906779661,
+      "tie_rate": 0.0,
+      "pairs": 7552
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.49603174603174605,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5552479105778598,
+      "tie_rate": 0.0,
+      "pairs": 19503
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.44748490945674047,
+      "tie_rate": 0.0,
+      "pairs": 2485
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5996750406199225,
+      "tie_rate": 0.0,
+      "pairs": 8001
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5455251192192525,
+      "tie_rate": 0.0,
+      "pairs": 9017
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6041986687147978,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.5495052043275394,
+      "tie_rate": 0.0,
+      "pairs": 19503
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.47243460764587525,
+      "tie_rate": 0.0,
+      "pairs": 2485
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.5573053368328958,
+      "tie_rate": 0.0,
+      "pairs": 8001
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5638238882111567,
+      "tie_rate": 0.0,
+      "pairs": 9017
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5049603174603174,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.450041333700744,
+      "tie_rate": 0.0,
+      "pairs": 18145
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.3758320532514081,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.5105807086614174,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.4069940476190476,
+      "tie_rate": 0.0,
+      "pairs": 8064
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.41517857142857145,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3659961421879306,
+      "tie_rate": 0.0,
+      "pairs": 18145
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.31336405529953915,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.3986220472440945,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.34585813492063494,
+      "tie_rate": 0.0,
+      "pairs": 8064
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.5079365079365079,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.6130017452006981,
+      "tie_rate": 0.0,
+      "pairs": 18336
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.5659722222222222,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.6297982283464567,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.60791015625,
+      "tie_rate": 0.0,
+      "pairs": 8192
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6071428571428571,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.3552028795811518,
+      "tie_rate": 0.0,
+      "pairs": 18336
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.34375,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.4206446850393701,
+      "tie_rate": 0.0,
+      "pairs": 8128
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.2930908203125,
+      "tie_rate": 0.0,
+      "pairs": 8192
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.40625,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.5437372677325761,
+      "tie_rate": 0.0,
+      "pairs": 16199
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.6436363636363637,
+      "tie_rate": 0.0,
+      "pairs": 2475
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.47961067293169996,
+      "tie_rate": 0.0,
+      "pairs": 5959
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5611075338055377,
+      "tie_rate": 0.0,
+      "pairs": 7765
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.6251441753171857,
+      "tie_rate": 0.0,
+      "pairs": 1734
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.602814988579542,
+      "tie_rate": 0.0,
+      "pairs": 16199
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5402020202020202,
+      "tie_rate": 0.0,
+      "pairs": 2475
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.661184762544051,
+      "tie_rate": 0.0,
+      "pairs": 5959
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5779781068898905,
+      "tie_rate": 0.0,
+      "pairs": 7765
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.4922448979591837,
+      "tie_rate": 0.0,
+      "pairs": 1225
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.36890690082179445,
+      "tie_rate": 0.0,
+      "pairs": 17766
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.3497183819764465,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.34514285714285714,
+      "tie_rate": 0.0,
+      "pairs": 7875
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.39720332577475437,
+      "tie_rate": 0.0,
+      "pairs": 7938
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.28662083553675305,
+      "tie_rate": 0.0,
+      "pairs": 1891
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.4975796465158167,
+      "tie_rate": 0.0,
+      "pairs": 17766
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5058883768561188,
+      "tie_rate": 0.0,
+      "pairs": 1953
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.4126984126984127,
+      "tie_rate": 0.0,
+      "pairs": 7875
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.5797430083144369,
+      "tie_rate": 0.0,
+      "pairs": 7938
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.39732142857142855,
+      "tie_rate": 0.0,
+      "pairs": 2016
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "all_labelled_pairs",
+      "error": 0.4285205353962034,
+      "tie_rate": 0.0,
+      "pairs": 19649
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "shared_ooc_only",
+      "error": 0.41077044025157233,
+      "tie_rate": 0.0,
+      "pairs": 2544
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_only",
+      "error": 0.49493179827305717,
+      "tie_rate": 0.0,
+      "pairs": 7991
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "native_union_vs_ooc",
+      "error": 0.37524687294272546,
+      "tie_rate": 0.0,
+      "pairs": 9114
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "DrivoR",
+      "scope": "own_native_only",
+      "error": 0.5225641025641026,
+      "tie_rate": 0.0,
+      "pairs": 1950
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "all_labelled_pairs",
+      "error": 0.6228815715812509,
+      "tie_rate": 0.0,
+      "pairs": 19649
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "shared_ooc_only",
+      "error": 0.5699685534591195,
+      "tie_rate": 0.0,
+      "pairs": 2544
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_only",
+      "error": 0.5949192841947191,
+      "tie_rate": 0.0,
+      "pairs": 7991
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "native_union_vs_ooc",
+      "error": 0.6621680930436691,
+      "tie_rate": 0.0,
+      "pairs": 9114
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "model": "GTRS-Aug",
+      "scope": "own_native_only",
+      "error": 0.3970149253731343,
+      "tie_rate": 0.0,
+      "pairs": 2010
+    }
+  ],
+  "candidate_counts": [
+    {
+      "token": "102101e32bd751f6",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "55d02eef5656533c",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8a2dc22f2ea55a12",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "827c512974395519",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "0a88caafd9665083",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "fca99f190ff45638",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "1be40c92b4f5558f",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "41c70f825d5a5ba0",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "7767e10449635a0c",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "d5140164b4885031",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "eddcb0822ed45066",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "b71f419cf3745500",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8b3da5f930d55483",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "11f4b5592f0f5166",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "81886cd5ddb15c08",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "a63accdac0055192",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "fc52e0628f09556f",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "0192a00baa115adc",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "a47d4f07a9e5596d",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "fa878580c0365258",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "54ab5e3e44af501c",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8150c358146357de",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "64c557364cf45e6d",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "6594066ac3c25e9b",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "c2979749c2e7506b",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8730bfb8982650a0",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8b8a6647d9035ccb",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "497dc8dbb2165eb8",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "f52201841e75560d",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "8ad90e929b565053",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "f8abb72198a95080",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "2f4d69ecd7cb5c68",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "ad1960d30bac55d4",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "5f39e78b820d52f9",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "447e8efc80fe511f",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "6697b4e7dd225540",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "6d1bf4804e7e5ef3",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    },
+    {
+      "token": "61bd772a68355c0d",
+      "labelled": 201,
+      "shared_ooc": 73,
+      "native_union": 128
+    }
+  ],
+  "scope": "Same fixed scoring context and canonical oracle, old test 39 scenes/3 logs; fully valid iff product of first four oracle multiplicative components is 1; oracle ties excluded, scorer ties half error. all_labelled_pairs includes own-native, other-model-native and shared OOC; equal weight per scene. Own-native-only compares different native sets and eligible scenes for the two models; do not interpret a difference as a causal OOC effect. GTRS native subset is top64, not its whole 8192 vocabulary. No fresh labels accessed."
+}

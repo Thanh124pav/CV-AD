@@ -1,0 +1,5 @@
+{
+  "scope": "All 29 val + 39 old test scenes, first 13 sorted train scenes; valid-completeness filtering remains mandatory",
+  "planned_scenes": 81,
+  "utc": "2026-12-09T09:16:56Z"
+}

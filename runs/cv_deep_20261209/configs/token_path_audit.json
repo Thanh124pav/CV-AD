@@ -1,0 +1,11 @@
+{
+  "summary_tokens_per_camera": 16,
+  "vit_prefix_tokens": 5,
+  "patch_grid": [
+    48,
+    82
+  ],
+  "feature_pooling": false,
+  "focus_front": false,
+  "mechanism": "Scorer reads neck-projected first 16 summary tokens per camera, not all patch tokens. Final-block patch-only edits are a structural negative control."
+}

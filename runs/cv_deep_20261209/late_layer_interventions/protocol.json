@@ -1,0 +1,27 @@
+{
+  "layers_one_based": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "recurrence": "x_l=block_l(x_l), entire token sequence exactly once extra; then l+1",
+  "amplification": "x_l[critical_patch] *= alpha, prefix tokens unchanged; no repeat",
+  "alphas": [
+    1.25,
+    1.5,
+    2.0
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "importance": "abs(x * gradient of clean top1 minus runner-up score), sum channels, rank per camera; current observations/predictions only",
+  "controls": [
+    "matched random patches seeds17,29",
+    "all patches same alpha"
+  ],
+  "selection": "validation only, then fixed test",
+  "scope": "Original DrivoR; no claim about every scorer; old dev test already used in prior studies"
+}

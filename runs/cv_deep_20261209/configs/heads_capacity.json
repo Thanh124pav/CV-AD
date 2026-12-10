@@ -1,0 +1,1892 @@
+[
+  {
+    "name": "dec_drivor_d4_w0_pair_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_pair_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_pair_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_pair_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_pair_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_pair_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_pair_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_pair_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_pair_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_pair_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_pair_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_pair_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_hardtop_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_listwise_s3_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_pair_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_hardtop_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_listwise_s3_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 3,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_pair_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_pair_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_pair_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_pair_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_pair_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_pair_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_pair_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_pair_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_pair_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_pair_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_pair_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_pair_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_hardtop_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_listwise_s5_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_pair_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_hardtop_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_listwise_s5_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 5,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_pair_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_pair_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_pair_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_pair_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w0_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w0_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w0_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w0_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_pair_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_pair_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_pair_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_pair_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w512_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w512_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w512_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w512_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w0_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w0_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w0_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 0,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w512_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w512_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w512_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 512,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  }
+]

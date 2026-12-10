@@ -1,0 +1,140 @@
+{
+  "depth": 12,
+  "width": 512,
+  "seed": 5,
+  "classes": [
+    "vehicle",
+    "pedestrian",
+    "bicycle",
+    "generic_object",
+    "traffic_cone",
+    "barrier",
+    "czone_sign"
+  ],
+  "selection_epoch": 4,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 1.7119936148325603,
+      "val_loss": 1.2442725896835327
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.14020840326945,
+      "val_loss": 1.0773391723632812
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9253681202729543,
+      "val_loss": 1.0800899267196655
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7994830111662546,
+      "val_loss": 1.0654809474945068
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6694256067276001,
+      "val_loss": 1.053877592086792
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6074936787287394,
+      "val_loss": 1.0546085834503174
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5347690482934316,
+      "val_loss": 1.0651150941848755
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.48397072156270343,
+      "val_loss": 1.0895724296569824
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.44704000651836395,
+      "val_loss": 1.1298987865447998
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.40591228008270264,
+      "val_loss": 1.1622133255004883
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.36919612685839337,
+      "val_loss": 1.1836363077163696
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3512316246827443,
+      "val_loss": 1.261492371559143
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3225504706303279,
+      "val_loss": 1.3442587852478027
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.32096482316652936,
+      "val_loss": 1.30025315284729
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.30799142519632977,
+      "val_loss": 1.405812382698059
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.28596390038728714,
+      "val_loss": 1.4348206520080566
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.27038759738206863,
+      "val_loss": 1.4128795862197876
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2602648635705312,
+      "val_loss": 1.4671974182128906
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.24670666952927908,
+      "val_loss": 1.4984452724456787
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.24860170980294546,
+      "val_loss": 1.5479131937026978
+    }
+  ],
+  "metrics": {
+    "train": {
+      "count": 5405,
+      "balanced_accuracy": 0.7536886091649848,
+      "macro_f1": 0.6620779951050785,
+      "distance_mae_m": 16.217466354370117,
+      "speed_mae_mps": 0.9880640506744385
+    },
+    "val": {
+      "count": 1646,
+      "balanced_accuracy": 0.37084917051066696,
+      "macro_f1": 0.3151448200924522,
+      "distance_mae_m": 19.12162208557129,
+      "speed_mae_mps": 1.3855319023132324
+    },
+    "test": {
+      "count": 984,
+      "balanced_accuracy": 0.33961818366981716,
+      "macro_f1": 0.3379949856299883,
+      "distance_mae_m": 18.701295852661133,
+      "speed_mae_mps": 0.9674315452575684
+    }
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "name": "dec_drivor_d4_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_pair_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_hardtop_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d4_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 4,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d1_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d2_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_drivor_d3_w128_listwise_s2_e160",
+    "model": "drivor",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_pair_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "pair",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_hardtop_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "hardtop",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d3_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 3,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d1_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 1,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  },
+  {
+    "name": "dec_gtrs_d2_w128_listwise_s2_e160",
+    "model": "gtrs",
+    "depth": 2,
+    "width": 128,
+    "objective": "listwise",
+    "seed": 2,
+    "epochs": 160,
+    "patience": 40
+  }
+]

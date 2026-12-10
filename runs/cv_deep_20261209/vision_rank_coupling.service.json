@@ -1,0 +1,12 @@
+{
+  "script": "experiments/cv_deep/vision_rank_coupling.py",
+  "service_pid": 3735920,
+  "slurm_job": "69465",
+  "slurm_step": "26",
+  "attempt": 1,
+  "status": "completed",
+  "started_utc": "2026-12-09T09:14:13Z",
+  "child_pid": 3735928,
+  "returncode": 0,
+  "ended_utc": "2026-12-09T13:15:02Z"
+}

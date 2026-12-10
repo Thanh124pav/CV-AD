@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "windows": 626,
+  "prediction_shape": [
+    2,
+    8,
+    4,
+    3,
+    12,
+    21
+  ],
+  "rank_shape": [
+    2,
+    201,
+    9
+  ],
+  "loss": 1.2584632635116577,
+  "input_dtype": "torch.float32",
+  "test": "Signed Sobel ramp, zero constant gradient, finite temporal difference, forecast shape/backprop, simultaneous 201-query ranking; no future target in input concatenation"
+}

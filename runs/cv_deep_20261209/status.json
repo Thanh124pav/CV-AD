@@ -1,0 +1,6 @@
+{
+  "stage": "representation_adaptation",
+  "utc": "2026-12-09T12:38:41Z",
+  "pid": 3730558,
+  "config": "rep_lora_both_hardtop_s5_lr0.0001_aux1.0"
+}

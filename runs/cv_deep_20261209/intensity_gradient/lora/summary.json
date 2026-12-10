@@ -1,0 +1,98 @@
+{
+  "both": {
+    "ooc": 0.8152905656741216,
+    "quality_ooc": 0.7493102971953416,
+    "regret": 0.04871851817155496,
+    "seeds": 3,
+    "steps": [
+      201,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  },
+  "factorized_temporal": {
+    "ooc": 0.8152310527287997,
+    "quality_ooc": 0.7492027836438095,
+    "regret": 0.04871851817155496,
+    "seeds": 3,
+    "steps": [
+      201,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  },
+  "none": {
+    "ooc": 0.8152788169363625,
+    "quality_ooc": 0.7492202349345306,
+    "regret": 0.04871851817155496,
+    "seeds": 3,
+    "steps": [
+      201,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  },
+  "shuffled_temporal": {
+    "ooc": 0.8153069640836145,
+    "quality_ooc": 0.7492641233954077,
+    "regret": 0.04871851817155496,
+    "seeds": 3,
+    "steps": [
+      201,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  },
+  "spatial": {
+    "ooc": 0.8196733734037123,
+    "quality_ooc": 0.7568331241175592,
+    "regret": 0.04843191968070136,
+    "seeds": 3,
+    "steps": [
+      400,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  },
+  "temporal": {
+    "ooc": 0.8164632361159365,
+    "quality_ooc": 0.7533274705846026,
+    "regret": 0.04853606376892481,
+    "seeds": 3,
+    "steps": [
+      201,
+      201,
+      201
+    ],
+    "truncated": [
+      false,
+      false,
+      false
+    ]
+  }
+}

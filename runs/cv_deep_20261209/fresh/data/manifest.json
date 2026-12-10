@@ -1,0 +1,83 @@
+{
+  "dataset": "OpenScene navtrain reserved unseen logs",
+  "logs": {
+    "2021.06.14.14.25.15_veh-26_04542_04617": "confirmation",
+    "2021.07.09.16.12.19_veh-26_04434_04498": "confirmation"
+  },
+  "scenes": [
+    {
+      "token": "220df5f9bc30511e",
+      "log": "2021.06.14.14.25.15_veh-26_04542_04617",
+      "index": 100,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_F0/5d765afdb9c450db.jpg",
+        "CAM_B0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_B0/4fcf36bf93815981.jpg",
+        "CAM_L0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_L0/34f6ac5aecd156ac.jpg",
+        "CAM_R0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_R0/0329ebf62ead5f51.jpg"
+      }
+    },
+    {
+      "token": "1b111e554db25a91",
+      "log": "2021.06.14.14.25.15_veh-26_04542_04617",
+      "index": 108,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_F0/3b96094e7db55a6e.jpg",
+        "CAM_B0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_B0/d810450d0d34533a.jpg",
+        "CAM_L0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_L0/174e93e3d763583b.jpg",
+        "CAM_R0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_R0/4d7297502e1e578b.jpg"
+      }
+    },
+    {
+      "token": "438c8a9de1b653b8",
+      "log": "2021.06.14.14.25.15_veh-26_04542_04617",
+      "index": 131,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_F0/08707e2ba1935967.jpg",
+        "CAM_B0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_B0/554407243e9d52c9.jpg",
+        "CAM_L0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_L0/4d8ad5f5381c539c.jpg",
+        "CAM_R0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_R0/5e80ae51abed5193.jpg"
+      }
+    },
+    {
+      "token": "41a15b7c8b155407",
+      "log": "2021.07.09.16.12.19_veh-26_04434_04498",
+      "index": 3,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_F0/83e7cf0ddd7c5e72.jpg",
+        "CAM_B0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_B0/cad16d0650b05305.jpg",
+        "CAM_L0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_L0/fa0ea73221e55e64.jpg",
+        "CAM_R0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_R0/9c783b0091ab5a9b.jpg"
+      }
+    },
+    {
+      "token": "450bc8da25a6559b",
+      "log": "2021.07.09.16.12.19_veh-26_04434_04498",
+      "index": 49,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_F0/18a64d5a6d925b6a.jpg",
+        "CAM_B0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_B0/4e2a71cc30cd56d4.jpg",
+        "CAM_L0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_L0/0053ddba2a6c5834.jpg",
+        "CAM_R0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_R0/0deaf9b7a3d150b1.jpg"
+      }
+    },
+    {
+      "token": "455ea37a5b305367",
+      "log": "2021.07.09.16.12.19_veh-26_04434_04498",
+      "index": 57,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_F0/9bd5f491e2035f2f.jpg",
+        "CAM_B0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_B0/77411240dbff5008.jpg",
+        "CAM_L0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_L0/a371cc2407bf5e52.jpg",
+        "CAM_R0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_R0/313b00bedd565255.jpg"
+      }
+    }
+  ],
+  "frozen_utc": "2026-12-09T04:43:37Z",
+  "purpose": "Final validation-selected confirmation ONLY; never fit or select with these labels."
+}
