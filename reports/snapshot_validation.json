@@ -55,6 +55,11 @@
       "main_links": 71
     },
     "real_scene_validation": "reports/FOLLOWUP_VALIDATION_20261211.json",
-    "primary_new_confirmation": "practical gate false; no outcome-driven method reselection"
+    "primary_new_confirmation": "practical gate false; no outcome-driven method reselection",
+    "index_hashes": {
+      "status": "passed",
+      "files": 1653,
+      "manifest_excludes_itself": true
+    }
   }
 }

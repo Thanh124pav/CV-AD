@@ -807,19 +807,14 @@
       "sha256": "116c4670079c4a1b1a28b4db78b199b3c2b0434df52cf4f8c631c10c06afaa66"
     },
     {
-      "path": "reports/artifact_manifest.json",
-      "bytes": 310778,
-      "sha256": "1e988ad1c6a7d4d66f062493f15275d1da41d9523ee08fc8d9a6dae0854299a9"
-    },
-    {
       "path": "reports/local_artifacts.json",
       "bytes": 3401897,
       "sha256": "451256d7c82758d8622b1a63544e8ea9f2f372d8a6a8e620dce31181e2f0a18e"
     },
     {
       "path": "reports/snapshot_validation.json",
-      "bytes": 2418,
-      "sha256": "db9e57a426970ad002a26071c14db3b5e2338d48bc0328a372839ae85b51dbcf"
+      "bytes": 2533,
+      "sha256": "4297df1db18a78866e90a4280a5aecf88057d3e70dd4158669a2c3a99d6f3c72"
     },
     {
       "path": "reports/upstream_revisions.json",
