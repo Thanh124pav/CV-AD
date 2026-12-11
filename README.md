@@ -2,7 +2,9 @@
 
 [Giải thích dễ hiểu: SUMMARY.md](SUMMARY.md) — đọc ý nghĩa kết quả và ví dụ trước.
 
-[Tổng hợp toàn bộ kết quả, insight và giới hạn](reports/TONG_HOP_KET_QUA.md) — chốt ngày 10/12/2026.
+[Tổng hợp toàn bộ kết quả, insight và giới hạn](reports/TONG_HOP_KET_QUA.md) — cập nhật ngày 11/12/2026.
+
+[Vòng11/12: V gain, risk confidence, CEM failure audit và kiểm chứng140cảnh/16log mới](reports/EXPERIMENTS_20261211.md).
 
 | Nhóm nghiên cứu | Báo cáo |
 |---|---|

@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    2,
+    3,
+    5
+  ],
+  "methods": [
+    "original_toad",
+    "hybrid_original_risk",
+    "hybrid_min_risk"
+  ],
+  "scope": "Old29val/103prior scenes, matched seed per method. Seed2 already observed;3/5 additional robustness, not new log confirmation. No retuning or changes to new16log primary seed2."
+}

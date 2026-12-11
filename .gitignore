@@ -53,3 +53,6 @@ __pycache__/
 /runs/**/inputs
 /runs/**/EVALUATION_DONE
 /runs/**/STOP_DOWNSTREAM_ORACLES
+
+# Initial smoke outputs are debug artifacts, not final evidence.
+/runs/**/smoke_initial/

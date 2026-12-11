@@ -4,6 +4,12 @@ Chốt báo cáo ngày 10/12/2026; số liệu thí nghiệm thực hiện ngày
 
 Bản giải thích bằng ngôn ngữ dễ hiểu, có ví dụ: [SUMMARY.md](../SUMMARY.md).
 
+## Cập nhật sau thí nghiệm ngày11/12/2026
+
+Đã có biến thể **post-LayerNorm patch-V gain** cải thiện common-OOC valid-only ranking51,21→54,59% trên prior14log, nhưng gain chủ yếu nằm ở risk-confidence terms và chưa chuyển ổn định thành CEM improvement. Audit2.934sample/mean trajectories ở3case xác định search vẫn có lựa chọn tốt nhưng elite selection ưu tiên DAC-invalid paths; footprint có thể chỉ vượt biên8mm mà metric nhân về0.
+
+Đã thêm content/norm controls,3optimizerseeds và khóa xác nhận trên **140scene/16log mới**. Primary hybrid_min_risk đạt92,43vs92,05PDMS, delta+0,38điểm, CI[-0,09,+1,08], không qua practical gate+0,5. Secondary V gain92,90cũng chưa có CI loại0. Không chọn lại primary theo kết quả mới. Xem [báo cáo11/12](EXPERIMENTS_20261211.md) và [SUMMARY mục12](../SUMMARY.md#12-vòng-tiếp-tục-ngày1112-có-gain-trên-bank-nhưng-đã-biết-nó-đến-từ-đâu-và-fail-ở-đâu). Phần dưới là tổng hợp vòng09/12, giữ nguyên phạm vi các nghiên cứu trước.
+
 ## 1. Kết luận chính và mức độ bằng chứng
 
 | Câu hỏi | Kết quả | Insight thu được |

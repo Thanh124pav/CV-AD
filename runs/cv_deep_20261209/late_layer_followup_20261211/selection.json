@@ -1,0 +1,34 @@
+{
+  "selected": {
+    "recurrence": {
+      "diagnostic_best": "recur_patch_l12_b0.05",
+      "validation": {
+        "n": 29,
+        "ooc": 0.674002795988826,
+        "quality": 0.5368385623543577,
+        "native": 0.6134407733189324,
+        "regret": 0.08793390238278577,
+        "zero": 0.06896551724137931,
+        "order_flip": 0.0
+      },
+      "passed_joint_gate": false,
+      "gated_best": null
+    },
+    "value": {
+      "diagnostic_best": "value_grad_l12_a1.5_p0.25",
+      "validation": {
+        "n": 29,
+        "ooc": 0.6928625172139242,
+        "quality": 0.5678839887982702,
+        "native": 0.6343146890944659,
+        "regret": 0.07839698069000374,
+        "zero": 0.06896551724137931,
+        "order_flip": 0.08369416889728655
+      },
+      "passed_joint_gate": true,
+      "gated_best": "value_grad_l12_a1.5_p0.25"
+    }
+  },
+  "utc": "2026-12-11T04:30:13Z",
+  "rule": "Val quality maximized; controls never eligible; tie-break lower regret. Separate joint gate +2ppquality/native loss<=1pp/nonworse regret. No post-test reselection."
+}

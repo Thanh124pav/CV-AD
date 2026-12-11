@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-11T04:33:45Z",
+  "scenes_by_split": {
+    "val": 29,
+    "test": 39,
+    "replication": 103
+  }
+}

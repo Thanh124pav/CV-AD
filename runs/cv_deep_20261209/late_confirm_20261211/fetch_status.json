@@ -1,0 +1,87 @@
+{
+  "results": [
+    {
+      "shard": "openscene_sensor_trainval_121",
+      "bytes_saved": 7918627,
+      "seconds": 184.81135082244873
+    },
+    {
+      "shard": "openscene_sensor_trainval_75",
+      "bytes_saved": 6937934,
+      "seconds": 73.04372215270996
+    },
+    {
+      "shard": "openscene_sensor_trainval_74",
+      "bytes_saved": 7842933,
+      "seconds": 16.101948261260986
+    },
+    {
+      "shard": "openscene_sensor_trainval_14",
+      "bytes_saved": 8816609,
+      "seconds": 103.03354334831238
+    },
+    {
+      "shard": "openscene_sensor_trainval_36",
+      "bytes_saved": 3656444,
+      "seconds": 13.987237215042114
+    },
+    {
+      "shard": "openscene_sensor_trainval_93",
+      "bytes_saved": 8304880,
+      "seconds": 89.03723526000977
+    },
+    {
+      "shard": "openscene_sensor_trainval_177",
+      "bytes_saved": 7303955,
+      "seconds": 74.04532861709595
+    },
+    {
+      "shard": "openscene_sensor_trainval_105",
+      "bytes_saved": 8197611,
+      "seconds": 41.749366998672485
+    },
+    {
+      "shard": "openscene_sensor_trainval_114",
+      "bytes_saved": 6397006,
+      "seconds": 11.989528179168701
+    },
+    {
+      "shard": "openscene_sensor_trainval_19",
+      "bytes_saved": 8566031,
+      "seconds": 105.18227028846741
+    },
+    {
+      "shard": "openscene_sensor_trainval_99",
+      "bytes_saved": 7657699,
+      "seconds": 64.4032199382782
+    },
+    {
+      "shard": "openscene_sensor_trainval_192",
+      "bytes_saved": 4023318,
+      "seconds": 25.11009120941162
+    },
+    {
+      "shard": "openscene_sensor_trainval_2",
+      "bytes_saved": 9402816,
+      "seconds": 188.05893063545227
+    },
+    {
+      "shard": "openscene_sensor_trainval_199",
+      "bytes_saved": 7616939,
+      "seconds": 43.606553077697754
+    },
+    {
+      "shard": "openscene_sensor_trainval_47",
+      "bytes_saved": 7939412,
+      "seconds": 45.342809200286865
+    },
+    {
+      "shard": "openscene_sensor_trainval_65",
+      "bytes_saved": 5463496,
+      "seconds": 101.87107110023499
+    }
+  ],
+  "missing": [],
+  "ready": true,
+  "scenes": 140
+}

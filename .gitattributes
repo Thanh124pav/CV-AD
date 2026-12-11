@@ -1,3 +1,5 @@
 # Markdown uses intentional two-space hard line breaks.
 *.md whitespace=-blank-at-eol
 *.csv text eol=lf
+# Matplotlib emits insignificant spaces in SVG path data.
+*.svg whitespace=-blank-at-eol

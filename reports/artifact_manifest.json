@@ -1,25 +1,25 @@
 {
-  "scope": "Committed evidence/source snapshot, excludes this manifest itself. Local-only binary inventory is metadata, not archived contents.",
+  "scope": "Committed evidence/source snapshot through11Dec2026; excludes this manifest itself. Local-only binary inventory is metadata, not archived contents.",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 104,
-      "sha256": "c2bb00feeb0c185c34df15f22bfc1fdb23b27adaa1146c8ce44d1e1672e50893"
+      "bytes": 193,
+      "sha256": "0fa18b793cfdd1ac6e3bb7abb4bf412cf6052cdd088cf0bd234c2fd668349931"
     },
     {
       "path": ".gitignore",
-      "bytes": 1231,
-      "sha256": "711db66f14d5dcf43aed928f29a17c658be27aded89a81585f16f2594953fe12"
+      "bytes": 1321,
+      "sha256": "3d43420082fc64a30c39e08817db88abbf786747be4eac8fd6a2fa7b930978ec"
     },
     {
       "path": "README.md",
-      "bytes": 1937,
-      "sha256": "6d8041b58ceecf979efc7de7646d5e98d16d18f47ed379bc1f1366c5d5f68d48"
+      "bytes": 2075,
+      "sha256": "a23a0cf45e4107a44885ef0bfb5b1d754d9c2f8eb12c66696d43a60a5be22e89"
     },
     {
       "path": "SUMMARY.md",
-      "bytes": 19869,
-      "sha256": "1654393bc567959c4b90ca18f5bdea2084db509e18b9a27ccdad7b45e28d9e9f"
+      "bytes": 23820,
+      "sha256": "64e678a392d1bb6dc4968c0168a8b48ae414171c100f54cab164664049c30b3d"
     },
     {
       "path": "data/manifest.json",
@@ -143,8 +143,8 @@
     },
     {
       "path": "experiments/cv_deep/fresh_drivor.py",
-      "bytes": 4321,
-      "sha256": "61eb5f132ff101552929cb77593b98f51b0de76da72bce8f2809971c1319707d"
+      "bytes": 4568,
+      "sha256": "a82f77604004bcda6b4e26e362e3d499581a14b31dd1d1fa4a9579e5cd9f246f"
     },
     {
       "path": "experiments/cv_deep/fresh_fetch.py",
@@ -317,6 +317,66 @@
       "sha256": "699c47cee0c4619acac258486f648c6adbef0a22cd2ac5dc9d4352ff27140a53"
     },
     {
+      "path": "experiments/cv_deep/late_layer_followup.py",
+      "bytes": 14027,
+      "sha256": "47256acb80dd32d61b15558b2166d648af13d7e1ecca4901ae111518a3e40187"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_analysis.py",
+      "bytes": 10186,
+      "sha256": "b17aabb3933d88328753e95cc58a0d8b583c76cfaad66f4c5582fd5fceedb17c"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_cem.py",
+      "bytes": 6796,
+      "sha256": "041d194a1c461d9f0325f4364b5a230a16cfb1c71ecfcdf1288bd9e9eccf6d84"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_cem_hybrid.py",
+      "bytes": 7836,
+      "sha256": "84916afd262b0a1f56a784a393c1160aff7ff03f4a4999634020c33dc391e3b9"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_cem_hybrid_oracles.py",
+      "bytes": 4239,
+      "sha256": "7f670fd5ec508d2770d1170c71433ca1e60722f71d3f5249555a21a9551f8730"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_cem_oracles.py",
+      "bytes": 4036,
+      "sha256": "20d2d13ab2d8011b833c6b2f0364285e670134d10fd768b7f0840f74328bc387"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_content.py",
+      "bytes": 11354,
+      "sha256": "ae220a3fc71ab696346f9ea125b838678f7060b4075a33a445e2f5c30e313305"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_footprint.py",
+      "bytes": 5169,
+      "sha256": "e610f47d1da585e6a0a278d47f7223d53ee2785efc2b60f1dc190601adb377c5"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_multiseed.py",
+      "bytes": 3319,
+      "sha256": "8f1e2de56f454a99b080d3e58d53807796534bdf044900e4023f89b99f002b96"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_risk_audit.py",
+      "bytes": 3442,
+      "sha256": "34f37df37857477ae791417d9bec207fcaa48f36bc4852a6fb433a079493a9a6"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_search_audit.py",
+      "bytes": 7424,
+      "sha256": "9671b7da777f8de076cc31659e7eb588f7ea5c5fdeeb03c03b154b33d661488a"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_followup_summary.py",
+      "bytes": 13599,
+      "sha256": "50f687d264dffaa3d79eef08f04b0df17c580fe08461404b15e08320efe13d2c"
+    },
+    {
       "path": "experiments/cv_deep/late_layer_interventions.py",
       "bytes": 7976,
       "sha256": "a908fd2da0ac3ce400f1e87cdea6312b03afd2cd0ee3f12e9c253073f4aded01"
@@ -325,6 +385,31 @@
       "path": "experiments/cv_deep/late_layer_interventions.sbatch",
       "bytes": 363,
       "sha256": "d47200128f2dd9118d51e659098d14fd4d61e4639d94550ff228b40918a74ae6"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_new_confirm_cem.py",
+      "bytes": 7714,
+      "sha256": "984ce9dd252afa5cef7649798a95e5e26288b0359fbfae0f7ffc2dec89544c71"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_new_confirm_fetch.py",
+      "bytes": 3136,
+      "sha256": "3ae9574d2d35242aa628a15e883fac9ffd1b5629117c05490336d77d4006a1e0"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_new_confirm_incremental.py",
+      "bytes": 2579,
+      "sha256": "93f2000bab179ac216c2203db2fd13b62240046728a04abbaa12ccf7f4d9f08d"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_new_confirm_oracles.py",
+      "bytes": 4721,
+      "sha256": "5e837741b579e6850c70cc981ab46f5359f55e10c12d10d3cf99b449374bc1b9"
+    },
+    {
+      "path": "experiments/cv_deep/late_layer_new_confirm_pipeline.py",
+      "bytes": 2746,
+      "sha256": "22d04b4007f8ffcf607aa409eb536b39c93ae3085696fc24ee40e93003766e3b"
     },
     {
       "path": "experiments/cv_deep/make_queue.py",
@@ -702,24 +787,39 @@
       "sha256": "fdcbd53bc1dd35f4b9d502b5e0ca546a4e1c9c58dc8fd1ea8e4a1ca72101142a"
     },
     {
+      "path": "reports/EXPERIMENTS_20261211.md",
+      "bytes": 10682,
+      "sha256": "f24f9c2630ec9f3b96740a3c998c2abac7e830f486cfbd37dec19edc82380814"
+    },
+    {
+      "path": "reports/FOLLOWUP_VALIDATION_20261211.json",
+      "bytes": 479,
+      "sha256": "b418d05cb91603a2646eb23c237230d33a260c2c7c8b211a1bfb3915157712f5"
+    },
+    {
       "path": "reports/REPRODUCIBILITY.md",
-      "bytes": 6510,
-      "sha256": "6335f68ac4f32699e58fa16246fb118acbd39bf26ff9eee7069e55c2f4f44959"
+      "bytes": 8003,
+      "sha256": "40058361ceec31e6ec536dbd1c6b76f7378b8065155e0856b58d25b2e65a1398"
     },
     {
       "path": "reports/TONG_HOP_KET_QUA.md",
-      "bytes": 25497,
-      "sha256": "cd327c37eb5530435ca21e0f5fbe3e33ce28a8a5fba93f0a18285caec6d3da35"
+      "bytes": 26616,
+      "sha256": "116c4670079c4a1b1a28b4db78b199b3c2b0434df52cf4f8c631c10c06afaa66"
+    },
+    {
+      "path": "reports/artifact_manifest.json",
+      "bytes": 310778,
+      "sha256": "1e988ad1c6a7d4d66f062493f15275d1da41d9523ee08fc8d9a6dae0854299a9"
     },
     {
       "path": "reports/local_artifacts.json",
-      "bytes": 3018471,
-      "sha256": "ca0512606692e99fe3db46d6984ded2f0a242b08e4c81460dceb85bb1a4e87c7"
+      "bytes": 3401897,
+      "sha256": "451256d7c82758d8622b1a63544e8ea9f2f372d8a6a8e620dce31181e2f0a18e"
     },
     {
       "path": "reports/snapshot_validation.json",
-      "bytes": 2050,
-      "sha256": "54b93f21995744bcd2e2a5fe68d59837aef505eeed64117f70baebb01eb0a705"
+      "bytes": 2418,
+      "sha256": "db9e57a426970ad002a26071c14db3b5e2338d48bc0328a372839ae85b51dbcf"
     },
     {
       "path": "reports/upstream_revisions.json",
@@ -758,8 +858,8 @@
     },
     {
       "path": "runs/cv_deep_20261209/INSIGHTS.md",
-      "bytes": 25710,
-      "sha256": "0595003da59df6a5bf458cb9474284831f9325bc88bb7b9eaf92b32d88b58380"
+      "bytes": 26677,
+      "sha256": "dfae474feb6f5922492a164ee18d724ed7309c20084ec55a84cf606aa78eb219"
     },
     {
       "path": "runs/cv_deep_20261209/MECHANISM_NOTES.md",
@@ -2725,6 +2825,396 @@
       "path": "runs/cv_deep_20261209/klt_tracking/fde8e1a0d5595c33.json",
       "bytes": 86794,
       "sha256": "9609db04da47fd52a876e6e85bdb94b31b82cf32008a1c3c2f0ba310a2dfff41"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/DONE.json",
+      "bytes": 33,
+      "sha256": "36accd0da4d1ec9398a14a666ce9ee6156e0f2e493997fbedc303f834c112e4f"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/NATIVE_DONE.json",
+      "bytes": 19,
+      "sha256": "09a50ceb1c84e549ab6b6d3599b47e1de1f861bdba2ac2e6ccd862e3f14986ed"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/OUTCOME_OPENING.json",
+      "bytes": 13655,
+      "sha256": "bf75e5dc9f159df0dcbbaecfecb05d8a829724354f7b4c153b548fb826c327fc"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/PRECOMMIT.json",
+      "bytes": 1051,
+      "sha256": "dfcad45a2b05777b3dc2746bd753e8e14dc2299d9e0622bf46129c71a71f1b22"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/REPORT.md",
+      "bytes": 811,
+      "sha256": "5abae2c2ba06858ca747f5fc3cd193b5d8922d265e6f97a797315a4af96f3e92"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/RESULTS.json",
+      "bytes": 176707,
+      "sha256": "fd8a035ce78809384bc2e226d9d676a888e976fac3162c3a098c528ef235daaf"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/cem/TRAJECTORIES_DONE.json",
+      "bytes": 173,
+      "sha256": "a2396f9e1024672a56586e79bb37d38c8b97df1f16367f0757ee05e20de77a46"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/cem/protocol.json",
+      "bytes": 1061,
+      "sha256": "163a988a380109e29429f89ea267583ecebf3d3b71e3aa69bad05ef8532e3d06"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/cem/status.json",
+      "bytes": 92,
+      "sha256": "195341c58e70a7da526bbf925d4078e9c3fbbad683bee2127df6052b330e4505"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/data/manifest.json",
+      "bytes": 75595,
+      "sha256": "e6e61415e80b5abe236249112ed8ccfab8eeb3c82f9d5215aeed42993a5cd925"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/fetch_status.json",
+      "bytes": 2087,
+      "sha256": "cb6b980efe306d461cbebf9b32c1e7ccf29000874d8a7644ad1af8084c3bf03b"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/manifest_hash.json",
+      "bytes": 82,
+      "sha256": "ef873aebdb25446a4e75c2413cc6f5c01371a6aaa5e3216bce4e967c738b0783"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/native_progress.json",
+      "bytes": 66,
+      "sha256": "9fe12f6ef53a6fc05c4f40bada3e65b2d9ccaa7e42b9a031406307813ea0997f"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_confirm_20261211/status.json",
+      "bytes": 25,
+      "sha256": "ea438ecb008f19151eec239a8be6bf43bae974f64d06740c104205dd3bfc4986"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/ANALYSIS_DONE.json",
+      "bytes": 67,
+      "sha256": "af4db2ca5c02da32ec01a32422eb2a191fdc32d4f058e07ad2fe37d535f64cb3"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/CASES.json",
+      "bytes": 545971,
+      "sha256": "f64af5b81e4983a2b886b70a8f75efc8afb4cf9c3836397f24f98f87afee4599"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/CONSOLIDATED_STATUS.json",
+      "bytes": 140,
+      "sha256": "3bc755f84363bbe6ac88dda699c675fd01b4d7c21154cf3a2ed1e6ee54106d8e"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/DONE.json",
+      "bytes": 117,
+      "sha256": "0b201bdcd733adc8cff4d8a5473ce7944bfb5f07df3faf52d4fdb17e33315b33"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/KET_QUA.md",
+      "bytes": 5997,
+      "sha256": "14c53fadd5bed26e47c211c8cde85d0e195e6bbb81bcd63d2936371c668cfaa7"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/MULTISEED.md",
+      "bytes": 614,
+      "sha256": "dd3a0228ac7d556c66b570d7bdee7fc8c1cd15ab37ffeaf6b6108554c4064503"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/MULTISEED_PROTOCOL.json",
+      "bytes": 322,
+      "sha256": "02445589830caacdd3473feb29d95d3c1aa35d999826eab25a59a56ab0460f83"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/MULTISEED_RESULTS.json",
+      "bytes": 364068,
+      "sha256": "75d1309c024186e649e08eec74d08450dcb5a0a7ccde8fe1021f04ea0d521724"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/REPORT.md",
+      "bytes": 2022,
+      "sha256": "d44d8abe40ac6781e21d5ee00f6888238ae031f7fbb8345672ce8c1b9de3b538"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/STRATA.json",
+      "bytes": 1078064,
+      "sha256": "8baee97586b2a7528f04ed12685461fb8dad551224c79bcdf4e448e117927ab4"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/TRANSPORT.json",
+      "bytes": 39751,
+      "sha256": "1b7e015888048db8d6eef7910f9ac2ad6292e95e4f0002f2d9be384d609be27e"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/DONE.json",
+      "bytes": 19,
+      "sha256": "53e65e35aea4690f1481416ccb79f8e181cff9465a5f237bf1ffc1bedb862d7a"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/REPORT.md",
+      "bytes": 1373,
+      "sha256": "4a81d5b505778276458449da118dcb85069ed12c28a97ebf1cc1d0adb3d4f6c0"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/RESULTS.json",
+      "bytes": 203475,
+      "sha256": "0ae0652ad31ec64f9e00577258e8f4be95e8e4e301d9ed3eccfb022b6e3ab803"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/TRAJECTORIES_DONE.json",
+      "bytes": 204,
+      "sha256": "cc41de2f82b13ca59ef287792b53e11abb4dee7acda6c1d0d89ad4920c8a85f4"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/protocol.json",
+      "bytes": 1002,
+      "sha256": "405cfec8ee25a7cf4ef2caf23ca09dd34b75c06d6413ff973777244163adfc92"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/388cb61fa0d35738_case.png",
+      "bytes": 683089,
+      "sha256": "f0976c4b051a9b451a882fea31797b5b553235d8c33b9620664d503959d51367"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/388cb61fa0d35738_footprint.png",
+      "bytes": 139077,
+      "sha256": "12ad432a334906789bde5b074348568d90c5ce6d2838c4d7acd113957bbd696d"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/440aa8c70162595c_case.png",
+      "bytes": 699540,
+      "sha256": "90f466990206c21011135af80db60dba804904b3cdeace67e7bfb1ac1cb56cdc"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/440aa8c70162595c_footprint.png",
+      "bytes": 116372,
+      "sha256": "7eeac1e0735c4fcc7613464813a4a475785cfae846f3c0de30fcc3a202e705c8"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/8545c805f054510b_case.png",
+      "bytes": 947212,
+      "sha256": "8a84e741687bafbf115483fd6f43bb995f15590df43f2c354c9f726ebd947f37"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/8545c805f054510b_footprint.png",
+      "bytes": 178837,
+      "sha256": "0f1cc1042191b6533bc78a3795f56e26345dd2b23d14609a581c17e933a8d20c"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/DONE.json",
+      "bytes": 50,
+      "sha256": "777be87aac814ffd11ffaa62f30b6a28ce04b4469c3f3e355236f3655c6615d2"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/FOOTPRINT.json",
+      "bytes": 3222,
+      "sha256": "985af622e234d9e17a0bead647e50b9530d70e8ead0a5a789c6270706a373c00"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/FOOTPRINT.md",
+      "bytes": 1226,
+      "sha256": "5c2da4f4279723bcf39987fc7a9e8e52fdc14d88db86e6369d0a3cfbabbd33f3"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/REPORT.md",
+      "bytes": 4146,
+      "sha256": "f21d1d7db7be8696db628a5222f5891e21f421822a31fcb02ffd01bbf149effb"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/RESULTS.json",
+      "bytes": 29263,
+      "sha256": "3907e5aa55ef2fb2609cf59377ef3798524b485821ec044c13c8d39906288856"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/generation_curves.png",
+      "bytes": 230797,
+      "sha256": "9292e9a87301ea5156602bcbcfbe70f63a7b40323d5f0bedd4b0d2a4d73b6338"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/search_audit/protocol.json",
+      "bytes": 627,
+      "sha256": "c0bc2b3f77a089ade1a43ee674e22767df5014303cd66ba487777fc12a97bb9e"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem/status.json",
+      "bytes": 91,
+      "sha256": "274a7053f0d6c32e9c336ae3965f17640ed76b73abc10b7b0f13c030e5e143c9"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/DONE.json",
+      "bytes": 19,
+      "sha256": "53e65e35aea4690f1481416ccb79f8e181cff9465a5f237bf1ffc1bedb862d7a"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/REPORT.md",
+      "bytes": 957,
+      "sha256": "ba4d8742f9f61d1534995ec996c01ccf2b31a88362dd448dd0c0b17cb2c83e10"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/RESULTS.json",
+      "bytes": 114193,
+      "sha256": "c0f36fa397f1c660b58f21b7fc4155d48cbff0dc92b2a0e011683acb6c0139f9"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/TRAJECTORIES_DONE.json",
+      "bytes": 110,
+      "sha256": "3492006e30757c063e792eb9aa5efda1d0fe63ad896cc29efaf21cb994136a66"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/protocol.json",
+      "bytes": 1102,
+      "sha256": "bee13b09ff7befaf25c37c1717532c76cc63ac908dd1d33665c100eba36a58cc"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid/status.json",
+      "bytes": 91,
+      "sha256": "274a7053f0d6c32e9c336ae3965f17640ed76b73abc10b7b0f13c030e5e143c9"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/DONE.json",
+      "bytes": 19,
+      "sha256": "53e65e35aea4690f1481416ccb79f8e181cff9465a5f237bf1ffc1bedb862d7a"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/REPORT.md",
+      "bytes": 957,
+      "sha256": "adf8a7abdcd202e2fc8f45c3b30d8dd4b49f5b408e9d2613ce7a5f5179b59ce2"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/RESULTS.json",
+      "bytes": 114210,
+      "sha256": "013ec3f73a18dd357d9a4ae686543992304f8ab277f0ed7ddf8e19564801d8e3"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/TRAJECTORIES_DONE.json",
+      "bytes": 110,
+      "sha256": "3492006e30757c063e792eb9aa5efda1d0fe63ad896cc29efaf21cb994136a66"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/protocol.json",
+      "bytes": 1149,
+      "sha256": "b335890c06bf92b9306d5823143f490cb2a0a189482680dfb67f6dfb6964d07b"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s3/status.json",
+      "bytes": 91,
+      "sha256": "274a7053f0d6c32e9c336ae3965f17640ed76b73abc10b7b0f13c030e5e143c9"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/DONE.json",
+      "bytes": 19,
+      "sha256": "53e65e35aea4690f1481416ccb79f8e181cff9465a5f237bf1ffc1bedb862d7a"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/REPORT.md",
+      "bytes": 957,
+      "sha256": "6767fdeb40c59f77de97f44fd3e955500f29ae0ccfffcf120a0d86391f924ede"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/RESULTS.json",
+      "bytes": 114202,
+      "sha256": "65863f41e41a11da8930f05a5b2fa620bf647b8c8ed84a5a6a5e25e0ee8fac01"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/TRAJECTORIES_DONE.json",
+      "bytes": 110,
+      "sha256": "3492006e30757c063e792eb9aa5efda1d0fe63ad896cc29efaf21cb994136a66"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/protocol.json",
+      "bytes": 1149,
+      "sha256": "4104241e4e17d92bb2ddcc69d785973ea528593bae01058dff512e3d9d9a8174"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/cem_risk_hybrid_s5/status.json",
+      "bytes": 91,
+      "sha256": "274a7053f0d6c32e9c336ae3965f17640ed76b73abc10b7b0f13c030e5e143c9"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/COMPONENT_FIXES.json",
+      "bytes": 57581,
+      "sha256": "f11857ad9abec987528475180e85e29c3c85d5027a86eb849afddbf57dd78409"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/DONE.json",
+      "bytes": 19,
+      "sha256": "83bdef61ce2deeac2077893d5c7c8fcac961789b9e6ad6846bcaa73f05dbf2e2"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/REPORT.md",
+      "bytes": 1623,
+      "sha256": "f0f6595e6f27f846c42f1f08a6895b1b24c1cd19dbfefce98b105ec8f2aea39f"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/RESULTS.json",
+      "bytes": 581787,
+      "sha256": "7476a3b9436124c7a0c793b59aac1ece15a2594f8738d3d2d8878d5479e004dd"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/RISK_AUDIT.json",
+      "bytes": 547708,
+      "sha256": "f5b76421b4caa59e327c9e63187b45b0f07c4fdffe544a062385a89543e2fd0b"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/RISK_AUDIT.md",
+      "bytes": 1551,
+      "sha256": "24e01927a7fa7291ce714821d94b79be9a660077abf7c0273ce897e0e6bd010e"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/protocol.json",
+      "bytes": 840,
+      "sha256": "895a1c1f21fb3de944024d7366018d23505f1461cd081abc31a801447b71d60e"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/status.json",
+      "bytes": 91,
+      "sha256": "3ce3c05e20859c8e4d920b64e8d53121a67840c48023b6b3c26da49efeca2adb"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/content/surrogate_selection.json",
+      "bytes": 626,
+      "sha256": "47a94f2d36d4cb68a043145a6bdc6e09162779831b193273f309d4aaaf1e5c91"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/figures/depth_dose_curves.png",
+      "bytes": 200768,
+      "sha256": "a8a0c67a697c10012d5ab3fb0d3da2becb8ca6ef2ea9241c15e51361d55fccc0"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/figures/depth_dose_curves.svg",
+      "bytes": 103642,
+      "sha256": "72e86d7afb5af7e733e42b4645ff84612636b3faf65f3d42da5ff74f20239dd4"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/metrics.json",
+      "bytes": 7789730,
+      "sha256": "449b0894e511a6a1b8fd546552a103c4ca5a21bf4d9670ee347126bffb953e9a"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/paired.json",
+      "bytes": 21581,
+      "sha256": "fbedb35feaaae43865a116c61eae44504f0178bf2fc7f8d0a1ec62c7e6fe69ae"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/protocol.json",
+      "bytes": 1502,
+      "sha256": "7af09229c1dc39c48e07ae5815dc25314c6b8963852e7b114f92744e708202ab"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/selection.json",
+      "bytes": 1064,
+      "sha256": "65ada4df7a438f904c5252ab46f9c269aa661c50c7e432383f36f7f7714f8401"
+    },
+    {
+      "path": "runs/cv_deep_20261209/late_layer_followup_20261211/status.json",
+      "bytes": 124,
+      "sha256": "916f876b7ab3507cfa71b0247f691c3b0b6033dc20a6dfc74d956f23a257b179"
     },
     {
       "path": "runs/cv_deep_20261209/late_layer_interventions/DONE.json",

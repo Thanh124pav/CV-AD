@@ -1,0 +1,11 @@
+{
+  "scenes": 132,
+  "methods": [
+    "original_toad",
+    "value_native_raw",
+    "value_native_calibrated",
+    "random_native_calibrated",
+    "all_native_calibrated",
+    "value_bank_calibrated"
+  ]
+}

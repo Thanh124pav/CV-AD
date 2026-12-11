@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-11T04:28:04Z",
+  "layers": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "recurrence_betas": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "recurrence": "x_l + beta*(block_l(x_l)-x_l); separately entire sequence / scene tokens only / image patches only; norm-matched random residual control per token",
+  "value_alphas": [
+    0.75,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "negative_dose_control": ".75 suppression excluded from amplification selection",
+  "value_fractions": [
+    0.1,
+    0.25
+  ],
+  "value": "Scale selected patch V outputs of frozen qkv AFTER input LayerNorm at block l; Q/K unchanged; prefix V unchanged; no recurrence. Contributions affect all queries via existing attention.",
+  "importance": "abs(V*d(clean top1-runnerup scorer margin)/dV) summed channels; computed clean once per layer. Geometry proxy: current top8-score candidate corridor union (calibration, plans, current scorer only). Both per-camera fixed-cardinality topk.",
+  "controls": [
+    "random17",
+    "random29",
+    "lowgrad",
+    "all patches"
+  ],
+  "selection": "old29val only; diagnostic best plus joint +2ppquality/nonworse regret/native>=baseline-1pp gate; separate arms",
+  "replication": "Prior103scenes14logs, labels already viewed Dec9. Reused-log replication, NOT new sealed test.",
+  "scope": "No weight training, candidate generator/search unchanged. Scores use full577context, metrics201labelled/common73OOC. Old-test per-layer curves exploratory.",
+  "smoke_limit": 0
+}

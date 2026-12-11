@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "new_cohort": {
+    "scenes": 140,
+    "logs": 16,
+    "disjoint_old_logs": true,
+    "prediction_hashes": 140,
+    "precommit_hash_unchanged": true
+  },
+  "frozen_sweep": {
+    "scenes": 171,
+    "max_noop_score_error": 0.0
+  },
+  "new_CEM_baseline": {
+    "scenes": 140,
+    "max_original_trajectory_replay_error": 0.0
+  },
+  "primary_gate_unchanged": true,
+  "scope": "Real-scene replay/no-op and oracle-opening provenance checks; no new fitting."
+}

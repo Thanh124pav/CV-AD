@@ -36,4 +36,8 @@ def common():
  if link.is_symlink():link.unlink()
  link.symlink_to(folder,target_is_directory=True);dump(FRESH/'banks_complete.json',dict(scenes=len(rows)))
 if __name__=='__main__':
+ # Share new-cohort native cache with the incremental image-fetch worker.
+ if os.environ.get('CV_FRESH_NAME')=='late_confirm_20261211':
+  import fcntl
+  _native_lock=open(FRESH/'native_generation.lock','w');fcntl.flock(_native_lock,fcntl.LOCK_EX)
  torch.set_num_threads(4);p=argparse.ArgumentParser();p.add_argument('--common',action='store_true');p.add_argument('--limit',type=int,default=100000);a=p.parse_args();common() if a.common else native(a.limit)

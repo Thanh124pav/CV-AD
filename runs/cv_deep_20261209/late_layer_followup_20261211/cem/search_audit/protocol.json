@@ -1,0 +1,15 @@
+{
+  "tokens": [
+    "440aa8c70162595c",
+    "8545c805f054510b",
+    "388cb61fa0d35738"
+  ],
+  "selection": "Post-hoc three catastrophic new-zero-multiplier scenes from value-native-calibrated CEM; diagnostic selection, not new method validation.",
+  "methods": [
+    "original_toad",
+    "value_native_calibrated",
+    "random_native_calibrated"
+  ],
+  "targets": "All5x64 sampled trajectories and6means per method (978trajectories/scene), canonical oracle equivalence checks enabled.",
+  "scope": "Does search lack feasible candidates or incorrectly prefer infeasible ones? No outcome-driven fitting or candidate filtering."
+}

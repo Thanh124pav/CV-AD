@@ -1,10 +1,10 @@
 # Artifact snapshot và tái lập
 
-Snapshot này lưu báo cáo và experiment code của các run ngày09/12/2026, được tổng hợp ngày10/12/2026. Không tự động chạy lại GPU workload khi kiểm tra báo cáo.
+Snapshot này lưu báo cáo và experiment code của các run ngày09/12 và11/12/2026, cập nhật ngày11/12/2026. Không tự động chạy lại GPU workload khi kiểm tra báo cáo.
 
 ## Phạm vi Git và dữ liệu local
 
-Git lưu experiment source (`experiments/`), scene manifest, reports, configurations, numerical JSON/CSV, audit metadata và các biểu đồ tổng hợp của proposal ban đầu. [artifact_manifest.json](artifact_manifest.json) ghi SHA256/kích thước của từng file được chọn vào snapshot; chính manifest không tự hash. Các đường dẫn trong manifest tính từ repo root.
+Git lưu experiment source (`experiments/`), scene manifest, reports, configurations, numerical JSON/CSV, audit metadata và các biểu đồ tổng hợp và case diagnostics của proposal ban đầu/vòng11/12. [artifact_manifest.json](artifact_manifest.json) ghi SHA256/kích thước của từng file được chọn vào snapshot; chính manifest không tự hash. Các đường dẫn trong manifest tính từ repo root.
 
 Raw images/logs/maps, candidate banks, NPZ predictions, learned checkpoints, cached features, runtime logs và external source checkouts vẫn ở `/mnt/data/thanhpv/CV-AD`. Metadata các artifact chỉ lưu local ở [local_artifacts.json](local_artifacts.json), gồm đường dẫn/kích thước, không phải bản sao các file. Dữ liệu/checkpoint chỉ có trong local inventory không thể khôi phục từ Git. Không xóa hoặc thay đổi các artifact đó khi tạo snapshot.
 
@@ -59,3 +59,12 @@ Các lệnh dưới đây có thể ghi lại reports/caches và cần resources
 - **Hai late-layer branches:** có đủ cached bank/oracle/images thì `"$PY" experiments/cv_deep/late_layer_interventions.py`, tiếp `"$PY" experiments/cv_deep/late_layer_finalize.py`. Script resume bằng cách bỏ qua scene NPZ đã có; để đo một implementation khác, dùng output directory mới thay vì trộn cache. Job template `late_layer_interventions.sbatch` là study cũ, cần chỉnh đường dẫn/resources nếu cần; không tự submit từ tài liệu này.
 
 Các lệnh trên mô tả implementation đã chạy, không phải thông báo rằng đã chạy lại experiments khi tạo commit. Các prototype/pilot scripts được giữ để audit lịch sử; chỉ dùng numerical evidence verified/canonical như báo cáo tổng hợp chỉ rõ.
+
+
+## Vòng follow-up11/12
+
+[EXPERIMENTS_20261211.md](EXPERIMENTS_20261211.md) tổng hợp post-LayerNorm V gain, residual recurrence, content/component controls, CEM search/footprint audit và optimizer-seed robustness. Artifacts ở `runs/cv_deep_20261209/late_layer_followup_20261211/`; cohort xác nhận mới ở `runs/cv_deep_20261209/late_confirm_20261211/`.
+
+Primary của cohort mới đã khóa trong `PRECOMMIT.json`; `OUTCOME_OPENING.json` ghi SHA256 của tất cả140prediction files trước khi mở oracle. Các NPZ raw chỉ có tại máy. Diagnostic so native anchor được bổ sung sau outcomes, ghi rõ trong `RESULTS.json`, không thay primary gate. Các nguồn dữ liệu/figures được phân biệt trong artifact manifest.
+
+Mã chính: `late_layer_followup.py`, `late_layer_followup_content.py`, `late_layer_followup_cem*.py`, `late_layer_followup_search_audit.py`, `late_layer_followup_footprint.py`, `late_layer_followup_multiseed.py`, `late_layer_followup_risk_audit.py`, `late_layer_followup_summary.py`. Các `late_layer_new_confirm_*.py` là workflow khóa lô140scene; script chứa deadline/job69879 của run đã thực hiện, cần allocation/budget mới nếu chạy lại. `fresh_drivor.py` có lock riêng cho cohort này để không ghi cache đồng thời với incremental worker. Không dùng lại label của cohort xác nhận để tune rồi gọi kết quả trên cùng cohort là held-out mới.

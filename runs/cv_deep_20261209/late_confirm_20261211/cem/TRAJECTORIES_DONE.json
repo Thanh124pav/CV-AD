@@ -1,0 +1,10 @@
+{
+  "scenes": 140,
+  "methods": [
+    "original_toad",
+    "value_native_calibrated",
+    "random_native_calibrated",
+    "hybrid_original_risk",
+    "hybrid_min_risk"
+  ]
+}

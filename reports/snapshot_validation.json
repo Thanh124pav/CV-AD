@@ -44,5 +44,17 @@
       "two_scorer_mean/both_fully_valid": 57.8609258873501
     },
     "examples": "Illustrative A/B examples explicitly identified, not measured scene descriptions."
+  },
+  "latest_followup_snapshot": {
+    "utc": "2026-12-11T05:05:39Z",
+    "status": "passed",
+    "checks": {
+      "python": 149,
+      "shell": 3,
+      "json": 1436,
+      "main_links": 71
+    },
+    "real_scene_validation": "reports/FOLLOWUP_VALIDATION_20261211.json",
+    "primary_new_confirmation": "practical gate false; no outcome-driven method reselection"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "ridge_alpha": 1e-06,
+  "val_teacher_rmse": 3.303750846157572,
+  "feature_names": [
+    "logNOC",
+    "logDAC",
+    "logDDC",
+    "TTC",
+    "EP",
+    "comfort",
+    "qualityComposite"
+  ],
+  "weights": [
+    4.013675823720447,
+    12.236827132440167,
+    4.4110434003183565,
+    -0.6346069056602827,
+    -0.515218526706824,
+    -0.025446870003305012,
+    1.2793712455672208
+  ],
+  "intercept": -0.78204163393449,
+  "affine_weight": 1.0515518188476562,
+  "affine_intercept": -0.1312374472618103,
+  "scope": "Teacher-score regression, train only, alpha val teacher-RMSE; not oracle-supervised and not a trained CV model."
+}

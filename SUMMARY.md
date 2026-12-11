@@ -1,6 +1,6 @@
 # Kết quả nghiên cứu — giải thích dễ hiểu
 
-Cập nhật ngày 10/12/2026. Đây là bản giải thích ý nghĩa các kết quả, bên cạnh [báo cáo tổng hợp số liệu](reports/TONG_HOP_KET_QUA.md). Các ví dụ A/B bên dưới dùng để minh họa cách hiểu, không phải mô tả một scene cụ thể trong dữ liệu.
+Cập nhật ngày 11/12/2026. Đây là bản giải thích ý nghĩa các kết quả, bên cạnh [báo cáo tổng hợp số liệu](reports/TONG_HOP_KET_QUA.md). Các ví dụ A/B bên dưới dùng để minh họa cách hiểu, không phải mô tả một scene cụ thể trong dữ liệu.
 
 ## 1. Kết quả quan trọng nhất: chọn đường chấp nhận được tốt hơn chọn đường tối ưu
 
@@ -184,3 +184,38 @@ Các thí nghiệm đã định vị được một số khâu:
 - “Có dùng thông tin”, “probe đọc được thông tin”, “xếp hạng đúng” và “lái tốt hơn” là các kết quả khác nhau; các thí nghiệm đang giúp tách chúng ra.
 
 Các bảng chi tiết, CIs, audit và liên kết tới số liệu gốc: [TONG_HOP_KET_QUA.md](reports/TONG_HOP_KET_QUA.md). Mã và dữ liệu numerical đã được lưu trong repo; ảnh, checkpoint và caches lớn vẫn ở máy thí nghiệm theo [hướng dẫn tái lập](reports/REPRODUCIBILITY.md).
+
+## 12. Vòng tiếp tục ngày11/12: có gain trên bank, nhưng đã biết nó đến từ đâu và fail ở đâu
+
+Vòng mới sửa phép khuếch đại trước đó: thay vì nhân output patch rồi bị LayerNorm triệt tiêu, **tăng V của patch sau LayerNorm, trước attention**. Giữ Q/K và trọng số model; nhánh này chạy riêng với recurrence.
+
+Validation chọn layer12, nhân V×1,5 ở25%patch có saliency cao. Trên103cảnh/14log đã dùng trước đó:
+
+- Phân biệt hai OOC đều hợp lệ: **51,21%→54,59%**, tăng3,38điểm%, CI95%[2,69;3,92].
+- Regret của lựa chọn tốt nhất trong bank: **8,87→7,87điểmPDMS**.
+- Đối chứng patch ngẫu nhiên chỉ đạt52,43/52,63% quality accuracy.
+
+**Nhưng insight không phải “model đã hiểu quality tốt hơn”.** Khi chỉ đổi phần TTC/progress/comfort, accuracy gần như giữ51,22%; chỉ đổi risk confidence đã đạt54,13%. Vì vậy phần lớn gain trong ordering các đường hợp lệ được tái hiện bằng việc thay đổi mức phạt risk giữa chúng. Feature thị giác có thể giúp bằng cách sửa cách tổng hợp confidence, chứ không chỉ bằng việc đọc được thêm một vật thể hay dự báo tương lai tốt hơn.
+
+Đánh đổi là nhóm một valid/một không valid giảm91,29→90,31% accuracy. Với các đường DAC-invalid, predicted DAC confidence trung bình tăng0,283→0,326. Tức là model bớt phạt một số đường hợp lệ nhưng cũng tự tin hơn vào một số đường không hợp lệ.
+
+**CEM làm lộ lỗi hiếm:** PDMS trên103cảnh giảm89,64→88,02 ở bản V gain hiệu chỉnh. Có11cảnh tốt hơn trên1điểmPDMS, nhưng thêm3cảnh có multiplier bằng0 kéo kết quả xuống. Trong một case, vòng1 có67,2%mẫu hợp lệ nhưng elite8 chỉ37,5%hợp lệ; mỗi vòng vẫn có lựa chọn oracle100điểm. Vì vậy fail không phải do generator hết đường tốt: scorer ưu tiên sai, rồi search tiếp tục tập trung vào vùng sai.
+
+Footprint audit chỉ rõ sai lệch: ba case vượt biên drivable khoảng0,38m,0,10m và0,008m. Metric xét góc xe chứ không chỉ đường tâm; một case chỉ vượt khoảng8mm trong1bước cũng bị DAC nhân về0. Cần phân biệt lỗi metric sát biên với mức độ nguy hiểm vật lý, thay vì coi mọi zero-score là cùng một loại.
+
+Sau đó đã thử **giữ risk bảo thủ từ scorer gốc, chỉ dùng quality từ feature mới**. Trên3CEMseeds2/3/5 của103cảnh cũ, biến thể min-risk tăng0,45điểmPDMS nhưng CI vẫn chứa0. Không chọn lại cấu hình theo số này.
+
+Đã kiểm chứng riêng trên **140cảnh/16log chưa dùng**, khóa cấu hình và lưu hash toàn bộ predictions trước mở oracle:
+
+| Phương pháp | PDMS×100 trên log mới |
+|---|---:|
+| Native anchor |92,42|
+| Original TOAD |92,05|
+| V gain, cùng cấu hình từ validation |92,90|
+| Hybrid min-risk, primary đã khóa |92,43|
+
+Primary chỉ tăng **0,38điểm**, CI95%[−0,09;+1,08], chưa đạt gate+0,5điểm. V gain có point estimate+0,85điểm nhưng CI cũng chứa0; đây là secondary control, không đổi primary để chọn kết quả đẹp hơn. Hybrid min-risk cũng gần bằng native anchor, chưa cho thấy search tìm ra lựa chọn tốt hơn native policy một cách ổn định.
+
+**Cách hiểu dễ nhớ:** tăng tín hiệu patch có thể sửa một phần ordering giữa các đường đã ổn, nhưng cũng có thể làm confidence về điều kiện hợp lệ kém tin cậy hơn ở những vùng search khai thác. Tiến bộ phải được kiểm tra đồng thời ở quality ordering, feasibility, rare tails và lựa chọn sau CEM.
+
+[Báo cáo vòng11/12, CIs và ảnh minh họa](reports/EXPERIMENTS_20261211.md).

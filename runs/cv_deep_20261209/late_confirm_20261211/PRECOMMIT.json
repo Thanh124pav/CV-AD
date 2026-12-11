@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-11T04:44:24Z",
+  "primary_method": "hybrid_min_risk",
+  "fixed_methods": [
+    "anchor",
+    "original_toad",
+    "value_native_calibrated",
+    "random_native_calibrated",
+    "hybrid_original_risk",
+    "hybrid_min_risk"
+  ],
+  "attention": {
+    "layer": 12,
+    "alpha": 1.5,
+    "patch_fraction": 0.25,
+    "importance": "clean native64 top1-runnerup V gradient saliency"
+  },
+  "hybrid": "Original risk for hybrid_original; min(original,edited) log-risk for hybrid_min; edited TTC/progress/comfort; same CEM5x64elite8seed2. Per-current-native64 mean/std calibration, no labels.",
+  "primary_gate": "Mean PDMS +0.5point vs originalTOAD, zero-multiplier increase<=0.5pp; supported only if entire-log95%CI lower>0.",
+  "cohort": "16navtrainlogs not in old12 or prior14; <=10scenes/log, current images only for inference; never fit/tune.",
+  "outcomes": "Compute/open only after all frozen trajectories. Other methods descriptive controls; no post-outcome method selection.",
+  "deadline_utc": "2026-12-11 11:45:00 UTC"
+}
