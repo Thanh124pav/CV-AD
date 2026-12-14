@@ -6,6 +6,10 @@
 
 [Vòng11/12: V gain, risk confidence, CEM failure audit và kiểm chứng140cảnh/16log mới](reports/EXPERIMENTS_20261211.md).
 
+[Pilot feature refiner theo decision potential: mã mới, 89 cảnh train, 29 validation, 39 test development](runs/cv_deep_20261209/decision_feature_refiner_v2_20261211/REPORT.md).
+
+[V3 track-aware refiner: feature matching, KLT, gradient/flow, utility hướng blur/sharpen; kết quả flow-fixed và giới hạn](runs/cv_deep_20261209/decision_feature_refiner_v3_flowfixed_20261211/REPORT.md).
+
 | Nhóm nghiên cứu | Báo cáo |
 |---|---|
 | Proposal 1/2 ban đầu | [Kết quả](runs/toad_visual_grounding_20261209_0143_v2/KET_QUA.md), [full report](runs/toad_visual_grounding_20261209_0143_v2/FINAL_REPORT.md) |
