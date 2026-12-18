@@ -69,3 +69,4 @@ build/
 .venv/
 wandb/
 pyrightconfig.json
+catboost_info/
