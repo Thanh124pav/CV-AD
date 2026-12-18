@@ -1,5 +1,7 @@
 # CV-AD — visual grounding và trajectory scoring
 
+Thông tin về dataset giám sát cho giải thuật A, cấu trúc input→label, thống kê split và backbone policy dùng để sinh nhãn nằm trong [Dataset A và backbone policy](reports/DATASET_A_AND_BACKBONE.md). Dataset được lưu thành W&B Artifact [cv-ad-a-image-patch-actions:v2](https://wandb.ai/hust_edu_vn/cv-ad-visual-interactions/artifacts/dataset/cv-ad-a-image-patch-actions/v2).
+
 [Giải thích dễ hiểu: SUMMARY.md](SUMMARY.md) — đọc ý nghĩa kết quả và ví dụ trước.
 
 [Tổng hợp toàn bộ kết quả, insight và giới hạn](reports/TONG_HOP_KET_QUA.md) — cập nhật ngày 11/12/2026.
