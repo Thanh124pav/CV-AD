@@ -1,0 +1,17 @@
+# @package _global_
+
+# Shared-bank raw-PDMS visual-depth token readout (GTRS-Aug backbone)
+defaults:
+  - override /data: default
+  - override /model: token_head
+  - override /trainer: gpu
+
+tags: ["visual_grounding", "gtrs", "shared_bank"]
+seed: 2
+
+data:
+  depth: 3
+  setting: expanded
+
+trainer:
+  max_epochs: 80

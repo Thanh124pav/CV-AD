@@ -1,0 +1,7 @@
+wandb:
+  _target_: lightning.pytorch.loggers.wandb.WandbLogger
+  save_dir: "${paths.output_dir}"
+  offline: false
+  project: "cv-ad-visual-interactions"
+  log_model: false
+  prefix: ""

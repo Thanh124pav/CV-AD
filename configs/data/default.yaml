@@ -1,0 +1,7 @@
+_target_: src.data.candidate_bank_datamodule.CandidateBankDataModule
+manifest_path: ${paths.data_dir}/manifest.json
+run_dir: ${paths.runs_dir}/toad_visual_grounding_20261209_0143_v2
+depth: 12
+region: local
+setting: expanded
+num_workers: 0

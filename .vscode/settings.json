@@ -1,0 +1,38 @@
+{
+  "ruff.lint.enable": false,
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.extraPaths": [
+    ".",
+    "src",
+    "experiments/core",
+    "experiments/cross_architecture",
+    "experiments/readout_training",
+    "experiments/visual_grounding",
+    "experiments/cv_diagnostics",
+    "experiments/representation_adaptation",
+    "experiments/confirmation_and_risk",
+    "experiments/gradient_forecasting",
+    "experiments/late_layer_interventions",
+    "experiments/visual_feature_interventions",
+    "experiments/decision_refinement",
+    "experiments/patch_interactions",
+    "experiments/patch_actions_cv",
+    "experiments/paper_visual_interactions"
+  ],
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none",
+    "reportWildcardImportFromLibrary": "none",
+    "reportUnusedImport": "none",
+    "reportUnusedVariable": "none",
+    "reportUnusedFunction": "none",
+    "reportUnusedClass": "none",
+    "reportUnusedExpression": "none",
+    "reportUnnecessaryComparison": "none",
+    "reportUnnecessaryCast": "none",
+    "reportUnnecessaryIsInstance": "none",
+    "reportUnnecessaryContains": "none",
+    "reportUnnecessaryTypeIgnoreComment": "none",
+    "reportShadowedImports": "none"
+  }
+}

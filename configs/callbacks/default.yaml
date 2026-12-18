@@ -1,0 +1,14 @@
+model_checkpoint:
+  _target_: lightning.pytorch.callbacks.ModelCheckpoint
+  dirpath: ${paths.output_dir}/checkpoints
+  filename: "epoch_{epoch:03d}"
+  monitor: "val/new_acc"
+  mode: "max"
+  save_last: true
+  auto_insert_metric_name: false
+
+early_stopping:
+  _target_: lightning.pytorch.callbacks.EarlyStopping
+  monitor: "val/new_acc"
+  patience: 20
+  mode: "max"

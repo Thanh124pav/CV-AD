@@ -1,4 +1,4 @@
-# External source checkouts; pinned in reports/upstream_revisions.json.
+# External source checkouts; pinned in reports/metadata/upstream_revisions.json.
 /TOAD/
 /GTRS/
 /SparseDriveV2/
@@ -56,3 +56,16 @@ __pycache__/
 
 # Initial smoke outputs are debug artifacts, not final evidence.
 /runs/**/smoke_initial/
+
+# Lightning-Hydra-Template runtime outputs & dev artifacts
+/logs/
+/outputs/
+/multirun/
+.env
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+wandb/
+pyrightconfig.json

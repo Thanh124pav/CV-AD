@@ -1,0 +1,16 @@
+# Core Lightning-Hydra-Template stack
+torch>=2.1.0
+lightning>=2.2.0
+hydra-core>=1.3.2
+omegaconf>=2.3.0
+rootutils>=1.0.7
+pyyaml>=6.0
+
+# Scientific computing & metrics
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Optional logging & dev tools
+wandb>=0.16.0
+rich>=13.0.0
+pytest>=7.4.0

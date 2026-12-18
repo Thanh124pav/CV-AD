@@ -1,0 +1,11 @@
+# @package _global_
+
+# Multipatch interaction CNN + MLP (Algorithm A supervised dataset)
+defaults:
+  - override /trainer: gpu
+
+tags: ["patch_interactions", "multipatch_cnn"]
+seed: 2
+
+trainer:
+  max_epochs: 50

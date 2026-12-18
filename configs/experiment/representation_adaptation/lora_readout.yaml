@@ -1,0 +1,18 @@
+# @package _global_
+
+# Representation adaptation (LoRA + frozen adapted readout)
+defaults:
+  - override /data: default
+  - override /model: readout_head
+  - override /trainer: gpu
+
+tags: ["representation_adaptation", "lora"]
+seed: 2
+
+data:
+  depth: 12
+  region: local
+  setting: expanded
+
+trainer:
+  max_epochs: 60

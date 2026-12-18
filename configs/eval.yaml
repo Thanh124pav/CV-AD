@@ -1,0 +1,17 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: default
+  - model: readout_head
+  - logger: csv
+  - trainer: default
+  - paths: default
+  - extras: default
+  - hydra: default
+
+  - experiment: null
+
+task_name: "eval"
+tags: ["eval"]
+ckpt_path: ???

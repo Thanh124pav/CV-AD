@@ -1,0 +1,26 @@
+# @package _global_
+
+defaults:
+  - _self_
+  - data: default
+  - model: readout_head
+  - callbacks: default
+  - logger: csv
+  - trainer: default
+  - paths: default
+  - extras: default
+  - hydra: default
+
+  # Experiment configs allow overriding any default above
+  - experiment: null
+
+  # Optional local config override (gitignored)
+  - optional local: default
+
+task_name: "train"
+tags: ["dev"]
+train: true
+test: false
+ckpt_path: null
+seed: 2
+optimized_metric: "val/new_acc"

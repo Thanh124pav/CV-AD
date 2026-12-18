@@ -1,0 +1,10 @@
+export PROJECT=/mnt/data/thanhpv/CV-AD
+export RUN=$PROJECT/runs/toad_visual_grounding_20261209_0143
+export PY='/home/thanhpv/autonomous driving/planwam-env/bin/python'
+export OMP_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=4
+export MPLCONFIGDIR=$PROJECT/.mplconfig
+export TOKENIZERS_PARALLELISM=false
+export PYTHONPATH=$PROJECT:$PROJECT/experiments/core:$PROJECT/experiments/cross_architecture:$PROJECT/experiments/readout_training:$PROJECT/experiments/visual_grounding:$PROJECT/experiments/cv_diagnostics:$PROJECT/experiments/representation_adaptation:$PROJECT/experiments/confirmation_and_risk:$PROJECT/experiments/gradient_forecasting:$PROJECT/experiments/late_layer_interventions:$PROJECT/experiments/visual_feature_interventions:$PROJECT/experiments/decision_refinement:$PROJECT/experiments/patch_interactions:$PROJECT/experiments/patch_actions_cv:$PROJECT/experiments/paper_visual_interactions:$PROJECT/evaluator_deps310:$PROJECT/deps
+export NUPLAN_MAPS_ROOT='/home/thanhpv/autonomous driving/planwam-data/maps'
+export NUPLAN_MAP_VERSION=nuplan-maps-v1.0

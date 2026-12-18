@@ -1,0 +1,17 @@
+_target_: src.models.readout_module.ReadoutLitModule
+
+optimizer:
+  _target_: torch.optim.AdamW
+  _partial_: true
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+
+net:
+  _target_: src.models.components.readout_head.TokenHead
+  token_dim: 256
+  traj_ego_dim: 35
+  out_dim: 9
+
+pair_loss_weight: 1.0
+component_loss_weight: 0.5
+margin: 0.05

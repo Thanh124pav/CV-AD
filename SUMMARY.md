@@ -1,6 +1,6 @@
 # Kết quả nghiên cứu — giải thích dễ hiểu
 
-Cập nhật ngày 11/12/2026. Đây là bản giải thích ý nghĩa các kết quả, bên cạnh [báo cáo tổng hợp số liệu](reports/TONG_HOP_KET_QUA.md). Các ví dụ A/B bên dưới dùng để minh họa cách hiểu, không phải mô tả một scene cụ thể trong dữ liệu.
+Cập nhật ngày 11/12/2026. Đây là bản giải thích ý nghĩa các kết quả, bên cạnh [báo cáo tổng hợp số liệu](reports/overview/research_synthesis.md). Các ví dụ A/B bên dưới dùng để minh họa cách hiểu, không phải mô tả một scene cụ thể trong dữ liệu.
 
 ## 1. Kết quả quan trọng nhất: chọn đường chấp nhận được tốt hơn chọn đường tối ưu
 
@@ -183,7 +183,7 @@ Các thí nghiệm đã định vị được một số khâu:
 - Các pilot có lỗi oracle/context/motion đã cách ly và không dùng để kết luận. Chi tiết trong báo cáo tổng hợp.
 - “Có dùng thông tin”, “probe đọc được thông tin”, “xếp hạng đúng” và “lái tốt hơn” là các kết quả khác nhau; các thí nghiệm đang giúp tách chúng ra.
 
-Các bảng chi tiết, CIs, audit và liên kết tới số liệu gốc: [TONG_HOP_KET_QUA.md](reports/TONG_HOP_KET_QUA.md). Mã và dữ liệu numerical đã được lưu trong repo; ảnh, checkpoint và caches lớn vẫn ở máy thí nghiệm theo [hướng dẫn tái lập](reports/REPRODUCIBILITY.md).
+Các bảng chi tiết, CIs, audit và liên kết tới số liệu gốc: [research_synthesis.md](reports/overview/research_synthesis.md). Mã và dữ liệu numerical đã được lưu trong repo; ảnh, checkpoint và caches lớn vẫn ở máy thí nghiệm theo [hướng dẫn tái lập](reports/overview/reproducibility.md).
 
 ## 12. Vòng tiếp tục ngày11/12: có gain trên bank, nhưng đã biết nó đến từ đâu và fail ở đâu
 
@@ -218,4 +218,4 @@ Primary chỉ tăng **0,38điểm**, CI95%[−0,09;+1,08], chưa đạt gate+0,5
 
 **Cách hiểu dễ nhớ:** tăng tín hiệu patch có thể sửa một phần ordering giữa các đường đã ổn, nhưng cũng có thể làm confidence về điều kiện hợp lệ kém tin cậy hơn ở những vùng search khai thác. Tiến bộ phải được kiểm tra đồng thời ở quality ordering, feasibility, rare tails và lựa chọn sau CEM.
 
-[Báo cáo vòng11/12, CIs và ảnh minh họa](reports/EXPERIMENTS_20261211.md).
+[Báo cáo vòng11/12, CIs và ảnh minh họa](reports/late_layer_followup/late_layer_v_gain_and_cem_audit.md).

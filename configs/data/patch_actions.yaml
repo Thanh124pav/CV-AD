@@ -1,0 +1,4 @@
+artifact_ref: "hust_edu_vn/cv-ad-visual-interactions/cv-ad-a-image-patch-actions:v2"
+dataset_dir: ${paths.data_dir}/cv_ad_a_image_patch_actions_v2
+cameras: ["CAM_F0", "CAM_B0", "CAM_L0", "CAM_R0"]
+image_size: [1148, 672]

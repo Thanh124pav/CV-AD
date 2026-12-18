@@ -1,0 +1,21 @@
+# @package _global_
+
+# Classical CV feature extraction + non-MLP ML classifiers on cv-ad-a-image-patch-actions:v2
+defaults:
+  - override /data: patch_actions
+
+tags: ["patch_actions_cv", "classical_cv", "non_mlp"]
+seed: 42
+
+cv_features:
+  use_sharpness: true
+  use_edges: true
+  use_color_stats: true
+  use_frequency: true
+  use_spatial_roi: true
+
+models:
+  - hist_gradient_boosting
+  - random_forest
+  - extra_trees
+  - logistic_regression
