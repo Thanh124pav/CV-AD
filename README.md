@@ -45,6 +45,56 @@ Upstream source repositories and exact commits are pinned in [reports/metadata/u
 
 ---
 
+## How the Trajectory Scorer Is Tested (Evaluation Protocol)
+
+Every experiment in this repository tests **offline trajectory scoring & selection** (plus **CEM** optimization where explicitly noted), cleanly separated from code-level `unittest` checks in `tests/`.
+
+### 1. Oracle & Simulation Setup
+- **Oracle metric**: NAVSIM-v2 **raw single-stage PDMS** computed via `NAVSIM-official` (`PDMSimulator` + `PDMScorer` with `human_penalty_filter=False` + `LogReplayTrafficAgents`, 40 poses at `0.1s` = `4.0s` horizon). See [oracle_navsim_official_raw_pdms.py](experiments/core/oracle_navsim_official_raw_pdms.py).
+- **What it is NOT**: It is **not EPDMS** (no two-frame extended comfort) and **not closed-loop multi-step rendering** — all candidate trajectories in a scene are scored from the same current 4-camera RGB observation and ego history.
+
+### 2. Fixed Candidate Bank & OOC Definitions
+For each scene, every scorer / intervention / readout head is evaluated on the **exact same fixed candidate bank** (no re-sampling candidates per edit):
+- **577 trajectories/scene** in total; **201 oracle-labelled candidates/scene**:
+  - `64` DrivoR native proposals
+  - `64` GTRS-Aug native top-64 proposals (from its 8,192 vocabulary)
+  - `73` **common out-of-collection (common OOC)** trajectories (`32` independent perturbations + `40` CEM samples across 5 generations + `1` CEM mean), excluding both models' native sets.
+- **Pair subsets**:
+  - **Valid vs. Invalid (`one_fully_valid_other_not`)**: one trajectory passes all 4 multiplicative PDMS validity checks (`NC`, `DAC`, `DDC`, `TLC` = 1), the other fails.
+  - **Both-Valid Quality (`both_fully_valid` / `quality`)**: both trajectories are fully valid, differing in weighted PDMS quality (progress, TTC, comfort).
+  - *Note*: Initial Proposal 1/2 tables use scorer-specific OOC (non-native for that scorer); cross-scorer, gradient, late-layer, and visual-interaction studies use the **73 common OOC** set.
+
+### 3. Metrics & Guardrails
+- **Pairwise Ranking Accuracy** ([src/utils/ranking.py](src/utils/ranking.py)): drops oracle ties (`|Δy| ≤ 1e-6`), scores predicted ties `0.5`, and averages **per scene** (not pooled across pairs).
+- **Top-1 Regret**: `max(oracle) − oracle[argmax(score)]` (lower is better; `0.0593` = `5.93` PDMS points). Always reported alongside pairwise accuracy because higher pairwise accuracy does *not* guarantee better top-1 selection.
+- **Safety / Preservation Guards**: native accuracy delta, zero-multiplier (invalid top-1) rate, and downstream **CEM** closed-proposal PDMS when running search.
+- **Statistical Uncertainty**: paired scene-level and **log-cluster bootstrap 95% CIs**.
+
+### 4. Splits & Anti-Leakage Protocol
+- **Canonical Dev (`157 scenes / 12 logs`)**: log-disjoint `89 train / 29 val / 39 test` (`7 / 2 / 3` logs). All depths, hyperparameters, thresholds, and checkpoints are chosen **strictly on `val`**.
+- **Held-Out Confirmation (`103 scenes / 14 logs` and `140 scenes / 16 logs`)**: primary hypothesis and practical gain gate are frozen beforehand (`PRECOMMIT.json`), and SHA-256 hashes of all prediction files are recorded *before* opening oracle labels (`OUTCOME_OPENING.json`).
+- **Expanded Paper / Independent-Logs Cohorts**: `300 scenes / 100 logs` (plus blinded official `navtest` unblinding) and `900 scenes / 300 logs` across `108` recording-session-disjoint splits.
+
+### 5. Running Scorer Tests vs. Code Tests
+- **Scorer evaluation (requires GPU host with NAVSIM logs, maps & checkpoints)**:
+  ```bash
+  source scripts/env.sh
+  # Canonical study evaluation & integrity audit (201/577 bank, split disjointness, downstream traces)
+  "$PY" experiments/visual_grounding/evaluate_study.py
+  "$PY" experiments/visual_grounding/audit_final.py
+  # Held-out confirmation evaluation
+  "$PY" experiments/confirmation_and_risk/final_confirmation.py
+  # Or evaluate a Hydra/Lightning readout checkpoint
+  python src/eval.py ckpt_path=/path/to/checkpoint.ckpt
+  ```
+- **Local repository verification (no GPU required)**:
+  ```bash
+  PYTHONPATH=. python3 -m unittest discover -s tests -v
+  ```
+  *(Checks project layout, Python syntax across all modules, and markdown link integrity — does not run NAVSIM simulation.)*
+
+---
+
 ## Core Research Tracks
 
 1. **Visual Grounding & Readout Heads** ([`experiments/visual_grounding/`](experiments/visual_grounding/), [`experiments/readout_training/`](experiments/readout_training/)) — Corridor blur/sharpen interventions, route/ego-matched cross-log scene shuffling, linear probes, and matched-capacity frozen-feature readouts across backbone depths.
