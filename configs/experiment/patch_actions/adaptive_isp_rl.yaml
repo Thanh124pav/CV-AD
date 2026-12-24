@@ -1,0 +1,22 @@
+# @package _global_
+
+# AdaptiveISP (NeurIPS 2024) sequential Actor-Critic RL agent for 5-patch CV-AD interventions
+defaults:
+  - override /data: patch_actions
+
+tags: ["patch_actions_cv", "adaptive_isp", "reinforcement_learning"]
+seed: 42
+
+adaptive_isp:
+  patch_resolution: 64
+  max_stages: 5
+  action_levels: [-1.0, -0.5, 0.5, 1.0]
+  guard_penalty: 2.0
+  lambda_cost_accuracy: 0.0
+  lambda_cost_efficiency: 0.15
+  epochs: 60
+  batch_size: 48
+  lr: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
