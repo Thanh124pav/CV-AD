@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-11T10:36:51Z",
+  "test_outcomes_not_opened": true,
+  "clarifications": [
+    "Training3seeds use log-level bootstrap bagging of30train logs, not3identical deterministic fits.",
+    "Edited CEM scores matched by positive affine native64 mean/std before unchanged comfortcost, using only current predictions.",
+    "Supplemental48scene CV controls include mean-preserving/bilateral blur and equal-cardinality/equalRMS high/low/random Sobel subsets.",
+    "Test metadata/images sourced from official test archives, not trainval archive.",
+    "Empty-target fallback predicts zero rather than inventing good-vs-better labels for stationary scenes.",
+    "CEM score scale uses1 when either native score standard deviation is degenerate.",
+    "Expanded exploratory mechanism tables retain conditional sign flips and matched CV structure controls.",
+    "Precommit primary endpoint and gain gate unchanged."
+  ]
+}

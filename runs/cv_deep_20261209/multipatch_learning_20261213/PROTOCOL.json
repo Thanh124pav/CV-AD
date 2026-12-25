@@ -1,0 +1,41 @@
+{
+  "scope": "Exploratory supervised multi-patch interaction labels; original test already used. CNN/MLP results will need new independent logs for confirmation.",
+  "targets": [
+    "quality gain vs original",
+    "quality delta vs score-additive null",
+    "quality delta vs pair-only score null",
+    "native pairaccuracy delta",
+    "regret delta",
+    "invalid choice delta"
+  ],
+  "threshold": 0.005,
+  "order": "Number of actively changed patches; not semantic objects.3^5onall300;5^5on48closed grids.112extraOArows excluded where subsets unmeasured.",
+  "labels": [
+    "helpful/harmful/neutral qualitygain",
+    "helpful/harmful score-nonadditivity",
+    "higher-order beyond-pairs effect",
+    "all-active-patches-essential vs bestproper-subset",
+    "strict oracle safetyguard"
+  ],
+  "density": "Report scenes/logs separately; never treat all configurations as independent scenes.",
+  "cnn_plan": {
+    "models": [
+      "dose_mlp",
+      "additive_cnn",
+      "joint_cnn_mlp"
+    ],
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "epochs": 40,
+    "train": "original30trainlogs",
+    "validation": "original20validationlogs checkpoint selection",
+    "test": "original50testlogs retrospective only",
+    "inputs": "five RGBpatches+localcontext,geometry/ego,visibility levels. No labels/oracle/future as input.",
+    "targets": "six regression heads, missing-target masking, equal-scene training",
+    "selection": "predictedquality>0,predictednative>=-.01,predictedregret<=0,predictedzero<=.005,identity fallback"
+  },
+  "source_sha256": "0f212a36321e1e409a99f1a8e93db0727123b0764dfab2324e02381c06bf43e4"
+}

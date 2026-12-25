@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-12T17:47:28Z",
+  "scope": "Retrospective exploratory interaction discovery. Prior300scene test results already opened. No new confirmatory test claim or change to original primary.",
+  "input": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211",
+  "profiles": "355 measured common profiles on300scenes; all3125 on48dense; matchedrandom355. No interpolation or imagined trajectory outcomes.",
+  "targets": [
+    "quality: correct ordering of fully-valid OOC trajectories with unequal PDMS",
+    "native pairaccuracy",
+    "regret",
+    "invalid choice"
+  ],
+  "contrasts": [
+    "exact pair synergy Qab-Qa-Qb+Q0 with other3original",
+    "pair rescue: both singles<=baseline but joint>=baseline+.01",
+    "harmful interference: singles>=baseline+.005 but joint<=baseline-.005",
+    "minimum edited patches for90percent of available constrained oracle gain",
+    "onlyblur / onlysharp / mixedsign / preserveone-suppressrest / uniform visibility",
+    "samecamera, spatialdistance, responsecorrelation andedgecontrast",
+    "ternary243 template statistics train/validation and retrospective test"
+  ],
+  "guard": "regret<=baseline+1e-8; native>=baseline-.01 if native metric estimable; invalid-choice<=baseline. Quality-ineligible scenes retained as missing.",
+  "budget_note": "Oracle family maxima have unequal search budgets; not evidence for interaction alone. Exact synergy separates joint from sum of singles. Bootstrap logs not profile rows; all patterns exploratory.",
+  "source_script_sha256": "088e6f8c0cab4a9673d8f9d097b2d7b5890d9aa8573cf3aba741e72a0e797716"
+}

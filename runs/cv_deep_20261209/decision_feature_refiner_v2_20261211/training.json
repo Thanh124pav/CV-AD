@@ -1,0 +1,90 @@
+{
+  "parameters": 8658,
+  "train_scenes": 89,
+  "val_scenes": 29,
+  "history": [
+    {
+      "step": 0,
+      "train_loss": 0.20032647252082825,
+      "val_loss": 0.17925727367401123
+    },
+    {
+      "step": 20,
+      "train_loss": 0.06418382376432419,
+      "val_loss": 0.048209093511104584
+    },
+    {
+      "step": 40,
+      "train_loss": 0.04334986209869385,
+      "val_loss": 0.03359457850456238
+    },
+    {
+      "step": 60,
+      "train_loss": 0.038693398237228394,
+      "val_loss": 0.0332183763384819
+    },
+    {
+      "step": 80,
+      "train_loss": 0.03075796738266945,
+      "val_loss": 0.0347401425242424
+    },
+    {
+      "step": 100,
+      "train_loss": 0.04409857094287872,
+      "val_loss": 0.034800153225660324
+    },
+    {
+      "step": 120,
+      "train_loss": 0.02433301880955696,
+      "val_loss": 0.0332178995013237
+    },
+    {
+      "step": 140,
+      "train_loss": 0.017192106693983078,
+      "val_loss": 0.03480466455221176
+    },
+    {
+      "step": 160,
+      "train_loss": 0.0255573783069849,
+      "val_loss": 0.037336643785238266
+    },
+    {
+      "step": 180,
+      "train_loss": 0.02890719100832939,
+      "val_loss": 0.03660561144351959
+    },
+    {
+      "step": 200,
+      "train_loss": 0.024931609630584717,
+      "val_loss": 0.03618516027927399
+    },
+    {
+      "step": 220,
+      "train_loss": 0.020872488617897034,
+      "val_loss": 0.03657892718911171
+    },
+    {
+      "step": 240,
+      "train_loss": 0.02469940297305584,
+      "val_loss": 0.03821130841970444
+    },
+    {
+      "step": 260,
+      "train_loss": 0.016934221610426903,
+      "val_loss": 0.03768244758248329
+    },
+    {
+      "step": 280,
+      "train_loss": 0.024335576221346855,
+      "val_loss": 0.03968238830566406
+    },
+    {
+      "step": 299,
+      "train_loss": 0.02136061154305935,
+      "val_loss": 0.046659789979457855
+    }
+  ],
+  "selected_val_loss": 0.0332178995013237,
+  "input": "RGB/contrast/sharpness + camera one-hot + layer9 region representation",
+  "supervision": "blur/sharpen score margin change, neighboring-pair interaction and train-only oracle ranking benefit"
+}

@@ -1,0 +1,32 @@
+{
+  "token": "5175b2fb78b652e9",
+  "log": "2021.06.14.16.32.09_veh-35_00283_00357",
+  "map_location": "us-nv-las-vegas-strip",
+  "cohort": "fresh_expanded",
+  "labelled": 201,
+  "detections": 75,
+  "klt_valid": 63,
+  "klt_attempted": 74,
+  "dt": 0.500122,
+  "edited_patches": 252,
+  "sharpen_patches": 252,
+  "blur_patches": 0,
+  "clean": {
+    "quality": NaN,
+    "native": NaN,
+    "regret": 0.0,
+    "zero": 0.0
+  },
+  "utility": {
+    "quality": NaN,
+    "native": NaN,
+    "regret": 0.0,
+    "zero": 0.0
+  },
+  "shuffled": {
+    "quality": NaN,
+    "native": NaN,
+    "regret": 0.0,
+    "zero": 0.0
+  }
+}

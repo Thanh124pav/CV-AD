@@ -1,0 +1,79 @@
+{
+  "study": "Fresh recording-session-disjoint data expansion",
+  "locked_utc": "2026-12-13T01:44:02Z",
+  "dataset": {
+    "new_logs": 300,
+    "new_scenes": 900,
+    "train_logs": 200,
+    "validation_logs": 50,
+    "test_logs": 50,
+    "exclude_all_prior_recording_sessions": true,
+    "split_by_recording_session": true,
+    "scenes_per_log": 3,
+    "min_frame_gap": 16,
+    "test_source": "Fresh officialnavtest sessions plus heldoutnavtrain sessions to reach50logs; explicitly not pure officialnavtest. All sessions unseen in previous experiments."
+  },
+  "coverage": {
+    "global56_windows": 1008,
+    "probe_levels": [
+      -0.5,
+      0.5
+    ],
+    "common_profiles": 355,
+    "closed_ternary": 243,
+    "dense_5level_scenes": 80,
+    "dense_split": {
+      "train": 60,
+      "val": 10,
+      "test": 10
+    },
+    "full28_on_dense": true,
+    "full14": false,
+    "matchedrandom355": true
+  },
+  "models": {
+    "primary": "joint200",
+    "architectures": [
+      "joint_cnn_mlp",
+      "additive_cnn",
+      "dose_mlp"
+    ],
+    "nested_train_log_sizes": [
+      30,
+      100,
+      200
+    ],
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "epochs": 40,
+    "loss": "Previous frozen rankingfollowup: SmoothL1 sixheads, qualityweight1 otherheads.15; within-scene positive_vsnegative ranking .5weight.",
+    "checkpoint_selection": "validationquality with native/regret/invalid mean guards; fixed original followup. No test access.",
+    "primary_candidate_profiles": "same243ternary in every scene",
+    "runtime_guards": {
+      "quality": 0.001,
+      "native": -0.01,
+      "regret": 0.005,
+      "zero": 0.005
+    },
+    "secondary": "unchanged original frozenHGB355queries, additive200,dose200,nested30/100"
+  },
+  "primary": {
+    "comparison": "joint200ensemble3seed minus original",
+    "metric": "scene-mean validOOC good-vs-better pairaccuracy",
+    "bootstrap": "5000paired resamples of recordingSESSION, seed314",
+    "gain_gate": {
+      "quality_delta_min": 0.005,
+      "quality_ci_lower_gt": 0,
+      "regret_ci_upper_max": 0.005,
+      "native_ci_lower_min": -0.01,
+      "invalid_ci_upper_max": 0.005
+    }
+  },
+  "blinding": "New test oracles cannot run until selection plus ALL150test prediction files frozen with hashes. Testlabels never input to training, checkpointselection or runtime.",
+  "mechanisms": "Exact subset labels and pure scoreMobius3/4/5 effects use same definitions and.005threshold. Report raw profilecounts AND independent sessions.",
+  "limits": "Basecheckpoint training provenance unverified. Fixed candidatebank/rawsingle-stagePDMS notclosedloop. Secondary comparisons and mechanisms exploratory, no primary reselection.",
+  "failure_policy": "Keep all failed/missing scenes; no hidden substitutions or reduced sample. Resume stage checkpoints across Slurm allocations."
+}

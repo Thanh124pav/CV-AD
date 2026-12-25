@@ -1,0 +1,227 @@
+{
+  "scope": "Exploratory score-additive null s0+sum(si-si0) using measured isolated edits. This controls apparent accuracy synergy caused solely by nonlinear ranking/pair-accuracy, without assuming a semantic interaction. Oracle choices still use GT. Common243ternary onallscenes;full3125 on48dense.",
+  "groups": {
+    "train": {
+      "eligible_scenes": 83,
+      "rescue_scenes": 1,
+      "nonadditive_rescue_scenes": 1,
+      "actual_oracle_gain": {
+        "mean": 0.04360043226782973,
+        "ci95": [
+          0.031291180721548344,
+          0.05778107909413318
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "actual_gain_at_additive_oracle_choice": {
+        "mean": 0.036913632130750156,
+        "ci95": [
+          0.025907662876803118,
+          0.049503366738323465
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "additive_oracle_gain": {
+        "mean": 0.05823489424710405,
+        "ci95": [
+          0.041689940170630616,
+          0.07740735826479667
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "mean_actual_minus_additive": {
+        "mean": -0.0013199364326057091,
+        "ci95": [
+          -0.003749489203354448,
+          0.0009103573837618437
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "mean_abs_accuracy_difference": {
+        "mean": 0.011012808037120366,
+        "ci95": [
+          0.008507000563974312,
+          0.013921560180834647
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "nonadditive_helps_fraction": {
+        "mean": 0.21473250806282368,
+        "ci95": [
+          0.17340686685778423,
+          0.25900065004977946
+        ],
+        "scenes": 83,
+        "logs": 30
+      },
+      "nonadditive_hurts_fraction": {
+        "mean": 0.2350258213800813,
+        "ci95": [
+          0.1889035490076195,
+          0.2813437794831763
+        ],
+        "scenes": 83,
+        "logs": 30
+      }
+    },
+    "val": {
+      "eligible_scenes": 52,
+      "rescue_scenes": 0,
+      "nonadditive_rescue_scenes": 0,
+      "actual_oracle_gain": {
+        "mean": 0.05219333884574737,
+        "ci95": [
+          0.040634226114279956,
+          0.06408268165259756
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "actual_gain_at_additive_oracle_choice": {
+        "mean": 0.05224784516953481,
+        "ci95": [
+          0.03668864714215952,
+          0.07131752551991487
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "additive_oracle_gain": {
+        "mean": 0.08147192761350622,
+        "ci95": [
+          0.05588058506304312,
+          0.11030972289442223
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "mean_actual_minus_additive": {
+        "mean": 0.0001837824777270124,
+        "ci95": [
+          -0.0022601804264454307,
+          0.002485880258170285
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "mean_abs_accuracy_difference": {
+        "mean": 0.011854986851482273,
+        "ci95": [
+          0.008849990426423412,
+          0.015141385104334298
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "nonadditive_helps_fraction": {
+        "mean": 0.24275022047362518,
+        "ci95": [
+          0.18331849049880847,
+          0.30082805509628474
+        ],
+        "scenes": 52,
+        "logs": 20
+      },
+      "nonadditive_hurts_fraction": {
+        "mean": 0.23747615808471656,
+        "ci95": [
+          0.19192235060989157,
+          0.28652482614201924
+        ],
+        "scenes": 52,
+        "logs": 20
+      }
+    },
+    "test": {
+      "eligible_scenes": 140,
+      "rescue_scenes": 7,
+      "nonadditive_rescue_scenes": 7,
+      "actual_oracle_gain": {
+        "mean": 0.05241196979925428,
+        "ci95": [
+          0.04087475815485023,
+          0.06481922714681526
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "actual_gain_at_additive_oracle_choice": {
+        "mean": 0.046169517743163836,
+        "ci95": [
+          0.03548300756216328,
+          0.0578578397583682
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "additive_oracle_gain": {
+        "mean": 0.07079396331126726,
+        "ci95": [
+          0.055527690899374454,
+          0.08736378194395444
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "mean_actual_minus_additive": {
+        "mean": 0.0014132183522164838,
+        "ci95": [
+          -0.00010098152021118736,
+          0.0029908113584252356
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "mean_abs_accuracy_difference": {
+        "mean": 0.010381029581511313,
+        "ci95": [
+          0.008455293148487949,
+          0.012556845129897496
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "nonadditive_helps_fraction": {
+        "mean": 0.23653604438575998,
+        "ci95": [
+          0.20600556282636642,
+          0.26640693245868174
+        ],
+        "scenes": 140,
+        "logs": 50
+      },
+      "nonadditive_hurts_fraction": {
+        "mean": 0.1990880192727642,
+        "ci95": [
+          0.17385980622687375,
+          0.22358254069172123
+        ],
+        "scenes": 140,
+        "logs": 50
+      }
+    }
+  },
+  "development_nonadditive_rescue_examples": [
+    {
+      "token": "1169dfe32c9158c2",
+      "log": "2021.06.14.14.25.15_veh-26_03871_03953",
+      "split": "train",
+      "feature_a": 1,
+      "feature_b": 4,
+      "level_a": -1.0,
+      "level_b": -1.0,
+      "actual_gain": 0.03498079901555168,
+      "additive_gain": -0.01885621539049076,
+      "nonadditive_gain": 0.05383701440604244,
+      "score_residual_response": 0.07623916864395142,
+      "rescue": true,
+      "nonadditive_rescue": true,
+      "safe": true
+    }
+  ]
+}

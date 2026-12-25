@@ -1,0 +1,8 @@
+{
+  "multipatch_cnn.py": "08ac839419bfffcd88e89bc20ce15ddf90db2ccace2813e8d411edc04f2f9868",
+  "multipatch_images.py": "67844b9d381817a0ce7f2c171cf295f62d6a95104fc4d44063f5b2b74eb29ee6",
+  "multipatch_labels.py": "0f212a36321e1e409a99f1a8e93db0727123b0764dfab2324e02381c06bf43e4",
+  "multipatch_pure_order.py": "fa8613e6da90b7fca7ca00d40d39dbb8d0de40583c2548795455a65ea9e820ff",
+  "multipatch_rank.py": "567bea8952b84b77a51d1bbc917698416887f8a9a3b75a0704621d193a414304",
+  "multipatch_visualize.py": "23e59f5ddecb5bac52e2bcd3e8da5cdeae9b8ec21ba4c8ceeba049e1ae3fe33c"
+}

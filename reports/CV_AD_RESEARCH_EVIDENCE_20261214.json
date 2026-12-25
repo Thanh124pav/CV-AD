@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "source_sha256": {
+    "/home/thanhpv/CV-AD-A-patch-classifiers/DIRECT_SCORER_RESULTS.json": "9a141d1b52658b46fad55bbd82a57fc78d26192f499ffbfd63055edbac99ff6f",
+    "/home/thanhpv/cv_ad_sensitivity_20261213/analysis/RESULTS_8192.json": "fbf53173838a1ae48c8c61e953c2c316382c722cf56213671dcd8374103f68ac",
+    "/home/thanhpv/CV-AD-A-dataset/LATEST.json": "762a70b1f648f537d91a1978541a75df187531e7c4aef81a1f2e2c177ae19a18"
+  },
+  "paired_bootstrap": {
+    "unit": "recording_session",
+    "samples": 5000,
+    "seed": 314,
+    "scenes": 194,
+    "sessions": 39,
+    "contrasts": [
+      {
+        "a": "xgb5_calibrated",
+        "b": "paired_threeclass_ridge_calibrated",
+        "quality_delta_pp": 0.9904263454684724,
+        "ci95_pp": [
+          0.1689972902774711,
+          1.954394551862755
+        ]
+      },
+      {
+        "a": "extra_trees5_calibrated",
+        "b": "geometry_xgb5_calibrated",
+        "quality_delta_pp": -0.0702856898660628,
+        "ci95_pp": [
+          -0.49724574010708733,
+          0.3389541130812033
+        ]
+      }
+    ]
+  }
+}

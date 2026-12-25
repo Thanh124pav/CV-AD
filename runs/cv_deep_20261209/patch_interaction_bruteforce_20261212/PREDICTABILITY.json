@@ -1,0 +1,71 @@
+{
+  "scope": "Exploratory diagnostics only. 5fold train-log CV; train-fit models applied to validation and already-openedtest (descriptive). Features exclude oracle and future. Regression predicts pair accuracy gain, not new deployableprimary. Weighted equally perlog and per scene within log. No hyperparameter tuning. Greater than0 explained error vs zero means improvement in gain prediction.",
+  "results": {
+    "levels_only": {
+      "train": {
+        "variance_explained_vs_zero": -0.013406441820627224,
+        "weighted_rmse": 0.03374348291886949,
+        "rows": 5120,
+        "logs": 30
+      },
+      "val": {
+        "variance_explained_vs_zero": -0.001170385493854731,
+        "weighted_rmse": 0.042772149148400475,
+        "rows": 2920,
+        "logs": 20
+      },
+      "test": {
+        "variance_explained_vs_zero": 0.0019303274444177898,
+        "weighted_rmse": 0.037189806800957965,
+        "rows": 8240,
+        "logs": 50
+      }
+    },
+    "levels_and_cv": {
+      "train": {
+        "variance_explained_vs_zero": -0.008809812881307888,
+        "weighted_rmse": 0.03366686876524226,
+        "rows": 5120,
+        "logs": 30
+      },
+      "val": {
+        "variance_explained_vs_zero": 0.013664487348006626,
+        "weighted_rmse": 0.04245407767777903,
+        "rows": 2920,
+        "logs": 20
+      },
+      "test": {
+        "variance_explained_vs_zero": -0.008876609186156958,
+        "weighted_rmse": 0.037390607305455646,
+        "rows": 8240,
+        "logs": 50
+      }
+    },
+    "levels_cv_and_response": {
+      "train": {
+        "variance_explained_vs_zero": 0.017458608363856265,
+        "weighted_rmse": 0.03322565142953705,
+        "rows": 5120,
+        "logs": 30
+      },
+      "val": {
+        "variance_explained_vs_zero": 0.13124154949985,
+        "weighted_rmse": 0.03984341878471116,
+        "rows": 2920,
+        "logs": 20
+      },
+      "test": {
+        "variance_explained_vs_zero": 0.12030792720890449,
+        "weighted_rmse": 0.03491474156557588,
+        "rows": 8240,
+        "logs": 50
+      }
+    }
+  },
+  "feature_groups": {
+    "levels_only": 7,
+    "cv": 9,
+    "current_score_and_risk_response": 12
+  },
+  "train_tree": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/patch_interaction_bruteforce_20261212/EXPLORATORY_TREE.txt"
+}

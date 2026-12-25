@@ -1,0 +1,4 @@
+{
+  "parent": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/independent_logs_20261213/PRECOMMIT.json",
+  "scope": "Fresh session-disjoint expansion, primary labels andCNNdesign fixed before opening newtest. Threshold.005, same label definitions as previous study."
+}

@@ -1,0 +1,7 @@
+{
+  "scenes": 300,
+  "patches": "5x6x56x56 currentRGBcrop+112context downsampled",
+  "global_images": "4x3x56x96",
+  "geometry": "camera_onehot+normalizedcenter",
+  "future_or_oracle_inputs": false
+}

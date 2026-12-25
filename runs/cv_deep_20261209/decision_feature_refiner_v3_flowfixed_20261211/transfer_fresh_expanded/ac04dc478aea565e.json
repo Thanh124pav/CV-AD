@@ -1,0 +1,32 @@
+{
+  "token": "ac04dc478aea565e",
+  "log": "2021.10.11.08.31.07_veh-50_00282_00680",
+  "map_location": "sg-one-north",
+  "cohort": "fresh_expanded",
+  "labelled": 201,
+  "detections": 19,
+  "klt_valid": 15,
+  "klt_attempted": 19,
+  "dt": 0.499911,
+  "edited_patches": 252,
+  "sharpen_patches": 251,
+  "blur_patches": 1,
+  "clean": {
+    "quality": 0.34350282485875705,
+    "native": 0.423380142892338,
+    "regret": 0.17285458393493958,
+    "zero": 0.0
+  },
+  "utility": {
+    "quality": 0.3389830508474576,
+    "native": 0.4189455530918946,
+    "regret": 0.17285458393493958,
+    "zero": 0.0
+  },
+  "shuffled": {
+    "quality": 0.3389830508474576,
+    "native": 0.4079822616407982,
+    "regret": 0.17285458393493958,
+    "zero": 0.0
+  }
+}

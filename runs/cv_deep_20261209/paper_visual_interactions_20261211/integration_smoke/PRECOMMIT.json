@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "locked_utc": "2026-12-11T10:11:34Z",
+  "study": "Current-image feature interactions in frozen trajectory scorers",
+  "dataset": {
+    "new_logs": 100,
+    "scenes": 300,
+    "train_logs": 30,
+    "validation_logs": 20,
+    "official_navtest_logs": 50,
+    "scenes_per_log": 3,
+    "cities": [
+      "LasVegas",
+      "Boston",
+      "Singapore",
+      "Pittsburgh"
+    ],
+    "prior_study_logs_excluded": true,
+    "current_state_selection": "map-balanced logs; current speed/actor-count/time separation; no intervention outcomes",
+    "test_status": "official navtest filter; source-checkpoint pretraining split provenance must be independently verified before claiming model-training disjointness"
+  },
+  "position_coverage": {
+    "full56_every_scene": 1008,
+    "probe_visibilities": [
+      -0.5,
+      0.5
+    ],
+    "full28_on48_scenes": 3936,
+    "full14_on6_scenes": 15744,
+    "selector": "top5 from measured56px response, disjoint windows, no oracle",
+    "scale_ablation": [
+      14,
+      28,
+      56
+    ]
+  },
+  "combinations": {
+    "levels": [
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1
+    ],
+    "sign": "negative blur, positive unsharp mask;0 original",
+    "all_ternary_combinations": 243,
+    "orthogonal_array": {
+      "rows": 125,
+      "strength": 3,
+      "construction": "GF5: profile[t]=level[(a+t*b+t^2*c) mod5], a,b,c inGF5"
+    },
+    "unique_common": 355,
+    "full5power5": 3125,
+    "full_dense_scenes": 48,
+    "dense_split": {
+      "train": 16,
+      "validation": 8,
+      "test": 24
+    },
+    "random_location_control": true
+  },
+  "method": {
+    "primary": "validation-selected scene-conditional HGB selector of measured355 profile scores",
+    "targets": [
+      "delta validOOC pair accuracy",
+      "delta regret",
+      "delta native pair accuracy"
+    ],
+    "inference_features": "current image appearance/edge statistics,ego,measured local potential,profile visibility andpair-products,scorer score/head response summaries; no future/oracle",
+    "train_seeds": [
+      11,
+      23,
+      47
+    ],
+    "hyperparameters": {
+      "max_leaf_nodes": [
+        7,
+        15
+      ],
+      "l2": [
+        1,
+        10
+      ],
+      "iterations": 200,
+      "learning_rate": 0.05,
+      "visibility_selection_tau": [
+        0,
+        0.005,
+        0.01,
+        0.02
+      ],
+      "predicted_regret_limit": [
+        0,
+        0.005
+      ]
+    },
+    "validation_gate": "positive quality delta, nonworse regret, native loss<=1pp; else identity",
+    "comparators": [
+      "original",
+      "fixed validation-only profile",
+      "random profile",
+      "critical-mask score ensemble",
+      "random-mask score ensemble"
+    ],
+    "compute_budget": "Report localization+profile costs; adaptive and ensembles query355profiles, not real-time claim"
+  },
+  "primary_endpoint": {
+    "metric": "scene-mean pair accuracy among oracle-fully-valid OOC candidates with unequal oracle PDMS",
+    "comparison": "adaptive minus original on150 scenes50officialnavtest logs",
+    "confidence": "5000 paired bootstrap resamples over logs; seed314",
+    "gain_gate": {
+      "mean_quality_delta_min": 0.005,
+      "quality_CI95_lower_min": 0.0,
+      "regret_CI95_upper_max": 0.005,
+      "native_accuracy_CI95_lower_min": -0.01,
+      "zero_rate_CI95_upper_max": 0.005
+    }
+  },
+  "mechanism_analysis": [
+    "full-factorial functional ANOVA interaction-order variance on48 dense scenes",
+    "per-scene5x5 score-effect correlation and conditional sign reversals",
+    "effective effect dimension; do not infer entire model representation collapse",
+    "global localization coverage and14/28/56 scale effects",
+    "NOC/DAC/DDC probability and logit diagnostics; intensity mean/edge/bilateral pilot controls"
+  ],
+  "downstream": {
+    "cem_scenes": 24,
+    "methods": [
+      "original",
+      "adaptive",
+      "random_profile"
+    ],
+    "seeds": [
+      2,
+      3,
+      5
+    ],
+    "optimizer": "unchanged5generations64samples8elites comfort.05",
+    "metric": "official raw single-stage PDMS, not EPDMS or closed-loop"
+  },
+  "secondary_scorer": {
+    "model": "GTRS-Aug",
+    "subset": "24 preselected officialtest dense scenes",
+    "test": "Transfer same image-space interventions and fixed common candidates; report model-specific preprocessing; not universal scorer claim"
+  },
+  "outcome_opening": "No test oracle calculation before selection.json and all150test prediction files frozen with SHA256. All subgroup/ceiling analyses are retrospective. Do not replace primary after results.",
+  "failure_policy": "Report null/negative outcomes and missing strata, retain checkpoints, do not silently reduce sample size or omit failed scenes."
+}

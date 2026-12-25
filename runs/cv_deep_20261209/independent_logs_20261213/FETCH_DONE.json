@@ -1,0 +1,735 @@
+{
+  "scenes": 900,
+  "logs": 300,
+  "missing": [],
+  "shards": [
+    {
+      "shard": "openscene_sensor_trainval_7",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_2",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_174",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_171",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_15",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_124",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_58",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_68",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_93",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_44",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_189",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_85",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_26",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_47",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_12",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_10",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_134",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_168",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_31",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_0",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_5",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_4",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_23",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_79",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_104",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_16",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_64",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_49",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_178",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_45",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_141",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_38",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_18",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_136",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_4",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_161",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_90",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_187",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_54",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_3",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_63",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_195",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_165",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_6",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_107",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_197",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_41",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_97",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_61",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_194",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_70",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_170",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_98",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_35",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_3",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_176",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_149",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_129",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_125",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_130",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_139",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_166",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_69",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_21",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_147",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_55",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_28",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_42",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_105",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_36",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_62",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_120",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_11",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_51",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_180",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_112",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_65",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_73",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_145",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_184",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_88",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_167",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_11",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_157",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_121",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_119",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_29",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_118",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_91",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_198",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_22",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_96",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_59",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_114",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_100",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_5",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_115",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_116",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_185",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_52",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_133",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_154",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_153",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_188",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_50",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_172",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_156",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_193",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_123",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_6",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_40",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_25",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_113",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_23",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_177",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_108",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_148",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_138",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_13",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_8",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_150",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_48",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_7",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_71",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_72",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_132",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_179",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_109",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_173",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_95",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_127",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_182",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_191",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_39",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_53",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_164",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_128",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_9",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_101",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_66",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_102",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_111",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_159",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_86",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_126",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_83",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_151",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_137",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_81",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_84",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_106",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_143",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_192",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_67",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_94",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_142",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_158",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_20",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_122",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_24",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_135",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_22",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_27",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_19",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_110",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_152",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_15",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_87",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_29",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_103",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_17",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_199",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_78",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_183",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_30",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_131",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_33",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_27",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_175",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_test_9",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_74",
+      "ready": true
+    },
+    {
+      "shard": "openscene_sensor_trainval_160",
+      "ready": true
+    }
+  ]
+}

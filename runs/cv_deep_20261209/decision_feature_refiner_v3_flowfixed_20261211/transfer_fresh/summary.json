@@ -1,0 +1,50 @@
+{
+  "cohort": "fresh",
+  "summary": {
+    "all": {
+      "scenes": 6,
+      "logs": 2,
+      "clean": {
+        "quality": 0.6876087332982407,
+        "native": 0.6505841565279086,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      },
+      "utility": {
+        "quality": 0.6894846784063966,
+        "native": 0.6522694003442202,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      },
+      "shuffled": {
+        "quality": 0.686049760340785,
+        "native": 0.6494294212180861,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      }
+    },
+    "us-nv-las-vegas-strip": {
+      "scenes": 6,
+      "logs": 2,
+      "clean": {
+        "quality": 0.6876087332982407,
+        "native": 0.6505841565279086,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      },
+      "utility": {
+        "quality": 0.6894846784063966,
+        "native": 0.6522694003442202,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      },
+      "shuffled": {
+        "quality": 0.686049760340785,
+        "native": 0.6494294212180861,
+        "regret": 0.027859198813339665,
+        "zero": 0.0
+      }
+    }
+  },
+  "scope": "Frozen V3 checkpoint/strength; disjoint navtrain logs, 201 labelled trajectory subset; offline fixed bank only."
+}

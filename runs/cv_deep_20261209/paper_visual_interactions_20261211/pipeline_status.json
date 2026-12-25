@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-11T16:00:31Z",
+  "slurm_job": "69963",
+  "process_status": {
+    "fetch": 0,
+    "gpu": 0,
+    "oracle_trainval": 0,
+    "policy": 0,
+    "oracle_test": null,
+    "cv_controls": 0,
+    "cem_gpu": 0,
+    "cem_oracles": null,
+    "gtrs": 0
+  },
+  "complete_scenes": 300,
+  "trainval_oracles": 150,
+  "test_predictions": 150,
+  "test_oracles": 147
+}

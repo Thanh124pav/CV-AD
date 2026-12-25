@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "Three copied previousTRAIN logs only; no freshtest oracle opened.",
+  "checks": [
+    "fresh-root metrics and additive null",
+    "multi-patch labels dynamic count3",
+    "current image input cache",
+    "train/predict imagepath pixel equality",
+    "six-headCNNtrain checkpoint reload",
+    "identity exactzero and finiteallprofiles"
+  ],
+  "selected_epoch": 1
+}

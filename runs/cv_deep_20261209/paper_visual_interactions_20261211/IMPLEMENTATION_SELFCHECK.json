@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "355 unique profiles and ternary inclusion",
+    "125row strength3 orthogonal array",
+    "complete pixel coverage56/28/14",
+    "ANOVA exact additive/pairwise recovery",
+    "100new logs with disjoint30/20/50roles",
+    "inference feature shape/finite/identity"
+  ],
+  "completed_feature_cases": 2
+}

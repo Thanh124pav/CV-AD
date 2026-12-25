@@ -1,0 +1,351 @@
+{
+  "created_utc": "2026-12-11T08:51:00Z",
+  "scenes": [
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "013e20b576b25d55",
+      "log": "2021.06.09.14.50.36_veh-26_01782_02044",
+      "index": 332,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.09.14.50.36_veh-26_01782_02044/CAM_F0/f041dd50a79356d2.jpg",
+        "CAM_B0": "2021.06.09.14.50.36_veh-26_01782_02044/CAM_B0/00120493871a551f.jpg",
+        "CAM_L0": "2021.06.09.14.50.36_veh-26_01782_02044/CAM_L0/3df5aa89891757d2.jpg",
+        "CAM_R0": "2021.06.09.14.50.36_veh-26_01782_02044/CAM_R0/0912b80d2bc95e0a.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "3283779184b85c5c",
+      "log": "2021.06.09.17.37.09_veh-12_04489_04816",
+      "index": 185,
+      "images": {
+        "CAM_F0": "2021.06.09.17.37.09_veh-12_04489_04816/CAM_F0/852b5e58e3c35e05.jpg",
+        "CAM_B0": "2021.06.09.17.37.09_veh-12_04489_04816/CAM_B0/efb8c8c6083d59b4.jpg",
+        "CAM_L0": "2021.06.09.17.37.09_veh-12_04489_04816/CAM_L0/51a5cab5acd8502c.jpg",
+        "CAM_R0": "2021.06.09.17.37.09_veh-12_04489_04816/CAM_R0/25be2b712b4d56ba.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "3afb3fe41b9552b6",
+      "log": "2021.06.14.13.27.42_veh-35_02283_02603",
+      "index": 25,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.13.27.42_veh-35_02283_02603/CAM_F0/79270cac2319535d.jpg",
+        "CAM_B0": "2021.06.14.13.27.42_veh-35_02283_02603/CAM_B0/ad0b6c88799654f3.jpg",
+        "CAM_L0": "2021.06.14.13.27.42_veh-35_02283_02603/CAM_L0/cb27cb9172c75b5a.jpg",
+        "CAM_R0": "2021.06.14.13.27.42_veh-35_02283_02603/CAM_R0/e69ea4584bc25bd6.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh",
+      "token": "1b111e554db25a91",
+      "log": "2021.06.14.14.25.15_veh-26_04542_04617",
+      "index": 108,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_F0/3b96094e7db55a6e.jpg",
+        "CAM_B0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_B0/d810450d0d34533a.jpg",
+        "CAM_L0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_L0/174e93e3d763583b.jpg",
+        "CAM_R0": "2021.06.14.14.25.15_veh-26_04542_04617/CAM_R0/4d7297502e1e578b.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "5175b2fb78b652e9",
+      "log": "2021.06.14.16.32.09_veh-35_00283_00357",
+      "index": 37,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.16.32.09_veh-35_00283_00357/CAM_F0/2db9b04666855c94.jpg",
+        "CAM_B0": "2021.06.14.16.32.09_veh-35_00283_00357/CAM_B0/cd0d1b630254574c.jpg",
+        "CAM_L0": "2021.06.14.16.32.09_veh-35_00283_00357/CAM_L0/5e604d9fdb9f5b29.jpg",
+        "CAM_R0": "2021.06.14.16.32.09_veh-35_00283_00357/CAM_R0/43a24713c9ad5ee9.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "0a88caafd9665083",
+      "log": "2021.06.14.16.48.02_veh-12_04783_04967",
+      "index": 85,
+      "images": {
+        "CAM_F0": "2021.06.14.16.48.02_veh-12_04783_04967/CAM_F0/cd22fed475e852c3.jpg",
+        "CAM_B0": "2021.06.14.16.48.02_veh-12_04783_04967/CAM_B0/ba51900c03855e5a.jpg",
+        "CAM_L0": "2021.06.14.16.48.02_veh-12_04783_04967/CAM_L0/f57a66471a2f5505.jpg",
+        "CAM_R0": "2021.06.14.16.48.02_veh-12_04783_04967/CAM_R0/823f0d3648a0561c.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "1137b83d8d195a88",
+      "log": "2021.06.14.18.42.45_veh-12_03913_04017",
+      "index": 15,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.06.14.18.42.45_veh-12_03913_04017/CAM_F0/1c353e9c82d65744.jpg",
+        "CAM_B0": "2021.06.14.18.42.45_veh-12_03913_04017/CAM_B0/d8a6ac116f4f5fc9.jpg",
+        "CAM_L0": "2021.06.14.18.42.45_veh-12_03913_04017/CAM_L0/8d0c5cc011d45643.jpg",
+        "CAM_R0": "2021.06.14.18.42.45_veh-12_03913_04017/CAM_R0/6c8350e628645bb1.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "0565bac5d82f5de6",
+      "log": "2021.07.09.01.37.16_veh-26_01726_01793",
+      "index": 53,
+      "images": {
+        "CAM_F0": "2021.07.09.01.37.16_veh-26_01726_01793/CAM_F0/4cf9a7733b2856e9.jpg",
+        "CAM_B0": "2021.07.09.01.37.16_veh-26_01726_01793/CAM_B0/687a5742dbcc5a02.jpg",
+        "CAM_L0": "2021.07.09.01.37.16_veh-26_01726_01793/CAM_L0/d128762a530f5414.jpg",
+        "CAM_R0": "2021.07.09.01.37.16_veh-26_01726_01793/CAM_R0/c24667498c535ab4.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": null,
+      "token": "170f111d8a0550b9",
+      "log": "2021.07.09.02.42.50_veh-35_00038_02629",
+      "index": 393,
+      "images": {
+        "CAM_F0": "2021.07.09.02.42.50_veh-35_00038_02629/CAM_F0/d4a744454b5952ff.jpg",
+        "CAM_B0": "2021.07.09.02.42.50_veh-35_00038_02629/CAM_B0/cb89a4ea91745969.jpg",
+        "CAM_L0": "2021.07.09.02.42.50_veh-35_00038_02629/CAM_L0/2a60f7d769ef5de1.jpg",
+        "CAM_R0": "2021.07.09.02.42.50_veh-35_00038_02629/CAM_R0/090f6c637ed65110.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "0ec692db819d5b58",
+      "log": "2021.07.09.15.53.28_veh-38_03528_04262",
+      "index": 48,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.07.09.15.53.28_veh-38_03528_04262/CAM_F0/9ebd8b30955e580a.jpg",
+        "CAM_B0": "2021.07.09.15.53.28_veh-38_03528_04262/CAM_B0/688839e2915f5d2c.jpg",
+        "CAM_L0": "2021.07.09.15.53.28_veh-38_03528_04262/CAM_L0/b6bf5aa4e0035b98.jpg",
+        "CAM_R0": "2021.07.09.15.53.28_veh-38_03528_04262/CAM_R0/6b54f059dcbe5c5a.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh",
+      "token": "41a15b7c8b155407",
+      "log": "2021.07.09.16.12.19_veh-26_04434_04498",
+      "index": 3,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_F0/83e7cf0ddd7c5e72.jpg",
+        "CAM_B0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_B0/cad16d0650b05305.jpg",
+        "CAM_L0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_L0/fa0ea73221e55e64.jpg",
+        "CAM_R0": "2021.07.09.16.12.19_veh-26_04434_04498/CAM_R0/9c783b0091ab5a9b.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "02c1d4b02a81552d",
+      "log": "2021.07.09.17.06.37_veh-35_02609_05015",
+      "index": 680,
+      "images": {
+        "CAM_F0": "2021.07.09.17.06.37_veh-35_02609_05015/CAM_F0/db2410582ae55074.jpg",
+        "CAM_B0": "2021.07.09.17.06.37_veh-35_02609_05015/CAM_B0/61d419fcd7ac5462.jpg",
+        "CAM_L0": "2021.07.09.17.06.37_veh-35_02609_05015/CAM_L0/f355c201586757c0.jpg",
+        "CAM_R0": "2021.07.09.17.06.37_veh-35_02609_05015/CAM_R0/bcf74a7df593555c.jpg"
+      },
+      "split": "val"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "388c820938345149",
+      "log": "2021.08.17.13.15.12_veh-45_02304_02650",
+      "index": 259,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.08.17.13.15.12_veh-45_02304_02650/CAM_F0/aece9e0d8ea95c17.jpg",
+        "CAM_B0": "2021.08.17.13.15.12_veh-45_02304_02650/CAM_B0/e7a22cdeb41551c8.jpg",
+        "CAM_L0": "2021.08.17.13.15.12_veh-45_02304_02650/CAM_L0/39d23d1268a55d1b.jpg",
+        "CAM_R0": "2021.08.17.13.15.12_veh-45_02304_02650/CAM_R0/db9deba0ff5d5a2e.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "10de7b2544d459e3",
+      "log": "2021.08.17.17.17.01_veh-45_02098_02251",
+      "index": 28,
+      "images": {
+        "CAM_F0": "2021.08.17.17.17.01_veh-45_02098_02251/CAM_F0/994badc8eb5f5f13.jpg",
+        "CAM_B0": "2021.08.17.17.17.01_veh-45_02098_02251/CAM_B0/5c265ecf8d3a5508.jpg",
+        "CAM_L0": "2021.08.17.17.17.01_veh-45_02098_02251/CAM_L0/7c06f7e863795a57.jpg",
+        "CAM_R0": "2021.08.17.17.17.01_veh-45_02098_02251/CAM_R0/7c6cb3a1177e535b.jpg"
+      },
+      "split": "val"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "0e2d34f1ce3951f0",
+      "log": "2021.08.24.14.35.46_veh-45_00011_00162",
+      "index": 127,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.08.24.14.35.46_veh-45_00011_00162/CAM_F0/65fbb483582f5944.jpg",
+        "CAM_B0": "2021.08.24.14.35.46_veh-45_00011_00162/CAM_B0/a187139bc2bf5185.jpg",
+        "CAM_L0": "2021.08.24.14.35.46_veh-45_00011_00162/CAM_L0/e77b35691d6d503c.jpg",
+        "CAM_R0": "2021.08.24.14.35.46_veh-45_00011_00162/CAM_R0/fbdc099629f85b36.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "22405712d93f5549",
+      "log": "2021.08.24.17.01.06_veh-45_00228_00689",
+      "index": 164,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.08.24.17.01.06_veh-45_00228_00689/CAM_F0/27a308ce505758a0.jpg",
+        "CAM_B0": "2021.08.24.17.01.06_veh-45_00228_00689/CAM_B0/59f9177880d45feb.jpg",
+        "CAM_L0": "2021.08.24.17.01.06_veh-45_00228_00689/CAM_L0/eedb416296aa5522.jpg",
+        "CAM_R0": "2021.08.24.17.01.06_veh-45_00228_00689/CAM_R0/81a1226e0038507c.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "23661fe289fc551f",
+      "log": "2021.08.31.13.27.52_veh-40_00688_00750",
+      "index": 54,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.08.31.13.27.52_veh-40_00688_00750/CAM_F0/254b5570bfe7521b.jpg",
+        "CAM_B0": "2021.08.31.13.27.52_veh-40_00688_00750/CAM_B0/8fd9e978d5b751b4.jpg",
+        "CAM_L0": "2021.08.31.13.27.52_veh-40_00688_00750/CAM_L0/c603269ee2ff585e.jpg",
+        "CAM_R0": "2021.08.31.13.27.52_veh-40_00688_00750/CAM_R0/cd094ba5f6d854cb.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "0267e41d96fb5cf7",
+      "log": "2021.08.31.14.01.15_veh-40_00573_00681",
+      "index": 11,
+      "images": {
+        "CAM_F0": "2021.08.31.14.01.15_veh-40_00573_00681/CAM_F0/047d9df6108a5b4c.jpg",
+        "CAM_B0": "2021.08.31.14.01.15_veh-40_00573_00681/CAM_B0/041ba943db375cd8.jpg",
+        "CAM_L0": "2021.08.31.14.01.15_veh-40_00573_00681/CAM_L0/f724f95f288e5a61.jpg",
+        "CAM_R0": "2021.08.31.14.01.15_veh-40_00573_00681/CAM_R0/26a3153a9c21521a.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": null,
+      "token": "0192a00baa115adc",
+      "log": "2021.09.15.12.32.43_veh-28_01070_01157",
+      "index": 125,
+      "images": {
+        "CAM_F0": "2021.09.15.12.32.43_veh-28_01070_01157/CAM_F0/cd3312bcbeaa5ee8.jpg",
+        "CAM_B0": "2021.09.15.12.32.43_veh-28_01070_01157/CAM_B0/9af52da29a465c63.jpg",
+        "CAM_L0": "2021.09.15.12.32.43_veh-28_01070_01157/CAM_L0/7feb8724b1f159bc.jpg",
+        "CAM_R0": "2021.09.15.12.32.43_veh-28_01070_01157/CAM_R0/45201f073d555bdf.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "2680ee04aa625964",
+      "log": "2021.09.15.12.32.43_veh-28_01513_01697",
+      "index": 76,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.09.15.12.32.43_veh-28_01513_01697/CAM_F0/5dd0007587ad5f12.jpg",
+        "CAM_B0": "2021.09.15.12.32.43_veh-28_01513_01697/CAM_B0/dff49eea165c525e.jpg",
+        "CAM_L0": "2021.09.15.12.32.43_veh-28_01513_01697/CAM_L0/0d411241d5e75052.jpg",
+        "CAM_R0": "2021.09.15.12.32.43_veh-28_01513_01697/CAM_R0/58f336d43eec5ab5.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "43af70948bce5723",
+      "log": "2021.10.01.17.52.06_veh-28_01034_01107",
+      "index": 15,
+      "images": {
+        "CAM_F0": "2021.10.01.17.52.06_veh-28_01034_01107/CAM_F0/6938f7affaef5a8f.jpg",
+        "CAM_B0": "2021.10.01.17.52.06_veh-28_01034_01107/CAM_B0/e025941b02b95a9f.jpg",
+        "CAM_L0": "2021.10.01.17.52.06_veh-28_01034_01107/CAM_L0/0d19d3799f845714.jpg",
+        "CAM_R0": "2021.10.01.17.52.06_veh-28_01034_01107/CAM_R0/d314ad484a0555c7.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": null,
+      "token": "06974ba63866500f",
+      "log": "2021.10.05.07.49.39_veh-52_00934_01406",
+      "index": 29,
+      "images": {
+        "CAM_F0": "2021.10.05.07.49.39_veh-52_00934_01406/CAM_F0/1c648278168858ae.jpg",
+        "CAM_B0": "2021.10.05.07.49.39_veh-52_00934_01406/CAM_B0/44d150c15abb5b9e.jpg",
+        "CAM_L0": "2021.10.05.07.49.39_veh-52_00934_01406/CAM_L0/415d5edb07f45a2b.jpg",
+        "CAM_R0": "2021.10.05.07.49.39_veh-52_00934_01406/CAM_R0/e75bff1049d95b04.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": null,
+      "token": "0fa72d39d0155295",
+      "log": "2021.10.06.17.08.46_veh-28_00498_00621",
+      "index": 82,
+      "images": {
+        "CAM_F0": "2021.10.06.17.08.46_veh-28_00498_00621/CAM_F0/9f671890853d54ff.jpg",
+        "CAM_B0": "2021.10.06.17.08.46_veh-28_00498_00621/CAM_B0/a4e13300778758f9.jpg",
+        "CAM_L0": "2021.10.06.17.08.46_veh-28_00498_00621/CAM_L0/3bdfd97470335833.jpg",
+        "CAM_R0": "2021.10.06.17.08.46_veh-28_00498_00621/CAM_R0/003386da57e65c4f.jpg"
+      },
+      "split": "train"
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "19b24f0f3b1e5d3d",
+      "log": "2021.10.06.17.43.07_veh-28_00508_00877",
+      "index": 472,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.10.06.17.43.07_veh-28_00508_00877/CAM_F0/547d7ceb9ae35772.jpg",
+        "CAM_B0": "2021.10.06.17.43.07_veh-28_00508_00877/CAM_B0/8d604be0449a5108.jpg",
+        "CAM_L0": "2021.10.06.17.43.07_veh-28_00508_00877/CAM_L0/c11095d5ef855416.jpg",
+        "CAM_R0": "2021.10.06.17.43.07_veh-28_00508_00877/CAM_R0/31a2fca2ee8f5e87.jpg"
+      }
+    },
+    {
+      "root": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/fresh_expanded",
+      "token": "2d75794cf4d1576a",
+      "log": "2021.10.11.08.31.07_veh-50_00282_00680",
+      "index": 63,
+      "split": "confirmation",
+      "images": {
+        "CAM_F0": "2021.10.11.08.31.07_veh-50_00282_00680/CAM_F0/848e7d9b77a2571f.jpg",
+        "CAM_B0": "2021.10.11.08.31.07_veh-50_00282_00680/CAM_B0/2d81fa6207785a7a.jpg",
+        "CAM_L0": "2021.10.11.08.31.07_veh-50_00282_00680/CAM_L0/f8da29595d115975.jpg",
+        "CAM_R0": "2021.10.11.08.31.07_veh-50_00282_00680/CAM_R0/e873e0198f2956c6.jpg"
+      }
+    },
+    {
+      "root": null,
+      "token": "28298d6d79425d6f",
+      "log": "2021.10.11.08.31.07_veh-50_02360_02684",
+      "index": 193,
+      "images": {
+        "CAM_F0": "2021.10.11.08.31.07_veh-50_02360_02684/CAM_F0/12152b625a3f5536.jpg",
+        "CAM_B0": "2021.10.11.08.31.07_veh-50_02360_02684/CAM_B0/4fb0213b36915dc0.jpg",
+        "CAM_L0": "2021.10.11.08.31.07_veh-50_02360_02684/CAM_L0/1098e96fc3825a9d.jpg",
+        "CAM_R0": "2021.10.11.08.31.07_veh-50_02360_02684/CAM_R0/2c4983dd74e35174.jpg"
+      },
+      "split": "test"
+    }
+  ],
+  "feature": "56x56 pixel local window (4x4 ViT14 tokens), 3px inward feather. This is a local image feature region, not a verified semantic object.56x56 area is41x smaller than old2x3 camera region.",
+  "search": "Gradient objectives: clean-winner vs geometrically-diverse runner; top-diverse mean weighted log risk; quality composite. Pool abs(gradient*(RGB-Gaussian3)) into56windows/28stride.16 candidates/objective;8Canny;24coverage;24random. Gradient only proposes candidates; actual CV interventions define rank.",
+  "discovery": "Each shortlisted window blur and sharpen at +/-0.5 sigma3. Potential = RMS centered score change on fixed up-to8 clean high-score trajectories separated ADE>=0.5m. Normalize by max(clean diverse score std,1e-3). Also record absolute score units.",
+  "selection": "Top5 actual potential subject to no overlapping rectangular supports; low5 and random5 controls. Top5 are among searched candidates, not exhaustive globally optimal pixel set. No oracle for selection.",
+  "dose": "Single-feature visibility +/-0.25,+/-1 sigma3; +/-0.5 sigma7;28x28centered-window +/-0.5 sigma3. Discovery +/-0.5 not independent validation.",
+  "factorial": "All32 subsets of top5 at blur0.5 and1.0; also random5 subsets blur0.5. Empty input and all preserved pixels exactly original. Disjoint support ensures pixel edits additive.",
+  "correlation": "Per-scene Pearson of centered score-effect vectors across fullfixedbank, plus diverse shortlist; label feature rankF1..F5 is within-scene not shared semantic identity. Exact Shapley margin/head attribution and pair interaction from32 subsets; score/head nonadditivity before sigmoid also measured.",
+  "fixed": "Frozen model, current images, fixed trajectories and ego; oracle read only later for retrospective analysis.26 reused independent logs, not fresh sealed holdout."
+}

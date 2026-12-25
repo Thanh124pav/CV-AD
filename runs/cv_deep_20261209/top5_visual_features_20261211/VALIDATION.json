@@ -1,0 +1,196 @@
+{
+  "passed": true,
+  "scenes": 26,
+  "forwards": 8580,
+  "checks": [
+    "exact no-op",
+    "fixed trajectory hash",
+    "finite scores/logits",
+    "nonoverlap top5",
+    "Shapley sums recover all5 effect"
+  ],
+  "per_scene": [
+    {
+      "token": "013e20b576b25d55",
+      "rows": 326,
+      "shapley_efficiency_error": 3.552713678800501e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "3283779184b85c5c",
+      "rows": 340,
+      "shapley_efficiency_error": 2.220446049250313e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "3afb3fe41b9552b6",
+      "rows": 342,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "1b111e554db25a91",
+      "rows": 332,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "5175b2fb78b652e9",
+      "rows": 336,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0a88caafd9665083",
+      "rows": 324,
+      "shapley_efficiency_error": 8.881784197001252e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "1137b83d8d195a88",
+      "rows": 342,
+      "shapley_efficiency_error": 4.440892098500626e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0565bac5d82f5de6",
+      "rows": 330,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "170f111d8a0550b9",
+      "rows": 326,
+      "shapley_efficiency_error": 2.220446049250313e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0ec692db819d5b58",
+      "rows": 334,
+      "shapley_efficiency_error": 8.881784197001252e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "41a15b7c8b155407",
+      "rows": 326,
+      "shapley_efficiency_error": 4.440892098500626e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "02c1d4b02a81552d",
+      "rows": 326,
+      "shapley_efficiency_error": 2.220446049250313e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "388c820938345149",
+      "rows": 326,
+      "shapley_efficiency_error": 8.881784197001252e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "10de7b2544d459e3",
+      "rows": 322,
+      "shapley_efficiency_error": 5.329070518200751e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0e2d34f1ce3951f0",
+      "rows": 328,
+      "shapley_efficiency_error": 7.105427357601002e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "22405712d93f5549",
+      "rows": 328,
+      "shapley_efficiency_error": 3.552713678800501e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "23661fe289fc551f",
+      "rows": 332,
+      "shapley_efficiency_error": 4.440892098500626e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0267e41d96fb5cf7",
+      "rows": 324,
+      "shapley_efficiency_error": 7.105427357601002e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0192a00baa115adc",
+      "rows": 320,
+      "shapley_efficiency_error": 3.552713678800501e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "2680ee04aa625964",
+      "rows": 320,
+      "shapley_efficiency_error": 1.4210854715202004e-14,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "43af70948bce5723",
+      "rows": 334,
+      "shapley_efficiency_error": 2.6645352591003757e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "06974ba63866500f",
+      "rows": 340,
+      "shapley_efficiency_error": 8.881784197001252e-16,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "0fa72d39d0155295",
+      "rows": 322,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "19b24f0f3b1e5d3d",
+      "rows": 324,
+      "shapley_efficiency_error": 1.7763568394002505e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "2d75794cf4d1576a",
+      "rows": 334,
+      "shapley_efficiency_error": 2.6645352591003757e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    },
+    {
+      "token": "28298d6d79425d6f",
+      "rows": 342,
+      "shapley_efficiency_error": 3.552713678800501e-15,
+      "noop_error": 0.0,
+      "nonoverlapping": true
+    }
+  ]
+}

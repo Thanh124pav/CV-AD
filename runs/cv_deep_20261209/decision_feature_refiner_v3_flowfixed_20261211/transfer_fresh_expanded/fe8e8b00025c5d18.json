@@ -1,0 +1,32 @@
+{
+  "token": "fe8e8b00025c5d18",
+  "log": "2021.08.31.13.27.52_veh-40_00688_00750",
+  "map_location": "us-ma-boston",
+  "cohort": "fresh_expanded",
+  "labelled": 201,
+  "detections": 47,
+  "klt_valid": 37,
+  "klt_attempted": 44,
+  "dt": 0.500065,
+  "edited_patches": 252,
+  "sharpen_patches": 249,
+  "blur_patches": 3,
+  "clean": {
+    "quality": 0.495906432748538,
+    "native": 0.2631967515688446,
+    "regret": 0.06407533473359905,
+    "zero": 0.0
+  },
+  "utility": {
+    "quality": 0.495906432748538,
+    "native": 0.2659037775316845,
+    "regret": 0.06407533473359905,
+    "zero": 0.0
+  },
+  "shuffled": {
+    "quality": 0.4953216374269006,
+    "native": 0.26208933185677374,
+    "regret": 0.06407533473359905,
+    "zero": 0.0
+  }
+}

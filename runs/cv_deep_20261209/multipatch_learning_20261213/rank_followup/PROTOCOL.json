@@ -1,0 +1,17 @@
+{
+  "scope": "Exploratory followup to documented MSE collapse; not independent test.",
+  "change": "add within-scene positive-vs-negative ranking loss .5weight; qualityhead weighted more; validation policy quality+guard selects checkpoints",
+  "epochs": 40,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "architectures": [
+    "dose_mlp",
+    "additive_cnn",
+    "joint_cnn_mlp"
+  ],
+  "predicted_guards": "q>.001 native>=-.01 regret<=.005 invalid<=.005",
+  "input_same_as_original_cnn": true
+}

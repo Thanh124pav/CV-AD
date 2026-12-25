@@ -1,0 +1,10 @@
+{
+  "scenes": 300,
+  "parity_checks": [
+    "synthetic_ties_and_partial_GT_parity",
+    "real_scene_parity_71a5ed77c5b55b3b",
+    "real_scene_parity_6f0dd906feaf5b5a",
+    "real_scene_parity_225d78ddf625510f"
+  ],
+  "device": "NVIDIA H100 80GB HBM3"
+}

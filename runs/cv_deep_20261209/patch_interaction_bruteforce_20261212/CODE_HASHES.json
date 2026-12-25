@@ -1,0 +1,8 @@
+{
+  "patch_interaction_bruteforce.py": "088e6f8c0cab4a9673d8f9d097b2d7b5890d9aa8573cf3aba741e72a0e797716",
+  "patch_interaction_fine.py": "b7440ce02df33883e5c7b0d1100f33ce0a9aab0aef59054ca3dc3f93414d87b2",
+  "patch_budget_matched.py": "cd17a7d0edd970e19a066f959dd26cbed9ff3ba01365294bd67fae493be0d532",
+  "patch_additive_null.py": "deb7574fcbe1222404eaeaf56ffd5a62f114cca917479729fa064e9cf945b5e4",
+  "patch_pattern_predictability.py": "18c8f2183577928e81a3257070ed3d98ebf52a57b18e13a01c7b0c5b5fdca700",
+  "patch_fine_analysis.py": "6e4eadb2ac016938b7600bb70450bc6f2849f10a8ad124b604bfdd839dac84cb"
+}

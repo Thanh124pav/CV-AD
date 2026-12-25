@@ -1,0 +1,13 @@
+{
+  "labels": 211236,
+  "scenes": 300,
+  "base_models": 12,
+  "rank_models": 9,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "report": "/mnt/data/thanhpv/CV-AD/reports/MULTIPATCH_LABELS_AND_CNN_20261213.md",
+  "cnn_generalized_gain_supported": false
+}

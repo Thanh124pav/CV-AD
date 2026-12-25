@@ -1,0 +1,26 @@
+{
+  "hosting_job": "69879",
+  "processes": [
+    {
+      "pid": 107556,
+      "start_ticks": "449919625",
+      "command": "/home/thanhpv/autonomous driving/planwam-env/bin/python -u experiments/cv_deep/paper_cv_prepare.py "
+    },
+    {
+      "pid": 108501,
+      "start_ticks": "449932639",
+      "command": "/home/thanhpv/autonomous driving/planwam-env/bin/python -u experiments/cv_deep/paper_cv_worker.py "
+    },
+    {
+      "pid": 110725,
+      "start_ticks": "449963294",
+      "command": "/home/thanhpv/autonomous driving/planwam-env/bin/python -u experiments/cv_deep/paper_cv_oracles.py --split trainval "
+    },
+    {
+      "pid": 135017,
+      "start_ticks": "450098984",
+      "command": "/home/thanhpv/autonomous driving/planwam-env/bin/python -u experiments/cv_deep/paper_cv_policy.py "
+    }
+  ],
+  "purpose": "Only successor Slurm job stops exact previous stage PIDs before resuming checkpoints."
+}

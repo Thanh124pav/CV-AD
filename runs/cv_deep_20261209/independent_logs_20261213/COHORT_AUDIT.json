@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "disjoint_sessions": true,
+  "no_prior_session_overlap": true,
+  "cohort": {
+    "train": {
+      "logs": 200,
+      "sessions": 63,
+      "scenes": 600,
+      "dense": 60,
+      "maps": {
+        "us-nv-las-vegas-strip": 426,
+        "us-pa-pittsburgh-hazelwood": 126,
+        "us-ma-boston": 48
+      },
+      "source": {
+        "development": 600
+      },
+      "images_ready": 12
+    },
+    "val": {
+      "logs": 50,
+      "sessions": 20,
+      "scenes": 150,
+      "dense": 10,
+      "maps": {
+        "us-nv-las-vegas-strip": 45,
+        "us-ma-boston": 54,
+        "us-pa-pittsburgh-hazelwood": 45,
+        "sg-one-north": 6
+      },
+      "source": {
+        "development": 150
+      },
+      "images_ready": 6
+    },
+    "test": {
+      "logs": 50,
+      "sessions": 25,
+      "scenes": 150,
+      "dense": 10,
+      "maps": {
+        "us-nv-las-vegas-strip": 54,
+        "us-pa-pittsburgh-hazelwood": 24,
+        "us-ma-boston": 45,
+        "sg-one-north": 27
+      },
+      "source": {
+        "development": 81,
+        "official_test": 69
+      },
+      "images_ready": 16
+    }
+  }
+}

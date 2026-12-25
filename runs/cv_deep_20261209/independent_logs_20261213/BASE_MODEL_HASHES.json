@@ -1,0 +1,18 @@
+{
+  "/mnt/data/thanhpv/CV-AD/TOAD/drivor_cem_portable/checkpoints/epoch_29_54.6.ckpt": {
+    "sha256": "fecabf4cecae5dee09387f242f139280b13facfea51ab3697af9dd07ae3a1b71",
+    "bytes": 305583881
+  },
+  "/mnt/data/thanhpv/CV-AD/weights_fixed/gtrs_aug_vov.ckpt": {
+    "sha256": "c1c433be768781f98b16d946b41fae4c4cc31d7b1715ee6b8b683dcf637ddd26",
+    "bytes": 692722574
+  },
+  "/mnt/data/thanhpv/CV-AD/weights_fixed/gtrs_teacher_backbone.pt": {
+    "sha256": "85a95dad3ab35f92d088324bfd1e1b1ec1cba5a2aebcdb339986d20a10e1a4ea",
+    "bytes": 278527723
+  },
+  "/mnt/data/thanhpv/CV-AD/GTRS/traj_final/8192.npy": {
+    "sha256": "cc44a31e75a53406db59f026f0358de97931e726f10254542f98d2a87a38ad35",
+    "bytes": 3932288
+  }
+}

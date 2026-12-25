@@ -1,0 +1,9 @@
+{
+  "token": "ec700ab021635104",
+  "split": "train",
+  "seconds": 42.18719983100891,
+  "measured_profiles": 355,
+  "full56_windows": 1008,
+  "factorization_error": 0.00011444091796875,
+  "exact_noop": true
+}

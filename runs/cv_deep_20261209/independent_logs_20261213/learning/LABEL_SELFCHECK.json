@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "pure third-order Mobius recovery",
+    "constant and first-order separation",
+    "proper-subset maximum vs exhaustive subsets"
+  ]
+}

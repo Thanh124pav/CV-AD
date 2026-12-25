@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-11T11:44:42Z",
+  "reason": "Earlier manual CPU processes absent while GPU worker remained running; restarted trainval oracle and policy inside allocation69879 via overlapping Slurm step.",
+  "oracle_pid": 159950,
+  "policy_pid": 159951,
+  "no_test_outcome_opened": true,
+  "interim_report": "reports/PAPER_VISUAL_INTERACTIONS_INTERIM_20261211.md"
+}

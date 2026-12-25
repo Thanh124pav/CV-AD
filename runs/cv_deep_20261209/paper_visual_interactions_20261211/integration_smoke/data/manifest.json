@@ -1,0 +1,79 @@
+{
+  "scenes": [
+    {
+      "token": "6f0dd906feaf5b5a",
+      "log": "2021.09.14.15.03.51_veh-45_00390_00585",
+      "index": 124,
+      "images": {
+        "CAM_F0": "2021.09.14.15.03.51_veh-45_00390_00585/CAM_F0/e47093fe8c265915.jpg",
+        "CAM_B0": "2021.09.14.15.03.51_veh-45_00390_00585/CAM_B0/2d6600f906cd5036.jpg",
+        "CAM_L0": "2021.09.14.15.03.51_veh-45_00390_00585/CAM_L0/7ef61e4f8e5457a9.jpg",
+        "CAM_R0": "2021.09.14.15.03.51_veh-45_00390_00585/CAM_R0/77a9c56f451e5281.jpg"
+      },
+      "map_location": "us-pa-pittsburgh-hazelwood",
+      "speed": 12.522358028977052,
+      "actor_count": 8,
+      "driving_command": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "split": "train",
+      "dense5": false,
+      "full14": false
+    },
+    {
+      "token": "bcd8a159fca757b6",
+      "log": "2021.10.05.04.38.41_veh-50_00441_00515",
+      "index": 36,
+      "images": {
+        "CAM_F0": "2021.10.05.04.38.41_veh-50_00441_00515/CAM_F0/6508ab1efe89562a.jpg",
+        "CAM_B0": "2021.10.05.04.38.41_veh-50_00441_00515/CAM_B0/f6cbaf3ff2ae5ad5.jpg",
+        "CAM_L0": "2021.10.05.04.38.41_veh-50_00441_00515/CAM_L0/2a676c5f0ae95a75.jpg",
+        "CAM_R0": "2021.10.05.04.38.41_veh-50_00441_00515/CAM_R0/8aaa1a3659ac5e0e.jpg"
+      },
+      "map_location": "sg-one-north",
+      "speed": 5.434248211526745,
+      "actor_count": 2,
+      "driving_command": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "split": "val",
+      "dense5": false,
+      "full14": false
+    },
+    {
+      "token": "004ea3011e3759de",
+      "log": "2021.10.06.17.43.07_veh-28_01587_01694",
+      "index": 59,
+      "images": {
+        "CAM_F0": "2021.10.06.17.43.07_veh-28_01587_01694/CAM_F0/213850766e5a5412.jpg",
+        "CAM_B0": "2021.10.06.17.43.07_veh-28_01587_01694/CAM_B0/e36fd9fa633c51a1.jpg",
+        "CAM_L0": "2021.10.06.17.43.07_veh-28_01587_01694/CAM_L0/6c4fc544898d575a.jpg",
+        "CAM_R0": "2021.10.06.17.43.07_veh-28_01587_01694/CAM_R0/98b146bf17635d75.jpg"
+      },
+      "map_location": "us-ma-boston",
+      "speed": 3.4616710685349137,
+      "actor_count": 57,
+      "driving_command": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "split": "test",
+      "dense5": true,
+      "full14": false
+    }
+  ],
+  "logs": {
+    "2021.09.14.15.03.51_veh-45_00390_00585": "train",
+    "2021.10.05.04.38.41_veh-50_00441_00515": "val",
+    "2021.10.06.17.43.07_veh-28_01587_01694": "test"
+  },
+  "purpose": "Copied primaryTRAIN cases only; fake smoke roles do not involve official navtest."
+}

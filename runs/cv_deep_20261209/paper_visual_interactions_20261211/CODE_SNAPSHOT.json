@@ -1,0 +1,157 @@
+{
+  "created_utc": "2026-12-11T10:36:51Z",
+  "sources": [
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_analysis.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_analysis.py",
+      "sha256": "3cd60eca8ea8b3575fbd420b34bbfc6ef4fffaac35732819ccc499b4b897a83b",
+      "source_sha256": "3cd60eca8ea8b3575fbd420b34bbfc6ef4fffaac35732819ccc499b4b897a83b"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_cem_oracles.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_cem_oracles.py",
+      "sha256": "e8821484c504a8a3b6166c2013ca26777d13e242fcb13fa8ed5e9fc62a3b4515",
+      "source_sha256": "e8821484c504a8a3b6166c2013ca26777d13e242fcb13fa8ed5e9fc62a3b4515"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_controls.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_controls.py",
+      "sha256": "bb9f35e88854c060ef76777f79b2486d0538ba7cab1d871b6b7d79c75fe25be2",
+      "source_sha256": "bb9f35e88854c060ef76777f79b2486d0538ba7cab1d871b6b7d79c75fe25be2"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_cross_scorer.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_cross_scorer.py",
+      "sha256": "7c5b50de9837f80add4776dbb868aaf597a531956f2c2bf6912a10df7677538f",
+      "source_sha256": "7c5b50de9837f80add4776dbb868aaf597a531956f2c2bf6912a10df7677538f"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_downstream.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_downstream.py",
+      "sha256": "b6bed7a72525b42902c4f8e9f0e276db1fbd27a06f27e1160d46e60a218fe35b",
+      "source_sha256": "b6bed7a72525b42902c4f8e9f0e276db1fbd27a06f27e1160d46e60a218fe35b"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_engine.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_engine.py",
+      "sha256": "922159a0fcdc450c9cf69a3a717905e058f9c36e679ef47612acca0b5c64bd47",
+      "source_sha256": "922159a0fcdc450c9cf69a3a717905e058f9c36e679ef47612acca0b5c64bd47"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_features.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_features.py",
+      "sha256": "da829d66c0f465c6d3d96c8c79447a254a501bf81ef3fc20e7f3412af1ddfddd",
+      "source_sha256": "da829d66c0f465c6d3d96c8c79447a254a501bf81ef3fc20e7f3412af1ddfddd"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_mechanisms.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_mechanisms.py",
+      "sha256": "83ffdaa27c5448ddbf70db07f196863ef8524d4f44ecfbc23e145894b8a25e4b",
+      "source_sha256": "83ffdaa27c5448ddbf70db07f196863ef8524d4f44ecfbc23e145894b8a25e4b"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_oracles.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_oracles.py",
+      "sha256": "2c36ded13080bfb17b62153aa6abbc91f6a59e8ab70d509ed49d127aed433e2e",
+      "source_sha256": "2c36ded13080bfb17b62153aa6abbc91f6a59e8ab70d509ed49d127aed433e2e"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_pipeline.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_pipeline.py",
+      "sha256": "c83f59638a7c73e0250f0f6ffa33ebd4d6dd04d4e33b743ebe613e85488236d7",
+      "source_sha256": "c83f59638a7c73e0250f0f6ffa33ebd4d6dd04d4e33b743ebe613e85488236d7"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_policy.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_policy.py",
+      "sha256": "9aa6c5e4cb5d82a8af7b8e4eddca5fe84c7ffcb3a2ea2fb4890f23b82d0f192f",
+      "source_sha256": "9aa6c5e4cb5d82a8af7b8e4eddca5fe84c7ffcb3a2ea2fb4890f23b82d0f192f"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_prepare.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_prepare.py",
+      "sha256": "9cd3283aca980fdab81ceebafa05d6e70c0c59dd8ff891365b3f186536e155af",
+      "source_sha256": "9cd3283aca980fdab81ceebafa05d6e70c0c59dd8ff891365b3f186536e155af"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_protocol.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_protocol.py",
+      "sha256": "8d32ebed8dc678ad48ce7dece4391caec4c3f58e82e2031232d598ea919e09dc",
+      "source_sha256": "8d32ebed8dc678ad48ce7dece4391caec4c3f58e82e2031232d598ea919e09dc"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_selfcheck.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_selfcheck.py",
+      "sha256": "3d4d9131c9a0d855bacbd771ad18c3d3c5c9cbb8d7ffffdf2bd1172f6ab9beda",
+      "source_sha256": "3d4d9131c9a0d855bacbd771ad18c3d3c5c9cbb8d7ffffdf2bd1172f6ab9beda"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_smoke.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_smoke.py",
+      "sha256": "74dcf9b2fb07be948fae15afbcb4d5dd4281e2814c59952239e61305f55c8143",
+      "source_sha256": "74dcf9b2fb07be948fae15afbcb4d5dd4281e2814c59952239e61305f55c8143"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_snapshot.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_snapshot.py",
+      "sha256": "8388f45dbfaa83f69768f2b730719df3ed68efb6476529677071e99029bf229e",
+      "source_sha256": "8388f45dbfaa83f69768f2b730719df3ed68efb6476529677071e99029bf229e"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/paper_cv_worker.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/paper_cv_worker.py",
+      "sha256": "fb64a438e23b7cd7c536b5214433ecbcf1108d27f8e36fefff9a6a0565b2f5fe",
+      "source_sha256": "fb64a438e23b7cd7c536b5214433ecbcf1108d27f8e36fefff9a6a0565b2f5fe"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/common.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/common.py",
+      "sha256": "9a521a70dc71bf96613372922c2a9c20c6a22dbd12c241508ea1c2e6839c5a39",
+      "source_sha256": "5c62c09a4e60c86f885fd13f4079f76bbeac61c483b159fd83a438cafdcf301a"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/top5_visual_features.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/top5_visual_features.py",
+      "sha256": "faa9d248e1e634a6a7d357204ab45ac42214c76eb2d75cc7fca58dcf06669e43",
+      "source_sha256": "faa9d248e1e634a6a7d357204ab45ac42214c76eb2d75cc7fca58dcf06669e43"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/decision_confidence_interventions.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/decision_confidence_interventions.py",
+      "sha256": "57942a4a8aead04530acccdc96055e4c67b22284091ad96cb9254951bddf8a95",
+      "source_sha256": "57942a4a8aead04530acccdc96055e4c67b22284091ad96cb9254951bddf8a95"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/cv_deep/late_layer_followup.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/late_layer_followup.py",
+      "sha256": "47256acb80dd32d61b15558b2166d648af13d7e1ecca4901ae111518a3e40187",
+      "source_sha256": "47256acb80dd32d61b15558b2166d648af13d7e1ecca4901ae111518a3e40187"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/build_bank.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/build_bank.py",
+      "sha256": "f9c0c1181a215236eb4dc956b77e71654eb575fb7d08741d87facc28b651336a",
+      "source_sha256": "f9c0c1181a215236eb4dc956b77e71654eb575fb7d08741d87facc28b651336a"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/v2_canonical.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/v2_canonical.py",
+      "sha256": "3a1a8cc7f76a7ecd88a438b150cde4e6e39789b578434e4ad7233be3ce36b706",
+      "source_sha256": "3a1a8cc7f76a7ecd88a438b150cde4e6e39789b578434e4ad7233be3ce36b706"
+    },
+    {
+      "source": "/mnt/data/thanhpv/CV-AD/experiments/gtrs_real.py",
+      "snapshot": "/mnt/data/thanhpv/CV-AD/runs/cv_deep_20261209/paper_visual_interactions_20261211/code_snapshot_v2/gtrs_real.py",
+      "sha256": "763970ab3640522f7bdf597ce9fd73055815c7bf64f2dd075244f4215b7ef915",
+      "source_sha256": "763970ab3640522f7bdf597ce9fd73055815c7bf64f2dd075244f4215b7ef915"
+    }
+  ],
+  "git_revisions": {
+    ".": "ecb249a72942cfccda330b538095153a3cbf1b4a",
+    "NAVSIM-official": "0a380a9063d7162ec93d0f51e9990ebac585f720",
+    "GTRS": "92a740def80610e4096962d25cc837b21e72ef78",
+    "TOAD/drivor_cem_portable": "cfa88e008080d0799b2859b5935c257048ec0adf"
+  },
+  "common_import_adjustment": "Keep snapshot before live experiments fallback; numerical code unchanged.",
+  "already_running_stages": "Initial current-allocation GPU/prepare/oracle stages began from project scripts before snapshot; their outputs andphase checkpoints are retained. No test labels opened."
+}

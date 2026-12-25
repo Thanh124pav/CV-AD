@@ -1,0 +1,9 @@
+{
+  "token": "0644793d8f715989",
+  "split": "test",
+  "seconds": 50.03135418891907,
+  "measured_profiles": 355,
+  "full56_windows": 1008,
+  "factorization_error": 0.0001068115234375,
+  "exact_noop": true
+}

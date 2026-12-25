@@ -1,0 +1,108 @@
+{
+  "kind": "joint_cnn_mlp",
+  "seed": 23,
+  "epoch": 1,
+  "validation_score": 0.0,
+  "history": [
+    {
+      "epoch": 1,
+      "selection_score": 0.0,
+      "metrics": {
+        "quality": 0.0,
+        "native": 0.0,
+        "regret": 0.0,
+        "zero": 0.0,
+        "passes": true
+      }
+    },
+    {
+      "epoch": 5,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0008627052302472293,
+        "native": -0.0013809485826641321,
+        "regret": 0.007493167649954557,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 10,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0014824876561760902,
+        "native": -0.004379878286272287,
+        "regret": 0.013600405305624008,
+        "zero": 0.013333333656191826,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 15,
+      "selection_score": -0.002802952891215682,
+      "metrics": {
+        "quality": -0.002802952891215682,
+        "native": -0.0033205405343323946,
+        "regret": -0.005307658575475216,
+        "zero": -0.006666666828095913,
+        "passes": true
+      }
+    },
+    {
+      "epoch": 20,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.002273157238960266,
+        "native": -0.0019966703839600086,
+        "regret": 0.026489989832043648,
+        "zero": 0.02666666731238365,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 25,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.00663463631644845,
+        "native": -0.0080260643735528,
+        "regret": 0.008311587385833263,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 30,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.011092093773186207,
+        "native": -0.017181070521473885,
+        "regret": 0.008772069588303566,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 35,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0025189369916915894,
+        "native": -0.003256531897932291,
+        "regret": 0.0065184952691197395,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 40,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0035771336406469345,
+        "native": -0.009922808036208153,
+        "regret": 0.0081035690382123,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    }
+  ],
+  "sha256": "b5f3375b636364ba85adcc929711fb9e5c6037efe1dcefc939e72f5c53b808d6"
+}

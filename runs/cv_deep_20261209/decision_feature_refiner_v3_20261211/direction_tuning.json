@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "clean": {
+      "quality": 0.5368385623543577,
+      "native": 0.6134407733189324,
+      "regret": 0.08793390238278577
+    },
+    "sharp_top_015": {
+      "quality": 0.5320099851017694,
+      "native": 0.6025035479848363,
+      "regret": 0.08907360519153532
+    },
+    "sharp_top_030": {
+      "quality": 0.5266637241296,
+      "native": 0.5932765156272632,
+      "regret": 0.0910322608303756
+    },
+    "blur_top_015": {
+      "quality": 0.5394456224800364,
+      "native": 0.6201247524157841,
+      "regret": 0.0863538570028615
+    },
+    "blur_bottom_015": {
+      "quality": 0.5351949726453105,
+      "native": 0.6130871181117501,
+      "regret": 0.08840206691918637
+    },
+    "blur_bottom_030": {
+      "quality": 0.5351194123059037,
+      "native": 0.6134984294571063,
+      "regret": 0.09209574815979878
+    },
+    "sharp_bottom_015": {
+      "quality": 0.5361509853261548,
+      "native": 0.6136618461127156,
+      "regret": 0.09025867395694717
+    },
+    "contrast_015": {
+      "quality": 0.5311825900209647,
+      "native": 0.6010958701079298,
+      "regret": 0.08903991272398323
+    },
+    "contrast_030": {
+      "quality": 0.5235828428659117,
+      "native": 0.5919827175775217,
+      "regret": 0.09523366612715906
+    }
+  },
+  "selected": "blur_top_015",
+  "eligible": [
+    "clean",
+    "blur_top_015"
+  ],
+  "policy": "Validation-only selection; require non-degradation of quality/native/regret; no-op included."
+}

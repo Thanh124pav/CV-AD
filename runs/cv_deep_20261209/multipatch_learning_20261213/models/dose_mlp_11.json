@@ -1,0 +1,55 @@
+{
+  "kind": "dose_mlp",
+  "seed": 11,
+  "selected_epoch": 5,
+  "validation_quality_mse": 0.002465332392603159,
+  "seconds": 2.7381367683410645,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.1785612604802563,
+      "validation_quality_mse": 0.0024690700229257345
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.17611647370670522,
+      "validation_quality_mse": 0.002465332392603159
+    },
+    {
+      "epoch": 10,
+      "training_loss": 0.1633943941976343,
+      "validation_quality_mse": 0.002474890323355794
+    },
+    {
+      "epoch": 15,
+      "training_loss": 0.1774380895353499,
+      "validation_quality_mse": 0.0024696055334061384
+    },
+    {
+      "epoch": 20,
+      "training_loss": 0.17139028881986937,
+      "validation_quality_mse": 0.0024702982045710087
+    },
+    {
+      "epoch": 25,
+      "training_loss": 0.1716921567207291,
+      "validation_quality_mse": 0.0024769396986812353
+    },
+    {
+      "epoch": 30,
+      "training_loss": 0.18399121168823468,
+      "validation_quality_mse": 0.002479125279933214
+    },
+    {
+      "epoch": 35,
+      "training_loss": 0.1827728958534343,
+      "validation_quality_mse": 0.002466908423230052
+    },
+    {
+      "epoch": 40,
+      "training_loss": 0.17439913944829077,
+      "validation_quality_mse": 0.0024750905577093363
+    }
+  ],
+  "sha256": "5a7564107d920e7845645425c2ba4958fb4bc2a6a716995bf0704dcf41b19e43"
+}

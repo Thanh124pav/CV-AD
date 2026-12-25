@@ -1,0 +1,108 @@
+{
+  "kind": "additive_cnn",
+  "seed": 47,
+  "epoch": 1,
+  "validation_score": 0.0,
+  "history": [
+    {
+      "epoch": 1,
+      "selection_score": 0.0,
+      "metrics": {
+        "quality": 0.0,
+        "native": 0.0,
+        "regret": 0.0,
+        "zero": 0.0,
+        "passes": true
+      }
+    },
+    {
+      "epoch": 5,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": 0.0010578216752037406,
+        "native": -0.0030764411203563213,
+        "regret": 0.014915798790752888,
+        "zero": 0.013333333656191826,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 10,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0041572898626327515,
+        "native": -0.015609538182616234,
+        "regret": 0.015170007012784481,
+        "zero": 0.013333333656191826,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 15,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.005175985861569643,
+        "native": -0.008078368380665779,
+        "regret": 0.016369415447115898,
+        "zero": 0.013333333656191826,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 20,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0038326256908476353,
+        "native": -0.013009363785386086,
+        "regret": 0.00947633944451809,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 25,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.004631332121789455,
+        "native": -0.01195392943918705,
+        "regret": 0.0014037080109119415,
+        "zero": 0.0,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 30,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.0018295084591954947,
+        "native": -0.011764273047447205,
+        "regret": 0.006793847307562828,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 35,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.004295692313462496,
+        "native": -0.012474628165364265,
+        "regret": 0.006853085942566395,
+        "zero": 0.006666666828095913,
+        "passes": false
+      }
+    },
+    {
+      "epoch": 40,
+      "selection_score": -1.0,
+      "metrics": {
+        "quality": -0.004422587808221579,
+        "native": -0.01285335049033165,
+        "regret": 0.0013676778180524707,
+        "zero": 0.0,
+        "passes": false
+      }
+    }
+  ],
+  "sha256": "d834d7a91da4b7884a6b4450092517a3cd7007375b8413a406a276af4c5502dd"
+}

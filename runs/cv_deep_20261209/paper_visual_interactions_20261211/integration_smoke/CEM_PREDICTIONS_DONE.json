@@ -1,0 +1,9 @@
+{
+  "scenes": 1,
+  "seeds": [
+    2,
+    3,
+    5
+  ],
+  "calibration": "Per-scene original native64 mean/std matched by positive affine transform; no oracle. Controls relative comfort-cost scale. Selected image profile/mask fixed before search."
+}

@@ -1,0 +1,109 @@
+{
+  "correction": "Rename roi_mean_shift to roi_weighted_sum_shift to match stored weighted-sum units. Scores and logits unchanged, verified SHA256.",
+  "files": [
+    {
+      "file": "013e20b576b25d55.npz",
+      "prediction_sha256": "f8663b1607e60f519195514e97dab9d0d8d4363c10eb7e0a82d7e552036d0bac"
+    },
+    {
+      "file": "0192a00baa115adc.npz",
+      "prediction_sha256": "f801e00c2b1d068e1bde5267dfa00f7588d112d5071cd6960ba1b12459caa8e6"
+    },
+    {
+      "file": "0267e41d96fb5cf7.npz",
+      "prediction_sha256": "6f2970e7c55c8a033b92634c3520f9b37f8c5d9af232093078e5c6487e88a839"
+    },
+    {
+      "file": "02c1d4b02a81552d.npz",
+      "prediction_sha256": "d134ebc652ba2eca2bcf17073ecc4030bc8ade91af3f86522cc907e203b53f5e"
+    },
+    {
+      "file": "0565bac5d82f5de6.npz",
+      "prediction_sha256": "0a3ddafde9af322a4b75cc859e569571d4aeff425b450091cbdffbdd4ff6a018"
+    },
+    {
+      "file": "06974ba63866500f.npz",
+      "prediction_sha256": "610b81a345e80a0652a0c8e7f15ba33f2ce0b16fcc9d4be976b577614340eb43"
+    },
+    {
+      "file": "0a88caafd9665083.npz",
+      "prediction_sha256": "babc22821d535b1fd39c97330ef9b28ca110433a500106d8fbe84a669f2402d5"
+    },
+    {
+      "file": "0e2d34f1ce3951f0.npz",
+      "prediction_sha256": "0afb4bc11a74f10461b06c8c1c61109ccbadbcb3659a2cce5ce901fc85c5b2df"
+    },
+    {
+      "file": "0ec692db819d5b58.npz",
+      "prediction_sha256": "b32b9fd2ffec3539b9ca101a38054f2c949711187bf5046b3ea30f855e0bc21a"
+    },
+    {
+      "file": "0fa72d39d0155295.npz",
+      "prediction_sha256": "754f979cfed932e7754aef6d6808c37bffdb3a36b68662d21016bca2fa256ee9"
+    },
+    {
+      "file": "10de7b2544d459e3.npz",
+      "prediction_sha256": "1f56ee732aeab4c1456a4caf765e48205d7591f0269128a3a501e4bcc3d675c9"
+    },
+    {
+      "file": "1137b83d8d195a88.npz",
+      "prediction_sha256": "15a25781ae6dcf2f1ad071df6df8a4dbb29eccbf8e4b7d58793fe706d5ace87b"
+    },
+    {
+      "file": "170f111d8a0550b9.npz",
+      "prediction_sha256": "99df382d974a43314fd205a31e7e12f25cd0c5dbd05ad10ad219709482f0c26e"
+    },
+    {
+      "file": "19b24f0f3b1e5d3d.npz",
+      "prediction_sha256": "556b97798875fdc1bab9fa1856fb3e52678d6ed3a2bec2e35bf6fab4dfb73309"
+    },
+    {
+      "file": "1b111e554db25a91.npz",
+      "prediction_sha256": "18c262e8b05b2f298c0ba1f795e4687b61d5e5335f7a32840a0d19c1d82b67bd"
+    },
+    {
+      "file": "22405712d93f5549.npz",
+      "prediction_sha256": "229eb41c36ae8aede9ea7bb6f4e3febc3d5dc79507729212a6f4795033c7150d"
+    },
+    {
+      "file": "23661fe289fc551f.npz",
+      "prediction_sha256": "5a517450edef3e6bcf30728ae1880e775d443d7ed82b97a95b7fba5568d527c4"
+    },
+    {
+      "file": "2680ee04aa625964.npz",
+      "prediction_sha256": "07513b06f8421b09ff8c530601e5d2e8af7bb6f6a85e0e1d7ba3380a45a7d849"
+    },
+    {
+      "file": "28298d6d79425d6f.npz",
+      "prediction_sha256": "a25c95af9da28d2cd94baface4f0bc6d05a1276a44786de3522a04a92418d31f"
+    },
+    {
+      "file": "2d75794cf4d1576a.npz",
+      "prediction_sha256": "0a6ac04f708967f35f81124d5e679464f648e661da300031c8df01d8d1146792"
+    },
+    {
+      "file": "3283779184b85c5c.npz",
+      "prediction_sha256": "9c980c18ae8cb77b1533f13d30d98bac993f595a7b1b02442a44d951f5ae530c"
+    },
+    {
+      "file": "388c820938345149.npz",
+      "prediction_sha256": "854016dabe2e6a8f185b39fba72843fc5bc41d81009793dd6e7ceb2c8808293b"
+    },
+    {
+      "file": "3afb3fe41b9552b6.npz",
+      "prediction_sha256": "8b502e309016e2b7aafcb4be4f6419f1f01e20550fb2dd23446ecaec8b6ee446"
+    },
+    {
+      "file": "41a15b7c8b155407.npz",
+      "prediction_sha256": "29d5863eab7f0a86fee62de68d5c5d5f809cb5e2c7fd1865308dcd0bc960d535"
+    },
+    {
+      "file": "43af70948bce5723.npz",
+      "prediction_sha256": "e8b8385e4f51e24cae2efa941f456bb6d06cec32d9abf886b8c7bb3944283c74"
+    },
+    {
+      "file": "5175b2fb78b652e9.npz",
+      "prediction_sha256": "6f3f0b8a66cc392bee91ddc86509acc454a21eae728c32f325799100ab6afbd5"
+    }
+  ]
+}

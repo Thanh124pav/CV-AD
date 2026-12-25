@@ -1,0 +1,32 @@
+{
+  "token": "9dfefbc8af8c590b",
+  "log": "2021.08.24.17.01.06_veh-45_00228_00689",
+  "map_location": "us-pa-pittsburgh-hazelwood",
+  "cohort": "fresh_expanded",
+  "labelled": 201,
+  "detections": 35,
+  "klt_valid": 11,
+  "klt_attempted": 32,
+  "dt": 0.5002,
+  "edited_patches": 252,
+  "sharpen_patches": 251,
+  "blur_patches": 1,
+  "clean": {
+    "quality": 0.2975609756097561,
+    "native": 0.31786427145708585,
+    "regret": 0.1901551445692038,
+    "zero": 0.0
+  },
+  "utility": {
+    "quality": 0.29365853658536584,
+    "native": 0.3153692614770459,
+    "regret": 0.1901551445692038,
+    "zero": 0.0
+  },
+  "shuffled": {
+    "quality": 0.3024390243902439,
+    "native": 0.3236027944111776,
+    "regret": 0.1901551445692038,
+    "zero": 0.0
+  }
+}

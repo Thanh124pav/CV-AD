@@ -1,0 +1,19 @@
+|--- potential_b <= 0.04846
+|   |--- edge_a <= 0.04579
+|   |   |--- level_a <= 0.00000
+|   |   |   |--- value: [-0.00137]
+|   |   |--- level_a >  0.00000
+|   |   |   |--- value: [0.00725]
+|   |--- edge_a >  0.04579
+|   |   |--- value: [0.03991]
+|--- potential_b >  0.04846
+|   |--- potential_b <= 0.13077
+|   |   |--- potential_difference <= 0.00623
+|   |   |   |--- value: [0.00374]
+|   |   |--- potential_difference >  0.00623
+|   |   |   |--- value: [-0.00340]
+|   |--- potential_b >  0.13077
+|   |   |--- distance <= 0.10332
+|   |   |   |--- value: [-0.01232]
+|   |   |--- distance >  0.10332
+|   |   |   |--- value: [-0.00389]

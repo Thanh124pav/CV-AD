@@ -1,0 +1,78 @@
+{
+  "current_job": 70159,
+  "successor_job": 70186,
+  "code_snapshot": "code_v1",
+  "new_logs": 300,
+  "new_recording_sessions": 108,
+  "prior_train_logs": 30,
+  "prior_train_sessions": 28,
+  "learning_curve": [
+    {
+      "logs": 30,
+      "sessions": 30,
+      "scenes": 90
+    },
+    {
+      "logs": 100,
+      "sessions": 63,
+      "scenes": 300
+    },
+    {
+      "logs": 200,
+      "sessions": 63,
+      "scenes": 600
+    }
+  ],
+  "cohort": {
+    "train": {
+      "logs": 200,
+      "sessions": 63,
+      "scenes": 600,
+      "dense": 60,
+      "maps": {
+        "us-nv-las-vegas-strip": 426,
+        "us-pa-pittsburgh-hazelwood": 126,
+        "us-ma-boston": 48
+      },
+      "source": {
+        "development": 600
+      },
+      "images_ready": 12
+    },
+    "val": {
+      "logs": 50,
+      "sessions": 20,
+      "scenes": 150,
+      "dense": 10,
+      "maps": {
+        "us-nv-las-vegas-strip": 45,
+        "us-ma-boston": 54,
+        "us-pa-pittsburgh-hazelwood": 45,
+        "sg-one-north": 6
+      },
+      "source": {
+        "development": 150
+      },
+      "images_ready": 6
+    },
+    "test": {
+      "logs": 50,
+      "sessions": 25,
+      "scenes": 150,
+      "dense": 10,
+      "maps": {
+        "us-nv-las-vegas-strip": 54,
+        "us-pa-pittsburgh-hazelwood": 24,
+        "us-ma-boston": 45,
+        "sg-one-north": 27
+      },
+      "source": {
+        "development": 81,
+        "official_test": 69
+      },
+      "images_ready": 16
+    }
+  },
+  "test_oracle_closed": true,
+  "completed_scenes": 7
+}

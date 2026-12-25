@@ -1,0 +1,37 @@
+{
+  "scope": "TRAIN-only isolated integration data, no official test outcomes",
+  "checks": {
+    "smoke_policy.log": {
+      "passed": true,
+      "markers": [
+        "POLICY_INTEGRATION_SMOKE_PASSED"
+      ],
+      "sha256": "631f26c21e617dbc1d0506c5b5e00cb7d1c78512c04ed84be9ce6f737fce603c"
+    },
+    "smoke_downstream.log": {
+      "passed": true,
+      "markers": [
+        "CEM_INTEGRATION_SMOKE_PASSED",
+        "GTRS_INTEGRATION_SMOKE_PASSED"
+      ],
+      "sha256": "b99c3d0e5d70e2c2d9b59ec0ca3384a49bbb91a60c5ce5f1375311e2b115dcdc"
+    },
+    "smoke_controls.log": {
+      "passed": true,
+      "markers": [
+        "CV_CONTROLS_SMOKE_PASSED"
+      ],
+      "sha256": "b2f5a6711a608c49279982a20c1b595b43a6e0ad19fc3364903021b28900afc8"
+    },
+    "smoke_cem_oracles.log": {
+      "passed": true,
+      "markers": [
+        "CEM_ORACLE_SMOKE_PASSED"
+      ],
+      "sha256": "fb13b12761d5e5b7de47ed0171cb749a9ff0f4c74d8b9ae6d7a44b56767c3163"
+    }
+  },
+  "primary_analysis_smoke": "passed including no-eligible-pairs fallback",
+  "mechanism_analysis_smoke": "passed30CVcontrols30paircorrelations270scale-dose rows",
+  "frozen_source_selfcheck": "passed"
+}

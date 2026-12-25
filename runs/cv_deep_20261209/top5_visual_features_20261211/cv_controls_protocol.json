@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-11T08:56:39Z",
+  "controls": [
+    "mean-preserving Gaussian3 in each ROI",
+    "bilateral filter d15 sigmaColor.1 sigmaSpace3",
+    "blur highest25percent Sobel pixels in ROI",
+    "blur lowest25percent Sobel pixels in ROI"
+  ],
+  "scope": "Uses same discovered top5, no oracle. Edge masks equal-cardinality before3px inward feather, energy not necessarily equal; record pixel RMS. Mean-preserving blur corrected before clipping; report mean residual after clipping."
+}

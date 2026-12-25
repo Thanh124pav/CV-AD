@@ -1,0 +1,15 @@
+{
+  "job": "70231",
+  "process_status": {
+    "gpu": 0,
+    "oracle_trainval": 0,
+    "learn": 0,
+    "predict": 0,
+    "oracle_test": 0,
+    "all_labels": null
+  },
+  "completed_scenes": 900,
+  "trainval_oracles": 750,
+  "test_predictions": 150,
+  "test_oracles": 150
+}

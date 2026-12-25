@@ -1,0 +1,4 @@
+{
+  "scenes": 1,
+  "control": "Sobel high/low/random subsets have equal784pixels and matched perturbationRMS by downscaling to minimum energy. Gaussian/mean-preserving/bilateral report RMS separately. No oracle input."
+}

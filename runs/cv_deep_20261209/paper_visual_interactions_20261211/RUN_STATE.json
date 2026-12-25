@@ -1,0 +1,53 @@
+{
+  "hosting_job": 69879,
+  "successor_job": 69963,
+  "snapshot": "code_snapshot_v2",
+  "test_outcomes_opened": false,
+  "counts": {
+    "train": {
+      "logs": 30,
+      "scenes": 90,
+      "images_ready": 78,
+      "complete": 35,
+      "oracles": 36,
+      "locations": {
+        "us-pa-pittsburgh-hazelwood": 6,
+        "us-nv-las-vegas-strip": 39,
+        "us-ma-boston": 30,
+        "sg-one-north": 15
+      },
+      "dense": 16,
+      "full14": 2
+    },
+    "val": {
+      "logs": 20,
+      "scenes": 60,
+      "images_ready": 57,
+      "complete": 2,
+      "oracles": 2,
+      "locations": {
+        "sg-one-north": 15,
+        "us-nv-las-vegas-strip": 21,
+        "us-ma-boston": 21,
+        "us-pa-pittsburgh-hazelwood": 3
+      },
+      "dense": 8,
+      "full14": 2
+    },
+    "test": {
+      "logs": 50,
+      "scenes": 150,
+      "images_ready": 147,
+      "complete": 0,
+      "oracles": 0,
+      "locations": {
+        "sg-one-north": 27,
+        "us-ma-boston": 48,
+        "us-nv-las-vegas-strip": 45,
+        "us-pa-pittsburgh-hazelwood": 30
+      },
+      "dense": 24,
+      "full14": 2
+    }
+  }
+}

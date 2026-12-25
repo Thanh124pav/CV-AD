@@ -1,0 +1,8 @@
+{
+  "selection_sha256": "c9e3043a510a0485386d2bddeeccb75bf2085b205a7ee42625c55f1114a68146",
+  "precommit_sha256": "40d5be9798897fbf7473fdd462cd4b9e3abcd73e5f75b3d495973ed91b4453e7",
+  "prediction_sha256": {
+    "004ea3011e3759de.npz": "249a2e85b48028e41aaa49a18abd2e63f67ee8e8e75c5b07996692e0a88edbbe"
+  },
+  "smoke_train_only": true
+}

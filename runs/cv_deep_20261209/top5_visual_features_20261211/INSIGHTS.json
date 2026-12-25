@@ -1,0 +1,38 @@
+{
+  "nonmonotonic_extremes": {
+    "mean": 0.4076923076923077,
+    "ci95": [
+      0.2923076923076923,
+      0.5307692307692308
+    ],
+    "n": 26
+  },
+  "context_reversal": {
+    "0.5": {
+      "scenes_any_conditional_reversal": 16,
+      "scenes": 26
+    },
+    "1.0": {
+      "scenes_any_conditional_reversal": 23,
+      "scenes": 26
+    }
+  },
+  "standardized_effect_rank": {
+    "standardized_effect_pc1_share": {
+      "mean": 0.7775575980530344,
+      "ci95": [
+        0.7251686571330819,
+        0.8277362018462863
+      ],
+      "n": 26
+    },
+    "effective_effect_dimensions": {
+      "mean": 1.5657693482624684,
+      "ci95": [
+        1.4308090500049966,
+        1.7089759846078139
+      ],
+      "n": 26
+    }
+  }
+}

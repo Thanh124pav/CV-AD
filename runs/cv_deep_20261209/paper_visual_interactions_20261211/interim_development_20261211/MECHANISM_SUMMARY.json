@@ -1,0 +1,45 @@
+{
+  "scenes": 85,
+  "logs": 32,
+  "correlation_mean_absolute": 0.6821291411951568,
+  "pairs_positive_ge_07": 0.35764705882352943,
+  "pairs_negative_le_minus07": 0.22705882352941176,
+  "pairs_weak_le_03": 0.15058823529411763,
+  "effective_dimension_mean": 1.3301233215349244,
+  "first_pc_mean": 0.8666832475101247,
+  "energy80_windows_fraction": 0.04603174603174604,
+  "top5_camera": {
+    "0": 378,
+    "3": 15,
+    "2": 32
+  },
+  "full_blur_response_by_side": {
+    "14": 0.03339726969194573,
+    "28": 0.10991984113536603,
+    "56": 0.26912959643848594
+  },
+  "score_margin": {
+    "feature_scene_pairs": 45,
+    "eligible": 45,
+    "pairs_with_any_flip": 29,
+    "mean_flipped_context_fraction": 0.163151069771314
+  },
+  "NOC_logit": {
+    "feature_scene_pairs": 45,
+    "eligible": 45,
+    "pairs_with_any_flip": 24,
+    "mean_flipped_context_fraction": 0.14065777777777777
+  },
+  "DAC_logit": {
+    "feature_scene_pairs": 45,
+    "eligible": 45,
+    "pairs_with_any_flip": 20,
+    "mean_flipped_context_fraction": 0.0925511111111111
+  },
+  "DDC_logit": {
+    "feature_scene_pairs": 45,
+    "eligible": 45,
+    "pairs_with_any_flip": 26,
+    "mean_flipped_context_fraction": 0.17450666666666667
+  }
+}
